@@ -1,0 +1,9 @@
+tools/*.xlsx
+tools/cnsdata/
+tools/lex.json
+tools/data_raw.json
+tools/data.json
+tools/subset.txt
+*.zip
+__pycache__/
+.DS_Store
