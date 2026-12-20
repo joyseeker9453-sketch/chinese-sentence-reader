@@ -147,7 +147,12 @@ def parse(path):
         if line.startswith('## '):
             meta = [x.strip() for x in line[3:].split('|')]
             continue
-        zh, en = [x.strip() for x in line.split('|')]
+        parts = [x.strip() for x in line.split('|')]
+        zh, en = parts[0], parts[1]
+        tr = {}
+        for extra in parts[2:]:            # optional "id=..." / "vi=..." translations
+            k, _, v = extra.partition('=')
+            if v.strip(): tr[k.strip()] = v.strip()
         toks = []
         for t in zh.split():
             w, _, pos = t.partition('/')
@@ -168,7 +173,7 @@ def parse(path):
         han = [t for t in toks if 'py' in t and t['pos'] != 'PN'] or [t for t in toks if 'py' in t]
         focus = max(han, key=lambda t: (t['n'], -POSRANK.get(t['pos'], 3)))
         out.append({'v': meta[0], 'cat': meta[1], 'sub': meta[2], 'subEn': meta[3],
-                    'en': en, 'toks': toks, 'n': focus['n'], 'lv': focus['lv'],
+                    'en': en, 'tr': tr, 'toks': toks, 'n': focus['n'], 'lv': focus['lv'],
                     'focus': focus['w'], 'fpos': focus['pos'] or '其他'})
     return out
 
@@ -187,11 +192,18 @@ for s in S:
                     u['py'].append(t['py'][k])
 
 G = {}
+GX = {}
 for line in open('gloss.txt', encoding='utf-8'):
     c, _, g = line.rstrip('\n').partition(' ')
-    if c: G[c] = g
+    if not c: continue
+    parts = [x.strip() for x in g.split(' | ')]
+    G[c] = parts[0]
+    for extra in parts[1:]:                 # optional "id=..." / "vi=..." glosses
+        k, _, v = extra.partition('=')
+        if v.strip(): GX.setdefault(c, {})[k.strip()] = v.strip()
 missing = [c for c in used if c not in G]
-assert not missing, missing
+if missing:
+    print('MISSING GLOSS:', ''.join(missing)); raise SystemExit(1)
 for c in used: used[c]['en'] = G[c]
 for s_ in S:
     for t in s_['toks']:
@@ -202,6 +214,7 @@ print(len(S), 'sentences;', len(used), 'unique chars')
 # compact export for the page
 POSL = {'V': 'V', 'N': 'N', 'A': 'A', 'PN': 'PN'}
 out_s = []
+SEEN = set()
 for s_ in S:
     toks = []
     for t in s_['toks']:
@@ -209,7 +222,19 @@ for s_ in S:
             toks.append([t['w'], ' '.join(t['py']), t['lv'], t['pos']])
         else:
             toks.append([t['w']])
-    out_s.append({'v': s_['v'], 'c': s_['cat'], 's': s_['sub'], 'se': s_['subEn'], 't': toks,
-                  'en': s_['en'], 'lv': s_['lv'], 'n': s_['n'], 'f': s_['focus'], 'fp': s_['fpos']})
-out_c = {c: [' / '.join(u['py']), u['lv'], u['sc'], u['seq'], u['en']] for c, u in used.items()}
+    key = s_['v'] + '|' + ''.join(t['w'] for t in s_['toks'])
+    h = 0x811c9dc5
+    for ch in key.encode('utf-8'):
+        h = ((h ^ ch) * 0x01000193) & 0xffffffff
+    sid = ''
+    while True:
+        sid = ''.join('0123456789abcdefghijklmnopqrstuvwxyz'[(h >> (5 * k)) & 31] for k in range(6))
+        if sid not in SEEN: break
+        h = (h * 31 + 7) & 0xffffffff
+    SEEN.add(sid)
+    rec = {'id': sid, 'v': s_['v'], 'c': s_['cat'], 's': s_['sub'], 'se': s_['subEn'], 't': toks,
+           'en': s_['en'], 'lv': s_['lv'], 'n': s_['n'], 'f': s_['focus'], 'fp': s_['fpos']}
+    if s_['tr']: rec['x'] = s_['tr']
+    out_s.append(rec)
+out_c = {c: [' / '.join(u['py']), u['lv'], u['sc'], u['seq'], u['en']] + ([GX[c]] if c in GX else []) for c, u in used.items()}
 json.dump({'S': out_s, 'C': out_c}, open('data.json', 'w'), ensure_ascii=False, separators=(',', ':'))

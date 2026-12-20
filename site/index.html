@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>華語句子讀寫練習</title>
-<meta name="claude:search" content="A Chinese reading and writing practice tool for English speakers, built around topic sentences for daily life, factory work and banking, sorted by TBCL level with verbs first, then nouns, then adjectives. Pick a standard or a super-fun joke version, tick sentences, and download A4 portrait PDF worksheets: character tracing grids with pinyin, English meaning and level, or sentence copying sheets with pinyin under each character. Like a printable Chinese handwriting workbook generator.">
+<title>Daily Dose of Mandarin</title>
+<meta name="claude:search" content="Daily Dose of Mandarin (每日華語), a Chinese reading practice site for English speakers: swipe cards picked for your level, topics from daily life, factory, finance and medical to flirting, friends, Grandma sayings and talking to kids, subtopic choices, sentences with pinyin, English and read-aloud, sorted by TBCL level with verbs first, then nouns, then adjectives. Pick a standard or a super-fun joke version, tick sentences, and download A4 portrait PDF worksheets: character tracing grids with pinyin, English meaning and level, or sentence copying sheets with pinyin under each character. Like a printable Chinese handwriting workbook generator.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700;800&display=swap">
 <style>
@@ -27,25 +27,315 @@ button{cursor:pointer}
 <style>
 header{background:var(--band);color:var(--bandInk);transition:background .3s}
 header .wrap{display:flex;flex-wrap:wrap;gap:18px 32px;align-items:flex-end;justify-content:space-between;padding-top:30px;padding-bottom:26px}
-header h1{margin:0;font-size:clamp(34px,6vw,52px);line-height:1.05;font-weight:400}
+header h1{margin:0;font-size:clamp(32px,5.5vw,50px);line-height:1.05;font-weight:800}
 header p{margin:8px 0 0;max-width:60ch;font-size:17px;opacity:.92}
 .seg{display:inline-flex;border:2px solid currentColor;border-radius:999px;padding:3px;gap:3px}
 .seg button{border:0;background:transparent;border-radius:999px;padding:9px 18px;min-height:44px;font-weight:700}
 .seg button[aria-pressed=true]{background:var(--bandInk);color:var(--band)}
+header .wrap{position:relative}
+.hr{display:flex;flex-direction:column;align-items:flex-end;gap:14px}
+.lang{display:inline-flex;gap:2px;font-size:14px;position:absolute;top:10px;right:20px}
+.lang button{border:0;background:transparent;padding:8px 10px;min-height:40px;font-weight:700;opacity:.7;border-bottom:2px solid transparent}
+.lang button[aria-pressed=true]{opacity:1;border-bottom-color:currentColor}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;padding-bottom:14px}
+header nav.tabs.wrap{padding-top:0;justify-content:flex-start;align-items:center}
+@media(max-width:600px){header .wrap{padding-top:48px;gap:12px}header h1{font-size:28px}.h1zh{font-size:18px}}
+.tabs button{border:2px solid currentColor;background:transparent;color:var(--bandInk);border-radius:999px;padding:8px 16px;min-height:42px;font-weight:800;font-size:15px;opacity:.85}
+.tabs button[aria-current=page]{background:var(--bandInk);color:var(--band);opacity:1}
+header .wrap:first-child{padding-bottom:12px}
+@media(max-width:600px){.tabs button{padding:7px 12px;font-size:14px}}
+.view.hide{display:none}
+.homegrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;padding-top:34px;padding-bottom:70px;max-width:1040px}
+.tile{border:2px solid var(--ink);background:var(--card);border-radius:20px;padding:30px 26px;text-align:left;min-height:150px;display:grid;align-content:end;gap:6px;transition:transform .15s,border-color .15s}
+.tile:hover{transform:translateY(-3px);border-color:var(--acc)}
+.tile b{font-size:30px;line-height:1.1}
+.tile .zh{font-size:24px;color:var(--acc)}
+.tile small{font-size:15px;color:var(--mute)}
+.tile.rand{background:var(--band);color:var(--bandInk);border-color:var(--band)}
+.tile.rand .zh,.tile.rand small{color:inherit;opacity:.9}
+.lhead{display:flex;flex-wrap:wrap;align-items:center;gap:12px;padding:22px 0 12px}
+.lhead h2{margin:0;font-size:30px;line-height:1.1;margin-right:auto}
+.lhead h2 .zh{font-size:24px;color:var(--acc);margin-left:8px;font-weight:400}
+#learn .card{grid-template-columns:minmax(0,1fr);cursor:default}
+#learn .en,#learn .meta{grid-column:1}
+.swp{max-width:720px;padding-bottom:70px}
+.deck{position:relative;height:min(56vh,500px);margin:10px auto 0;max-width:440px;touch-action:pan-y}
+.c3{position:absolute;inset:0;background:var(--card);border:2px solid var(--ink);border-radius:24px;padding:18px 20px;display:flex;flex-direction:column;gap:12px;box-shadow:0 10px 30px rgba(0,0,0,.12);user-select:none;-webkit-user-select:none;cursor:grab;overflow:hidden;will-change:transform}
+.c3.back{transform:scale(.95) translateY(14px);opacity:.7;pointer-events:none}
+.c3.fly{transition:transform .35s ease-out,opacity .35s}
+.c3.snap{transition:transform .2s}
+.c3 .ctop{display:flex;gap:6px;flex-wrap:wrap;font-size:13px;color:var(--mute)}
+.c3 .cimg{flex:1 1 auto;min-height:0;border-radius:14px;overflow:hidden;background:var(--accSoft)}
+.c3 .cimg{flex:0 1 46%}
+.c3 .cimg img{width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}
+.c3 .cmain{flex:1 1 auto;display:flex;flex-direction:column;justify-content:center;gap:10px}
+.c3 .cz{font-size:clamp(30px,8vw,42px);line-height:1.5;text-align:center}
+.c3 .sent{justify-content:center;font-size:clamp(28px,7vw,38px)}
+.c3 .sent rt{font-size:13px}
+.c3 .en{text-align:center;font-size:17px}
+.c3 .hint{text-align:center;color:var(--mute);font-size:14px}
+.stamp{position:absolute;top:22px;padding:6px 14px;border:3px solid;border-radius:10px;font-weight:800;font-size:22px;opacity:0;transform:rotate(-12deg);pointer-events:none;background:var(--card)}
+.stamp.l{left:18px;color:#d9480f}.stamp.r{right:18px;color:#0f8a5f;transform:rotate(12deg)}
+.acts{display:flex;justify-content:center;gap:14px;margin-top:22px;flex-wrap:wrap}
+.act{display:flex;flex-direction:column;align-items:center;gap:4px;border:2px solid var(--line);background:var(--card);border-radius:18px;padding:10px 14px;min-width:78px;min-height:64px;font-size:13px;font-weight:700}
+.act svg{width:26px;height:26px}
+.act.no{color:#d9480f;border-color:#d9480f}.act.yes{color:#0f8a5f;border-color:#0f8a5f}
+.act.sm{color:var(--mute)}
+.act.sm[aria-pressed=true]{color:var(--acc);border-color:var(--acc);background:var(--accSoft)}
+.seg2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:6px 0 10px}
+.seg2 button{border:2px solid var(--line);background:var(--card);border-radius:14px;padding:12px;text-align:left;min-height:56px}
+.seg2 button b{display:block;font-size:17px}.seg2 button small{color:var(--mute);font-size:13px}
+.seg2 button[aria-pressed=true]{border-color:var(--acc);background:var(--accSoft)}
+.tbox{border:2px solid var(--ink);border-radius:20px;padding:20px;background:var(--card);margin-top:12px}
+.tq{font-size:clamp(30px,7vw,40px);line-height:1.6;text-align:center;margin:4px 0}
+.tq .tgt{color:var(--acc);border-bottom:4px solid var(--acc);padding:0 2px}
+.ten{text-align:center;color:var(--mute);font-size:16px;margin:0 0 14px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.opt{border:2px solid var(--line);background:var(--bg);border-radius:14px;padding:14px;font-size:22px;font-weight:700;min-height:56px}
+.opt.ok{border-color:#0f8a5f;background:#e3f6ec;color:#0b5e40}.opt.no{border-color:#d9480f;background:#fde8de;color:#9c3209}
+.tin{width:100%;font-size:20px;padding:12px 14px;border:2px solid var(--line);border-radius:12px;background:var(--bg)}
+.trow{display:flex;gap:10px;margin-top:12px;flex-wrap:wrap;align-items:center}
+.res{display:flex;flex-wrap:wrap;gap:4px 2px;justify-content:center;margin:14px 0 4px}
+.res span{display:flex;flex-direction:column;align-items:center;min-width:34px;padding:2px 3px;border-radius:8px}
+.res span b{font-family:TWKai,serif;font-weight:400;font-size:28px}.res span i{font-style:normal;font-size:13px}
+.res .g{background:#e3f6ec;color:#0b5e40}.res .o{background:#fff1c2;color:#7a5600}.res .r{background:#fde8de;color:#9c3209}
+.legend{font-size:13px;color:var(--mute);text-align:center}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.5);display:flex;align-items:center;justify-content:center;z-index:50;padding:16px}
+.modal.hide{display:none}
+.mbox{background:var(--card);border-radius:20px;padding:18px;max-width:440px;width:100%;max-height:92vh;overflow:auto}
+.shimg{width:100%;border-radius:12px;border:1px solid var(--line);display:block}
+.shbtns{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+.shb{display:flex;align-items:center;justify-content:center;border:2px solid var(--ink);border-radius:12px;padding:10px;min-height:46px;font-weight:800;font-size:15px;text-decoration:none;color:var(--ink);background:var(--bg)}
+.intgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.itile{border:2px solid var(--line);background:var(--card);border-radius:16px;padding:12px;display:grid;justify-items:center;gap:4px;min-height:120px;text-align:center;position:relative}
+.itile svg{width:52px;height:52px}
+.itile b{font-size:15px;line-height:1.2}.itile .zh{font-size:14px;color:var(--mute)}
+.itile[aria-pressed=true]{border-color:var(--acc);background:var(--accSoft)}
+.itile[aria-pressed=true]::after{content:"✓";position:absolute;top:6px;right:10px;color:var(--acc);font-weight:900}
+.itile:disabled{opacity:.45}
+.funsw{display:flex;align-items:center;gap:12px;margin:16px 0 4px;cursor:pointer}
+.funsw input{position:absolute;opacity:0;width:1px;height:1px}
+.funsw .knob{width:52px;height:30px;border-radius:999px;background:var(--line);position:relative;flex:none;transition:background .2s}
+.funsw .knob::after{content:"";position:absolute;top:3px;left:3px;width:24px;height:24px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.3);transition:left .2s}
+.funsw input:checked+.knob{background:var(--acc)}.funsw input:checked+.knob::after{left:25px}
+.funsw input:focus-visible+.knob{outline:3px solid var(--acc);outline-offset:2px}
+.funsw b{display:block}.funsw small{color:var(--mute)}
+.mytop{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:14px;color:var(--mute);margin:0 auto 4px;max-width:440px;justify-content:center}
+.sm2{min-height:34px;padding:4px 10px;font-size:13px}
+.prog{padding-bottom:80px;max-width:980px}
+.prog h3{font-size:20px;margin:30px 0 10px}
+.phero{display:grid;grid-template-columns:220px minmax(0,1fr);gap:26px;align-items:center}
+@media(max-width:640px){.phero{grid-template-columns:minmax(0,1fr);justify-items:center}}
+.ring{width:210px;height:210px;position:relative}
+.ring svg{width:100%;height:100%;transform:rotate(-90deg)}
+.ring .rt{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.ring .rt b{font-size:44px;line-height:1}.ring .rt small{color:var(--mute);font-size:14px;max-width:130px}
+.pstats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;width:100%}
+.stat{border:2px solid var(--line);border-radius:16px;padding:14px;background:var(--card)}
+.stat b{display:block;font-size:34px;line-height:1.1}.stat span{color:var(--mute);font-size:14px}
+.stat.hot{border-color:var(--acc)}.stat.hot b{color:var(--acc)}
+.days{display:grid;grid-template-columns:repeat(14,minmax(0,1fr));gap:6px;align-items:end;height:170px;border-bottom:2px solid var(--ink);padding-top:10px}
+.day{display:flex;flex-direction:column-reverse;height:100%;position:relative}
+.day i{display:block;border-radius:4px 4px 0 0}.day i.g{background:#0f8a5f}.day i.a{background:#f0a35e}
+.day em{position:absolute;bottom:-22px;left:0;right:0;text-align:center;font-style:normal;font-size:11px;color:var(--mute)}
+.day b{position:absolute;left:0;right:0;text-align:center;font-size:11px;color:var(--ink)}
+.legend2{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--mute);margin:30px 0 0}
+.legend2 .k{width:14px;height:14px;border-radius:3px;display:inline-block}.legend2 .k.g{background:#0f8a5f}.legend2 .k.a{background:#f0a35e;margin-left:10px}
+.pcols{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
+.bar{margin:8px 0}
+.bar .bl{display:flex;justify-content:space-between;font-size:14px;margin-bottom:3px}.bar .bl span{color:var(--mute)}
+.bar .bt{height:12px;border-radius:99px;background:var(--line);overflow:hidden}
+.bar .bf{height:100%;border-radius:99px;background:var(--acc)}
+.badges{display:flex;flex-wrap:wrap;gap:10px}
+.badge{width:96px;display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center;font-size:12.5px;color:var(--mute)}
+.badge .bc{width:64px;height:64px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:18px;border:3px dashed var(--line);color:var(--line)}
+.badge.on{color:var(--ink)}.badge.on .bc{border:3px solid var(--acc);background:var(--accSoft);color:var(--acc)}
+.swstat{text-align:center;color:var(--mute);font-size:14px;margin:14px 0 0}
+.swhelp{text-align:center;color:var(--mute);font-size:13.5px;max-width:440px;margin:6px auto 0}
+.srow{display:flex;gap:12px;align-items:center;border-bottom:1px solid var(--line);padding:12px 0}
+.srow>div{flex:1}
+.srow .sent{font-size:26px}
+.sayw{padding-top:22px;padding-bottom:80px;max-width:900px}
+#sayBox .sent{font-size:44px;line-height:2;margin-top:22px}
+#sayBox .sent rt{font-size:16px}
+#sayBox .en{font-size:20px;margin:8px 0 22px}
+.bigplay{display:flex;gap:12px;flex-wrap:wrap}
+.bigplay button{border:0;border-radius:999px;padding:16px 28px;min-height:56px;font-size:19px;font-weight:800;background:var(--acc);color:#fff;display:inline-flex;gap:10px;align-items:center}
+.bigplay button.alt{background:transparent;color:var(--acc);border:2px solid var(--acc)}
+.bigplay svg{width:24px;height:24px}
+#lList{max-width:900px;padding-bottom:80px;margin-top:18px}
+body.inner #sub{display:none}
+body.inner header .wrap{padding-bottom:18px}
+body.inner header h1{font-size:clamp(26px,4vw,36px)}
+.subgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;max-width:900px;padding-bottom:70px}
+.pickh{grid-column:1/-1;margin:4px 0 0;color:var(--mute);font-size:16px}
+.stile{border:2px solid var(--line);background:var(--card);border-radius:16px;padding:18px;text-align:left;display:grid;gap:4px;min-height:110px;align-content:end}
+.stile:hover{border-color:var(--acc)}
+.stile b{font-size:19px;line-height:1.2}.stile .zh{font-size:18px;color:var(--acc)}.stile small{color:var(--mute);font-size:13.5px}
+.h1zh{font-size:22px;margin-top:6px;opacity:.9}
+header .wrap{padding-top:56px}
+@media(max-width:700px){.hr{align-items:flex-start}}
 </style>
 <header>
   <div class="wrap">
     <div>
-      <h1 class="zh" id="title">華語句子讀寫練習</h1>
-      <p id="sub">Learn to read Chinese through real sentences. Sorted by TBCL level, then verbs, nouns and adjectives. Pick sentences, then export A4 worksheets.</p>
+      <h1 id="title">Daily Dose of Mandarin</h1>
+      <div class="zh h1zh" id="titleZh">每日華語</div>
+      <p id="sub"></p>
     </div>
-    <div class="seg" role="group" aria-label="版本 Version">
-      <button id="vStd" aria-pressed="true">一般版 Standard</button>
-      <button id="vFun" aria-pressed="false">爆笑版 Super fun</button>
+    <div class="hr">
+      <div class="lang" role="group" aria-label="Language 語言">
+        <button id="lEn" aria-pressed="true" lang="en">English</button>
+        <button id="lZh" aria-pressed="false" lang="zh-Hant">中文</button>
+      </div>
+      <div class="seg" role="group" id="vGroup" aria-label="Version">
+        <button id="vStd" aria-pressed="true" data-t="vStd">Standard</button>
+        <button id="vFun" aria-pressed="false" data-t="vFun">Super fun</button>
+      </div>
     </div>
   </div>
+  <nav class="tabs wrap" aria-label="Sections">
+    <button data-go="" data-tab="swipe" data-t="tabSwipe">Swipe cards</button>
+    <button data-go="topics" data-tab="topics" data-t="tabTopics">Topics</button>
+    <button data-go="typing" data-tab="typing" data-t="tabType">Typing practice</button>
+    <button data-go="export" data-tab="export" data-t="tabPdf">PDF worksheets</button>
+    <button data-go="vault" data-tab="vault" id="navSaved">Vault</button>
+    <button data-go="progress" data-tab="progress" data-t="tabProg">Progress</button>
+  </nav>
 </header>
 
+<section id="home" class="view" aria-label="Home">
+  <div class="wrap homegrid">
+    <button class="tile" data-go="daily-life"><b data-t="tDaily">Daily life</b><span class="zh">日常生活</span><small data-t="tDailyD">Greetings, shopping, food, transport, housing, the doctor</small></button>
+    <button class="tile" data-go="factory"><b data-t="tFactory">Factory</b><span class="zh">工廠</span><small data-t="tFactoryD">Clocking in, safety, machines, quality, leave, pay</small></button>
+    <button class="tile" data-go="finance"><b data-t="tFinance">Finance</b><span class="zh">金融</span><small data-t="tFinanceD">Sending money, exchange, ATM, loans, interest, stocks, crypto</small></button>
+    <button class="tile" data-go="medical"><b data-t="tMedical">Health & medical</b><span class="zh">醫療</span><small data-t="tMedicalD">Symptoms, registration, NHI card, the doctor, the pharmacy, emergencies</small></button>
+    <button class="tile" data-go="flirting"><b data-t="tFlirt">Flirting & dating</b><span class="zh">搭訕約會</span><small data-t="tFlirtD">Starting a conversation, compliments, asking someone out, texting</small></button>
+    <button class="tile" data-go="friends"><b data-t="tFriends">Friends</b><span class="zh">朋友問候</span><small data-t="tFriendsD">Saying hi, catching up, making plans, birthdays, cheering someone up</small></button>
+    <button class="tile" data-go="grandma"><b data-t="tGrandma">Things Grandma says</b><span class="zh">阿嬤語錄</span><small data-t="tGrandmaD">Have you eaten? Wear more clothes! Go to bed early!</small></button>
+    <button class="tile" data-go="kids"><b data-t="tKids">Talking to kids</b><span class="zh">跟小孩說話</span><small data-t="tKidsD">Mornings, mealtimes, playing safely, bedtime</small></button>
+    <button class="tile" data-go="complaining"><b data-t="tComplain">Complaining</b><span class="zh">抱怨</span><small data-t="tComplainD">Work, weather, traffic and everyday annoyances</small></button>
+    <button class="tile" data-go="swearing"><b data-t="tSwear">Swear words</b><span class="zh">實用髒話</span><small data-t="tSwearD">What people really say — and when not to say it</small></button>
+  </div>
+</section>
+
+<section id="learn" class="view hide" aria-label="Sentences">
+  <div class="wrap">
+    <div class="lhead">
+      <button class="ghost" data-go="topics" data-t="back">← All topics</button>
+      <h2 id="lTitle"></h2>
+      <button class="ghost hide" id="shuffle" data-t="shuffle">Shuffle again</button>
+      <button class="ghost" id="toExport" data-t="toExport">Make a worksheet</button>
+    </div>
+    <div class="rowc" id="lSubs"></div>
+    <div id="lList" aria-live="polite"></div>
+  </div>
+</section>
+
+<section id="swipeView" class="view hide" aria-label="Swipe cards">
+  <div class="wrap swp">
+    <div class="lhead">
+      <h2 id="swTitle"></h2>
+      <label class="fl" id="myLvBox"><span class="lab" data-t="levelLbl">My level</span><select id="myLv"></select></label>
+    </div>
+    <div id="lvPick" class="hide"><p class="pickh" data-t="lvQ">What's your level?</p><div class="subgrid" id="lvTiles"></div></div>
+    <div id="intPick" class="hide">
+      <p class="pickh" data-t="intQ">What do you want to use Chinese for? Pick up to 3.</p>
+      <div class="intgrid" id="intTiles"></div>
+      <label class="funsw"><input type="checkbox" id="funSw"><span class="knob" aria-hidden="true"></span><span><b data-t="funT">Make it funny</b><small data-t="funD">Every sentence becomes a joke</small></span></label>
+      <div class="trow"><button class="btn" id="intGo" style="flex:1" data-t="intGo">Continue</button><button class="ghost" id="intSkip" data-t="intSkip">Skip — surprise me</button></div>
+    </div>
+    <div id="myTopics" class="mytop hide"><span id="myTopicsTxt"></span><button class="ghost sm2" id="intEdit" data-t="intEdit">Edit</button><button class="ghost sm2" id="intClear" data-t="intClear">Clear my interests</button></div>
+    <div id="deckBox">
+      <div class="deck" id="deck"></div>
+      <div class="acts">
+        <button class="act no" id="aNo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg><span data-t="again">Again</span></button>
+        <button class="act sm" id="aLike" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z" fill="currentColor"/></svg><span data-t="like">Like</span></button>
+        <button class="act sm" id="aSave" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z" fill="currentColor"/></svg><span data-t="save">Save</span></button>
+        <button class="act sm" id="aShare"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 13v7h14v-7" stroke="currentColor" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-t="share">Share</span></button>
+        <button class="act yes" id="aYes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-t="got">Got it</span></button>
+      </div>
+      <p class="swstat" id="swStat"></p>
+      <p class="swhelp" data-t="swHelp">Read it first, then tap the card to see pinyin and English. Swipe right if you understood, left to see it again.</p>
+    </div>
+  </div>
+</section>
+
+<section id="typeView" class="view hide" aria-label="Typing practice">
+  <div class="wrap swp">
+    <div class="lhead">
+      <h2 data-t="typeTitle">Typing practice</h2>
+      <label class="fl"><span class="lab" data-t="levelLbl">My level</span><select id="tLv"></select></label>
+    </div>
+    <div class="seg2" role="group" aria-label="Mode">
+      <button id="tmB" aria-pressed="true"><b data-t="tBeg">Beginner</b><small data-t="tBegD">Pick the right pinyin</small></button>
+      <button id="tmI" aria-pressed="false"><b data-t="tInt">Intermediate</b><small data-t="tIntD">Type the pinyin yourself</small></button>
+    </div>
+    <label class="chk hide" id="toneBox"><input type="checkbox" id="tTone" checked><span data-t="tTone">Check tones (type 1–4, or tone marks; 5 or nothing for neutral)</span></label>
+    <div id="tBox" class="tbox"></div>
+    <p class="swstat" id="tStat"></p>
+  </div>
+</section>
+
+<div id="shareModal" class="modal hide" role="dialog" aria-modal="true" aria-labelledby="shTitle">
+  <div class="mbox">
+    <div class="lhead" style="padding:0 0 10px"><h2 id="shTitle" data-t="shareTitle">Share this card</h2><button class="ghost" id="shClose" data-t="close">Close</button></div>
+    <img id="shImg" alt="" class="shimg">
+    <div class="shbtns">
+      <a class="shb" id="shWa" target="_blank" rel="noopener">WhatsApp</a>
+      <a class="shb" id="shLine" target="_blank" rel="noopener">LINE</a>
+      <a class="shb" id="shFb" target="_blank" rel="noopener">Facebook</a>
+      <button class="shb" id="shDl" data-t="shDl">Save image (for Instagram)</button>
+      <button class="shb" id="shCopy" data-t="shCopy">Copy text and link</button>
+    </div>
+    <p class="swhelp" id="shMsg"></p>
+  </div>
+</div>
+
+<section id="savedView" class="view hide" aria-label="Vault">
+  <div class="wrap">
+    <div class="lhead">
+      <h2 data-t="vaultTitle">Your vault</h2>
+      <button class="ghost" id="savedExport" data-t="vaultExport">Make a worksheet from this list</button>
+    </div>
+    <div class="seg2" role="group" aria-label="List" style="max-width:520px">
+      <button id="vLiked" aria-pressed="true"><b id="vLikedN">Liked</b><small data-t="vLikedD">Sentences you loved</small></button>
+      <button id="vSaved" aria-pressed="false"><b id="vSavedN">Saved</b><small data-t="vSavedD">Sentences to practise</small></button>
+    </div>
+    <div id="savedList"></div>
+  </div>
+</section>
+
+<section id="progView" class="view hide" aria-label="Progress">
+  <div class="wrap prog">
+    <div class="lhead"><h2 data-t="progTitle">Your progress</h2></div>
+    <div class="phero">
+      <div class="ring" id="pRing"></div>
+      <div class="pstats" id="pStats"></div>
+    </div>
+    <h3 data-t="pDays">Last 14 days</h3>
+    <div class="days" id="pDays"></div>
+    <p class="legend2"><span class="k g"></span><span data-t="pGot">Understood</span><span class="k a"></span><span data-t="pAgain">See again</span></p>
+    <div class="pcols">
+      <div><h3 data-t="pTopics">By topic</h3><div id="pTopics"></div></div>
+      <div><h3 data-t="pLevels">By level</h3><div id="pLevels"></div></div>
+    </div>
+    <h3 data-t="pType">Typing practice</h3>
+    <div class="pstats" id="pType"></div>
+    <h3 data-t="pBadges">Milestones</h3>
+    <div class="badges" id="pBadges"></div>
+    <p class="swhelp" style="max-width:none;text-align:left" data-t="pNote">Your progress is saved in this browser on this device.</p>
+  </div>
+</section>
+
+<section id="sayView" class="view hide" aria-label="Listen">
+  <div class="wrap sayw">
+    <button class="ghost" data-go="" data-t="backCards">← Swipe cards</button>
+    <div id="sayBox"></div>
+  </div>
+</section>
+
+<div id="exportView" class="view hide">
 <style>
 .ctl{border-bottom:1px solid var(--line);padding:18px 0 14px;background:var(--bg)}
 .ctl .wrap{display:grid;gap:12px}
@@ -57,16 +347,20 @@ header p{margin:8px 0 0;max-width:60ch;font-size:17px;opacity:.92}
 select{border:1.5px solid var(--line);background:var(--card);border-radius:10px;padding:8px 10px;min-height:40px;font-size:16px}
 .ghost{border:1.5px solid var(--line);background:transparent;border-radius:10px;padding:7px 12px;min-height:40px;font-size:14px}
 </style>
-<section class="ctl" aria-label="篩選 Filters">
+<section class="ctl" aria-label="Filters">
   <div class="wrap">
-    <div class="rowc"><span class="lab">主題 Topic</span><span id="cats" class="rowc"></span></div>
-    <div class="rowc"><span class="lab">子題 Subtopic</span><span id="subs" class="rowc"></span></div>
+    <div class="rowc"><span class="lab" data-t="topic">Topic</span><span id="cats" class="rowc"></span></div>
+    <div class="rowc"><span class="lab" data-t="subtopic">Subtopic</span><span id="subs" class="rowc"></span></div>
     <div class="rowc">
-      <span class="lab">等級 Level</span>
-      <select id="lvMin" aria-label="最低等級"></select><span>—</span><select id="lvMax" aria-label="最高等級"></select>
-      <button class="ghost" id="selAll">全選目前列表 Select all</button>
-      <button class="ghost" id="selNone">清除勾選 Clear</button>
+      <span class="lab fl"><span data-t="level">Level</span><button class="info" data-h="level" aria-expanded="false">!</button></span>
+      <select id="lvMin" aria-label="Lowest level"></select><span>—</span><select id="lvMax" aria-label="Highest level"></select>
+      <button class="ghost" id="selAll" data-t="selAll">Select all shown</button>
+      <button class="ghost" id="selNone" data-t="selNone">Clear selection</button>
+      <span class="lab fl" style="margin-left:auto"><span data-t="speed">Voice speed</span></span>
+      <select id="rate"><option value="1" data-t="sp1">Normal</option><option value="0.75" data-t="sp2">Slow</option><option value="0.55" data-t="sp3">Very slow</option></select>
     </div>
+    <p class="vnote hide" id="vnote"></p>
+    <div class="tip hide" data-tip="level"></div>
   </div>
 </section>
 
@@ -82,6 +376,10 @@ main .wrap{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:28px;paddi
 .sent ruby{ruby-position:over;margin-right:1px}
 .sent rt{font-family:"Source Sans 3",sans-serif;font-size:12px;color:var(--mute);letter-spacing:0}
 .sent .fw{color:var(--acc)}
+.say{align-self:center;margin-left:10px;width:40px;height:40px;border-radius:50%;border:2px solid var(--acc);background:transparent;color:var(--acc);display:inline-flex;align-items:center;justify-content:center;padding:0;flex:none}
+.say svg{width:20px;height:20px}
+.say.on{background:var(--acc);color:#fff}
+.vnote{margin:0;font-size:13.5px;color:var(--acc)}
 .sent .lat{font-family:"Source Sans 3",sans-serif;font-size:20px;margin:0 3px}
 .en{grid-column:2;font-size:15.5px;color:var(--ink);opacity:.85}
 .meta{grid-column:2;display:flex;flex-wrap:wrap;gap:6px;font-size:13px;color:var(--mute)}
@@ -97,63 +395,107 @@ main .wrap{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:28px;paddi
     </div>
 
 <style>
-aside{align-self:start;position:sticky;top:16px;border:2px solid var(--ink);border-radius:16px;padding:18px;background:var(--card)}
-@media(max-width:980px){aside{position:static}}
-aside h2{margin:0 0 4px;font-size:22px}
-aside .note{font-size:13.5px;color:var(--mute);margin:0 0 12px}
-.fld{display:grid;gap:6px;margin:12px 0}
+aside{align-self:start;position:sticky;top:16px;max-height:calc(100vh - 32px);max-height:calc(100dvh - 32px);overflow-y:auto;overscroll-behavior:contain;scrollbar-gutter:stable;border:2px solid var(--ink);border-radius:16px;padding:18px 18px 0;background:var(--card)}
+aside::-webkit-scrollbar{width:10px}aside::-webkit-scrollbar-thumb{background:var(--line);border-radius:10px;border:2px solid var(--card)}
+aside .go{position:sticky;bottom:0;background:var(--card);padding:12px 0 16px;margin-top:8px;border-top:1px solid var(--line);box-shadow:0 -10px 14px -10px rgba(0,0,0,.12)}
+@media(max-width:980px){aside{position:static;max-height:none;overflow:visible}}
+aside h2{margin:0 0 2px;font-size:20px}
+aside .note{font-size:13.5px;color:var(--mute);margin:0 0 6px}
+.fld{display:grid;gap:5px;margin:9px 0}
 .fld>span{font-size:13px;font-weight:700;color:var(--mute)}
 .modes{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.mode{border:2px solid var(--line);border-radius:12px;padding:10px;text-align:left;background:transparent;min-height:44px}
+.mode{border:2px solid var(--line);border-radius:12px;padding:8px 10px;text-align:left;background:transparent;min-height:44px}
 .mode b{display:block;font-size:15px}.mode small{color:var(--mute);font-size:12.5px;line-height:1.3;display:block}
 .mode[aria-pressed=true]{border-color:var(--acc);background:var(--accSoft)}
 .chk{display:flex;gap:8px;align-items:center;font-size:15px;min-height:32px}
 .chk input{width:20px;height:20px;accent-color:var(--acc)}
 input[type=text]{border:1.5px solid var(--line);background:var(--bg);border-radius:10px;padding:8px 10px;font-size:16px;width:100%}
-.go{display:grid;gap:8px;margin-top:16px}
-.btn{border:0;border-radius:12px;padding:12px 16px;min-height:48px;font-weight:800;font-size:16px;background:var(--acc);color:#fff}
+.go{display:grid;gap:8px}
+.btn{border:0;border-radius:12px;padding:10px 16px;min-height:44px;font-weight:800;font-size:16px;background:var(--acc);color:#fff}
 .btn.alt{background:transparent;color:var(--ink);border:2px solid var(--ink)}
 .btn:disabled{opacity:.45;cursor:not-allowed}
 #msg{font-size:13.5px;color:var(--mute);min-height:1.2em}
+.fl{display:flex;align-items:center;gap:8px}
+.info{flex:none;width:26px;height:26px;border-radius:50%;border:2px solid var(--acc);background:transparent;color:var(--acc);font-weight:800;font-size:14px;line-height:1;padding:0;position:relative}
+.info::after{content:"";position:absolute;inset:-9px}
+.info[aria-expanded=true]{background:var(--acc);color:#fff}
+.tip{border:1.5px solid var(--acc);background:var(--accSoft);border-radius:12px;padding:12px;font-size:14px;line-height:1.45;color:var(--ink)}
+.tip p{margin:0 0 8px}
+.tip .ill{background:#fff;color:#141414;border-radius:8px;padding:10px;display:grid;gap:8px;overflow-x:auto}
+.tip .ill small{color:#666;font-size:12px}
+.mrow{display:flex}
+.mc{position:relative;width:24px;height:24px;flex:none;box-sizing:border-box;border:1px solid #d24b3f;margin-left:-1px}
+.mrow{padding-left:1px}
+.mrow+.mrow .mc{border-top:0}
+.mc svg{position:absolute;inset:0;width:100%;height:100%}
+.mc i{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-style:normal;font-family:TWKai,serif;font-size:19px;line-height:1}
+.mc i.g{color:#c3c3c3}
+.mu{display:flex;flex-direction:column;align-items:center;width:24px;font-family:TWKai,serif;font-size:19px;line-height:1.1}
+.mu small{font-family:"Source Sans 3",sans-serif;font-size:10px;color:#444}
+.mpage{width:150px;height:200px;border:1px solid #bbb;position:relative;font-size:9px;background:#fff;color:#333;padding:22px 10px}
+.mpage .t1{position:absolute;top:6px;left:8px}.mpage .t2{position:absolute;top:6px;right:8px;color:#b8322a;font-weight:700}
+.mpage .pn{position:absolute;bottom:6px;right:8px}
+.mpage .nm{display:flex;gap:8px}.mpage .nm span{flex:1;border-bottom:1px solid #888}
+.mpage .ln{height:10px;background:repeating-linear-gradient(90deg,#f1c9c4 0 10px,#fff 10px 11px);margin-top:9px}
+.mtop{display:flex;align-items:baseline;gap:6px;font-size:12px;white-space:nowrap}.mtop b{font-size:13px}.mtop .lvb{border:1px solid #141414;border-radius:3px;padding:0 3px;font-size:10px;font-weight:700}.mtop .sq{margin-left:auto;color:#666}
+.flex3{display:flex;gap:14px;flex-wrap:wrap}.flex3>div{display:grid;gap:4px;justify-items:center}
 .hide{display:none!important}
 </style>
-    <aside aria-label="匯出 Export">
-      <h2>匯出練習頁</h2>
-      <p class="note" id="count">已選 0 句</p>
-      <div class="fld"><span>模式 Mode</span>
+    <aside aria-label="Export">
+      <h2 data-t="expTitle">Export worksheets</h2>
+      <p class="note" id="count"></p>
+      <div class="fld"><span class="fl"><span data-t="mode">Mode</span><button class="info" data-h="mode" aria-expanded="false">!</button></span>
+        <div class="tip hide" data-tip="mode"></div>
         <div class="modes">
-          <button class="mode" id="mChar" aria-pressed="true"><b>單字練習</b><small>每個字一次，不重複；範字在最左格</small></button>
-          <button class="mode" id="mSent" aria-pressed="false"><b>抄寫句子</b><small>句子在上，拼音在每個字下面</small></button>
+          <button class="mode" id="mChar" aria-pressed="true"><b data-t="mChar">Character practice</b><small data-t="mCharD">Each character once, model in the first cell</small></button>
+          <button class="mode" id="mSent" aria-pressed="false"><b data-t="mSent">Sentence copying</b><small data-t="mSentD">Sentence on top, pinyin under each character</small></button>
         </div>
       </div>
-      <div class="fld"><span>格子 Grid</span>
-        <select id="grid"><option value="tian">田字格</option><option value="mi">米字格</option><option value="plain">方格</option></select>
+      <div class="fld"><span class="fl"><span data-t="wsLang">Translation line</span><button class="info" data-h="wsLang" aria-expanded="false">!</button></span>
+        <div class="tip hide" data-tip="wsLang"></div>
+        <select id="wsLang"></select>
+      </div>
+      <div class="fld"><span class="fl"><span data-t="grid">Grid</span><button class="info" data-h="grid" aria-expanded="false">!</button></span>
+        <div class="tip hide" data-tip="grid"></div>
+        <select id="grid"><option value="tian" data-t="gTian">Tian grid 田字格 (cross)</option><option value="mi" data-t="gMi">Mi grid 米字格 (cross + diagonals)</option><option value="plain" data-t="gPlain">Plain squares</option></select>
       </div>
       <div class="fld" id="fChar">
-        <span>描紅格數 Tracing cells</span>
+        <span class="fl"><span data-t="trace">Tracing cells</span><button class="info" data-h="trace" aria-expanded="false">!</button></span>
+        <div class="tip hide" data-tip="trace"></div>
         <select id="trace"><option>0</option><option>2</option><option>3</option><option selected>4</option><option>6</option><option>12</option></select>
-        <span>每字行數 Rows per character</span>
-        <select id="rows"><option value="1">1 行</option><option value="2">2 行</option></select>
-        <label class="chk"><input type="checkbox" id="showSeq" checked>顯示筆畫數與筆順 Stroke count &amp; order</label>
+        <span class="fl"><span data-t="rows">Rows per character</span><button class="info" data-h="rows" aria-expanded="false">!</button></span>
+        <div class="tip hide" data-tip="rows"></div>
+        <select id="rows"><option value="1" data-t="row1">1 row</option><option value="2" data-t="row2">2 rows</option></select>
+        <div class="fl"><label class="chk"><input type="checkbox" id="showSeq" checked><span data-t="showSeq">Stroke count &amp; stroke order</span></label><button class="info" data-h="showSeq" aria-expanded="false">!</button></div>
+        <div class="tip hide" data-tip="showSeq"></div>
       </div>
       <div class="fld hide" id="fSent">
-        <label class="chk"><input type="checkbox" id="showEn" checked>顯示英文翻譯 English translation</label>
-        <label class="chk"><input type="checkbox" id="traceRow" checked>第一遍描紅 Trace the first copy</label>
-        <span>每句練習遍數 Copies per sentence</span>
+        <div class="fl"><label class="chk"><input type="checkbox" id="showEn" checked><span data-t="showEn">English translation</span></label><button class="info" data-h="showEn" aria-expanded="false">!</button></div>
+        <div class="tip hide" data-tip="showEn"></div>
+        <div class="fl"><label class="chk"><input type="checkbox" id="qrOn" checked><span data-t="qrOn">QR code to hear each sentence</span></label><button class="info" data-h="qrOn" aria-expanded="false">!</button></div>
+        <div class="tip hide" data-tip="qrOn"></div>
+        <input type="text" id="qrBase" aria-label="QR link address" placeholder="https://chinese-sentence-reader.pages.dev/">
+        <div class="fl"><label class="chk"><input type="checkbox" id="pyRow" checked><span data-t="pyRow">Pinyin above every practice cell</span></label><button class="info" data-h="pyRow" aria-expanded="false">!</button></div>
+        <div class="tip hide" data-tip="pyRow"></div>
+        <div class="fl"><label class="chk"><input type="checkbox" id="traceRow" checked><span data-t="traceRow">Trace the first copy</span></label><button class="info" data-h="traceRow" aria-expanded="false">!</button></div>
+        <div class="tip hide" data-tip="traceRow"></div>
+        <span class="fl"><span data-t="copies">Copies per sentence</span><button class="info" data-h="copies" aria-expanded="false">!</button></span>
+        <div class="tip hide" data-tip="copies"></div>
         <select id="copies"><option>1</option><option selected>2</option><option>3</option></select>
       </div>
-      <div class="fld"><span>頁首 Header</span>
-        <input type="text" id="wsTitle" value="Chinese Writing Practice" aria-label="左上標題">
-        <label class="chk"><input type="checkbox" id="showTopic" checked>右上角顯示主題 Topic at top right</label>
-        <input type="text" id="topicText" value="" placeholder="自動帶入所選主題" aria-label="右上主題文字">
-        <label class="chk"><input type="checkbox" id="showName" checked>第一頁加姓名／日期欄 Name &amp; date line</label>
+      <div class="fld"><span class="fl"><span data-t="header">Page header</span><button class="info" data-h="header" aria-expanded="false">!</button></span>
+        <div class="tip hide" data-tip="header"></div>
+        <input type="text" id="wsTitle" value="Chinese Writing Practice" aria-label="Title at top left">
+        <label class="chk"><input type="checkbox" id="showTopic" checked><span data-t="showTopic">Topic at top right</span></label>
+        <input type="text" id="topicText" value="" aria-label="Topic text at top right">
+        <label class="chk"><input type="checkbox" id="showName" checked><span data-t="showName">Name &amp; date line on page 1</span></label>
       </div>
       <div class="go">
-        <button class="btn" id="pdf">下載 A4 PDF</button>
-        <button class="btn alt" id="preview">預覽 A4 頁面 Preview</button>
-        <button class="btn alt hide" id="dl">下載 HTML</button>
-        <button class="btn alt hide" id="copy">複製 HTML</button>
-        <button class="btn alt hide" id="print">列印 Print</button>
+        <button class="btn" id="pdf" data-t="pdf">Download A4 PDF</button>
+        <button class="btn alt" id="preview" data-t="preview">Preview pages</button>
+        <button class="btn alt hide" id="dl" data-t="dl">Download HTML</button>
+        <button class="btn alt hide" id="copy" data-t="copy">Copy HTML</button>
+        <button class="btn alt hide" id="print" data-t="print">Print</button>
         <div id="msg"></div>
       </div>
     </aside>
@@ -168,24 +510,25 @@ input[type=text]{border:1.5px solid var(--line);background:var(--bg);border-radi
 footer{border-top:1px solid var(--line);padding:22px 0 40px;font-size:13px;color:var(--mute)}
 footer p{margin:4px 0;max-width:110ch}
 </style>
-<section id="pv" class="hide" aria-label="預覽 Preview">
+<section id="pv" class="hide" aria-label="Preview">
   <div class="wrap">
-    <h2 id="pvTitle">預覽</h2>
+    <h2 id="pvTitle"></h2>
     <div id="pages"></div>
   </div>
 </section>
+</div>
 <footer>
   <div class="wrap">
-    <p>詞彙與字的分級：臺灣華語文能力基準（TBCL）華語文詞表 2026 修訂版、漢字表（國家教育研究院）。詞性標註與英文解釋為本工具自編；詞表未收錄的詞，等級以句中最難的字計算，標示「表外」者為漢字表未收錄的字。</p>
-    <p>字型「全字庫正楷體 TW-Kai」與筆畫、筆順資料：CNS11643 中文標準交換碼全字庫（國家發展委員會），依政府資料開放授權條款第1版釋出，<a href="https://data.gov.tw/license">data.gov.tw/license</a>。PDF 拉丁字型 Source Sans 3（Adobe，SIL Open Font License 1.1）。</p>
+    <p data-t="foot1">Levels: TBCL (Taiwan Benchmarks for the Chinese Language) vocabulary list, 2026 revision, and character list, National Academy for Educational Research. Part-of-speech tags and English meanings were written for this tool. Words not in the TBCL list take the level of their hardest character; "Beyond list" marks characters outside the TBCL character list.</p>
+    <p><span data-t="foot2">Font TW-Kai and stroke data: CNS11643 full character database, National Development Council, released under the Open Government Data License v1.0,</span> <a href="https://data.gov.tw/license">data.gov.tw/license</a>. <span data-t="foot3">PDF Latin font: Source Sans 3 (Adobe, SIL Open Font License 1.1).</span></p>
   </div>
 </footer>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
-    <symbol id="ws-tian" viewBox="0 0 100 100"><rect x="0" y="0" width="100" height="100" fill="none" stroke="#d24b3f" stroke-width="2"/><path d="M50 0V100M0 50H100" stroke="#e9a49c" stroke-width="1" stroke-dasharray="4 4" fill="none"/></symbol>
-    <symbol id="ws-mi" viewBox="0 0 100 100"><rect x="0" y="0" width="100" height="100" fill="none" stroke="#d24b3f" stroke-width="2"/><path d="M50 0V100M0 50H100M0 0L100 100M100 0L0 100" stroke="#e9a49c" stroke-width="1" stroke-dasharray="4 4" fill="none"/></symbol>
-    <symbol id="ws-plain" viewBox="0 0 100 100"><rect x="0" y="0" width="100" height="100" fill="none" stroke="#d24b3f" stroke-width="2"/></symbol>
+    <symbol id="ws-tian" viewBox="0 0 100 100"><path d="M50 0V100M0 50H100" stroke="#e9a49c" stroke-width="1" vector-effect="non-scaling-stroke" stroke-dasharray="3 3" fill="none"/></symbol>
+    <symbol id="ws-mi" viewBox="0 0 100 100"><path d="M50 0V100M0 50H100M0 0L100 100M100 0L0 100" stroke="#e9a49c" stroke-width="1" vector-effect="non-scaling-stroke" stroke-dasharray="3 3" fill="none"/></symbol>
+    <symbol id="ws-plain" viewBox="0 0 100 100"></symbol>
   </defs>
 </svg>
 
@@ -199,46 +542,259 @@ footer p{margin:4px 0;max-width:110ch}
 .ws-name{height:9mm;display:flex;gap:10mm;font-size:3.6mm;align-items:flex-start}
 .ws-name span{flex:1;border-bottom:.25mm solid #888;padding-bottom:1mm}
 .ws-z{font-family:TWKai,"DFKai-SB",BiauKai,"標楷體","Kaiti TC",serif}
-.ws-cell{position:relative;flex:none}
+.ws-cell{position:relative;flex:none;box-sizing:border-box;border-right:.3mm solid #d24b3f;border-bottom:.3mm solid #d24b3f}
+.ws-row{border-left:.3mm solid #d24b3f;border-top:.3mm solid #d24b3f;width:max-content}
+.ws-row+.ws-row{border-top:0}
 .ws-cell svg{position:absolute;inset:0;width:100%;height:100%}
 .ws-cell i{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-style:normal;line-height:1}
 .ws-cell i.g{color:#c3c3c3}
 .ws-cell i.l{font-family:"Source Sans 3",Arial,sans-serif;font-size:3.6mm!important}
-.ws-row{display:flex}
-.ws-cb{height:24mm}
-.ws-cb.r2{height:38mm}
-.ws-ch{height:6.5mm;display:flex;align-items:baseline;gap:3mm;font-size:3.5mm;white-space:nowrap;overflow:hidden}
-.ws-ch b{font-size:4.2mm}
-.ws-ch .lv{border:.25mm solid #141414;border-radius:1mm;padding:0 1.2mm;font-size:3mm;font-weight:700}
-.ws-ch .sq{margin-left:auto;color:#666;font-size:3.2mm;letter-spacing:.3mm}
+.ws-row{display:flex;box-sizing:content-box}
+.ws-cb{height:25mm}
+.ws-cb.r2{height:39mm}
+.ws-ch{height:7.5mm;display:flex;align-items:baseline;gap:3mm;font-size:4.2mm;white-space:nowrap;overflow:hidden}
+.ws-ch b{font-size:5mm}
+.ws-ch .lv{border:.25mm solid #141414;border-radius:1mm;padding:0 1.2mm;font-size:3.4mm;font-weight:700}
+.ws-ch .sq{margin-left:auto;color:#666;font-size:3.6mm;letter-spacing:.3mm}
 .ws-ch .sq em{font-style:normal;font-family:TWKai,serif;font-size:3.6mm;color:#333}
 .ws-sb{margin-bottom:5mm}
 .ws-model{display:flex;flex-wrap:wrap}
-.ws-u{width:12mm;height:12.5mm;display:flex;flex-direction:column;align-items:center;justify-content:flex-start}
+.ws-u{width:12mm;height:13.5mm;display:flex;flex-direction:column;align-items:center;justify-content:flex-start}
 .ws-u .z{font-size:8.2mm;line-height:8.6mm}
 .ws-u .z.l{font-family:"Source Sans 3",Arial,sans-serif;font-size:4mm;line-height:8.6mm}
-.ws-u .p{font-size:2.9mm;line-height:3.6mm;color:#333;white-space:nowrap}
-.ws-en{font-size:3.5mm;height:5mm;color:#333;font-style:italic;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ws-u .p{font-size:3.6mm;line-height:4.6mm;color:#333;white-space:nowrap}
+.ws-en{font-size:4.2mm;height:6mm;color:#333;font-style:italic;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .ws-gap{height:1.5mm}
+.ws-qr{position:absolute;right:0;top:0;width:22mm;display:flex;flex-direction:column;align-items:center}
+.ws-qr span{font-size:2.6mm;color:#555;margin-top:.5mm}
+.ws-pyb{display:flex;height:5mm;align-items:flex-end;border-bottom:.2mm solid #f0c4bf;width:max-content}
+.ws-pyb span{width:12mm;text-align:center;font-size:3.4mm;line-height:4.4mm;color:#666;white-space:nowrap}
+.ws-pyb+.ws-row{border-top:.3mm solid #d24b3f}
+.ws-en.l2{color:#141414;font-style:normal}
+.ws-l2{height:5mm;font-size:4.2mm;line-height:5mm;white-space:nowrap;overflow:hidden;color:#141414}
+.ws-u .z{position:relative}.ws-u sub.tl{position:absolute;right:-2.4mm;bottom:-1mm;font-size:4.2mm;line-height:1}
+.ws-cell b.tl{position:absolute;right:.4mm;bottom:.2mm;font-size:4.2mm;line-height:1;font-weight:400;color:#c3c3c3}
 </style>
 
 <script>
 {
 const $ = id => document.getElementById(id);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const CATS = [['日常生活','Daily life'],['工廠','Factory'],['金融','Finance']];
+const CATS = [['日常生活','Daily life'],['工廠','Factory'],['金融','Finance'],['醫療','Health & medical'],['搭訕約會','Flirting & dating'],['朋友問候','Friends'],['阿嬤語錄','Things Grandma says'],['跟小孩說話','Talking to kids'],['抱怨','Complaining'],['實用髒話','Swear words']];
 const LEVELS = ['1','1*','2','2*','3','3*','4','4*','5','6','7','表外'];
 const LVN = l => l === '表外' ? 8 : parseInt(l) + (l.includes('*') ? .5 : 0);
-const LVNAME = l => l === '表外' ? '漢字表未收錄 Beyond list' : (LVN(l) < 4 ? '基礎' : LVN(l) < 6 ? '進階' : '精熟') + ' 第' + l + '級';
+const LVNAME = l => l === '表外' ? T('beyond') : (LVN(l) < 4 ? T('lvBasic') : LVN(l) < 6 ? T('lvInter') : T('lvAdv')) + (st.lang === 'zh' ? ' 第' + l + '級' : '');
 const POSR = {V:0, N:1, A:2};
-const POSNAME = {V:'動詞 verb', N:'名詞 noun', A:'形容詞 adjective', '其他':'其他 other', PN:'專有名詞 proper noun'};
+const POSNAME = p => T('pos')[p] || p;
 const SEQ = {1:'一',2:'丨',3:'丿',4:'丶',5:'乛'};
+const I18N = {
+ en:{vStd:'Standard', vFun:'Super fun', topic:'Topic', subtopic:'Subtopic', level:'Level', selAll:'Select all shown', selNone:'Clear selection',
+  expTitle:'Export worksheets', mode:'Mode', mChar:'Character practice', mCharD:'Each character once, model in the first cell',
+  mSent:'Sentence copying', mSentD:'Sentence on top, pinyin under each character', grid:'Grid', gTian:'Tian grid 田字格 (cross)',
+  gMi:'Mi grid 米字格 (cross + diagonals)', gPlain:'Plain squares', trace:'Tracing cells', rows:'Rows per character', row1:'1 row', row2:'2 rows',
+  showSeq:'Stroke count & stroke order', showEn:'English translation', traceRow:'Trace the first copy', copies:'Copies per sentence',
+  header:'Page header', showTopic:'Topic at top right', showName:'Name & date line on page 1', pdf:'Download A4 PDF', preview:'Preview pages',
+  dl:'Download HTML', copy:'Copy HTML', print:'Print',
+  foot1:'Levels: TBCL (Taiwan Benchmarks for the Chinese Language) vocabulary list, 2026 revision, and character list, National Academy for Educational Research. Part-of-speech tags and English meanings were written for this tool. Words not in the TBCL list take the level of their hardest character; "Beyond list" marks characters outside the TBCL character list.',
+  foot2:'Font TW-Kai and stroke data: CNS11643 full character database, National Development Council, released under the Open Government Data License v1.0,',
+  foot3:'PDF Latin font: Source Sans 3 (Adobe, SIL Open Font License 1.1).',
+  title:'Daily Dose of Mandarin', titleFun:'Daily Dose of Mandarin: Super Fun',
+  sub:'Learn to read Chinese through real sentences you can use every day.',
+  subFun:'Same topics, but every sentence is a joke. Pick a topic, laugh, then write it down.',
+  pickTopic:'Choose a topic first', beyond:'Beyond list', lvBasic:'Basic', lvInter:'Intermediate', lvAdv:'Advanced',
+  nSent:n => n === 1 ? '1 sentence' : n + ' sentences', target:'Target word', select:'Select',
+  pos:{V:'verb', N:'noun', A:'adjective', '其他':'other', PN:'proper noun'},
+  intQ:'What do you want to use Chinese for? Pick up to 3.', intGo:'Continue', intSkip:'Skip — surprise me', intEdit:'Edit', intClear:'Clear my interests',
+  funT:'Make it funny', funD:'Every sentence becomes a joke', yourTopics:'Your topics:', allTopics:'All topics',
+  intNames:{daily:['Daily life','生活'], factory:['Work in a factory','工廠'], money:['Money & banking','金融'], health:['Health & doctors','醫療'], dating:['Dating & flirting','約會'], friends:['Making friends','朋友'], family:['Family','家人'], local:['Talk like a local','道地說法']},
+  tabProg:'Progress', vaultTitle:'Your vault', vaultExport:'Make a worksheet from this list', vLikedD:'Sentences you loved', vSavedD:'Sentences to practise',
+  vLikedN:n => `Liked (${n})`, vSavedN:n => `Saved (${n})`, likedEmpty:'Nothing liked yet. Tap the heart on a card to keep it here.',
+  progTitle:'Your progress', pDays:'Last 14 days', pGot:'Understood', pAgain:'See again', pTopics:'By topic', pLevels:'By level', pType:'Typing practice', pBadges:'Milestones',
+  pNote:'Your progress is saved in this browser on this device.',
+  pSeenOf:(t) => `of ${t} sentences seen`, sSeen:'sentences seen', sKnown:'understood', sStreak:'day streak', sBest:'best streak', sToday:'cards today', sLiked:'liked',
+  tBegAcc:'Beginner accuracy', tIntAcc:'Intermediate accuracy', tDone:n => `${n} questions`,
+  badgeSeen:n => `${n} sentences`, badgeStreak:n => `${n}-day streak`,
+  swHead:'Today’s cards', tabSwipe:'Swipe cards', tabType:'Typing practice',
+  typeTitle:'Typing practice', tBeg:'Beginner', tBegD:'Pick the right pinyin', tInt:'Intermediate', tIntD:'Type the pinyin yourself',
+  tTone:'Check tones (type 1–4 or tone marks; 5 or nothing for the neutral tone)',
+  tPick:'Which pinyin is the highlighted character?', tTypeQ:'Type the pinyin for the whole sentence', tPh:'e.g. wo3 yao4 huan4 qian2',
+  tCheck:'Check', tNext:'Next', tReveal:'Show answer', tGood:'Correct!', tBad:'Not quite — the answer is highlighted.',
+  tLegend:'Green: right. Yellow: letters right, tone wrong. Red: letters wrong.',
+  tStat:(c, n, k) => `This session: ${c} of ${n} correct · streak ${k}`,
+  share:'Share', shareTitle:'Share this card', close:'Close', shDl:'Save image (for Instagram)', shCopy:'Copy text and link',
+  shCopied:'Copied. Paste it anywhere.', shSaved:'Image saved. Post it on Instagram from your photos.', shIg:'Instagram has no web share link — save the image, then post it from your photos.', shLink:'This sentence is too long for a picture, so only the link is shared.', tabTopics:'Topics', tabPdf:'PDF worksheets', backCards:'← Swipe cards',
+  navSaved:n => `Vault (${n})`, levelLbl:'My level', lvQ:'What’s your level? You can change it any time.',
+  bands:[['Starter','Levels 1–2'],['Elementary','Level 3'],['Intermediate','Level 4'],['Advanced','Level 5 and up']],
+  again:'Again', got:'Got it', like:'Like', save:'Save', tapReveal:'Read it, then tap to reveal',
+  swHelp:'Read it first, then tap the card to see pinyin and English. Swipe right if you understood, left to see it again. Keyboard: ← again, → got it, space to flip.',
+  stat:(n, g) => `This session: ${n} card${n === 1 ? '' : 's'} · ${g} understood`,
+  savedTitle:'Saved sentences', savedEmpty:'Nothing saved yet. Tap Save on a card to keep it here.', savedExport:'Make a worksheet from saved', remove:'Remove',
+  stampL:'AGAIN', stampR:'GOT IT',
+  navExport:'Export worksheets', tRand:'Random', tRandD:'Swipe through cards picked for your level', tDaily:'Daily life', tDailyD:'Greetings, shopping, food, transport, housing, the doctor',
+  tFactory:'Factory', tFactoryD:'Clocking in, safety, machines, quality, leave, pay', tFinance:'Finance', tFinanceD:'Sending money, exchange, ATM, loans, interest, stocks, crypto',
+  tMedical:'Health & medical', tMedicalD:'Symptoms, registration, NHI card, the doctor, the pharmacy, emergencies',
+  tFlirt:'Flirting & dating', tFlirtD:'Starting a conversation, compliments, asking someone out, texting',
+  tFriends:'Friends', tFriendsD:'Saying hi, catching up, making plans, birthdays, cheering someone up',
+  tGrandma:'Things Grandma says', tGrandmaD:'Have you eaten? Wear more clothes! Go to bed early!',
+  tKids:'Talking to kids', tKidsD:'Mornings, mealtimes, playing safely, bedtime',
+  tComplain:'Complaining', tComplainD:'Work, weather, traffic and everyday annoyances', tSwear:'Swear words', tSwearD:'What people really say — and when not to say it',
+  back:'← All topics', choose:'Choose what you want to practise:', shuffle:'Shuffle again', toExport:'Make a worksheet', randTitle:'Random',
+  listen:'Listen (Chinese only)', speed:'Voice speed', sp1:'Normal', sp2:'Slow', sp3:'Very slow',
+  noVoice:'Your device has no Chinese voice installed, so sentences may not be read aloud. Add a Chinese (Taiwan) voice in your system speech settings.',
+  noTTS:'This browser can’t read text aloud.',
+  none:'No sentences match these filters.', pickSub:'Pick a subtopic above to see its sentences.', nothing:'Pick a subtopic first, then export.', loading:'Loading sentences…', loadFail:'Could not load the sentences. Please reload the page.',
+  countSel:(n, t) => `${n} selected (${t} shown)`, countAll:t => `Nothing ticked: all ${t} sentences shown will be exported`,
+  autoTopic:'Auto: ', pvTitle:(n, m) => `Preview · ${n} A4 portrait page${n === 1 ? '' : 's'} (${m})`,
+  making:'Making PDF…', makingN:(i, n) => `Making PDF… page ${i} of ${n}`, saved:(f, n) => `Downloaded ${f} (A4 portrait, ${n} pages).`,
+  noDl:'This view can’t save files. Open this page on claude.ai and try again.', declined:'Download cancelled.',
+  busy:'A download prompt is already waiting for you. Please answer it first.', fail:'Could not make the PDF: ',
+  htmlSaved:'Downloaded. Open the file in your browser and press “Print / Save as PDF”.', htmlFail:'Downloads don’t work here. Use “Copy HTML” instead.',
+  copied:'Copied. Paste into a text editor, save as .html, then open it in your browser to print.', copyFail:'Copy failed. Open this page in your browser and try again.',
+  barPages:n => `${n} pages · A4 portrait`, barPrint:'Print / Save as PDF', infoAria:'What does this do?', selected:'selected',
+  h_mode:'Character practice lists every character in your sentences once, never repeated. Sentence copying writes out each whole sentence with pinyin, then practice rows.',
+  h_grid:'The guide lines inside each square. They help learners place strokes and keep characters balanced.',
+  h_trace:n => `How many grey characters to trace over after the black model. Right now: ${n}. The rest of the row stays empty for free writing.`,
+  h_rows:n => n === 2 ? 'Each character gets an extra empty row for more practice. Fewer characters fit on a page.' : 'Each character gets one row. More characters fit on a page.',
+  h_showSeq:'Shows how many strokes the character has and the type of each stroke in order (一 horizontal, 丨 vertical, 丿 left-falling, 丶 dot, 乛 turning).',
+  h_showEn:'Prints the English meaning of the sentence under the pinyin.',
+  h_traceRow:'The first practice copy shows the sentence in grey so learners trace it before writing on their own.',
+  h_copies:n => `How many times each sentence is written out. Right now: ${n}.`,
+  h_header:'What prints at the top and bottom of every page. The page number is always at the bottom right.',
+  h_level:'TBCL levels: lower numbers are easier. A sentence takes the level of its hardest word, so learners never meet a word above their level. "Beyond list" means a character outside the TBCL character list.',
+  ex_char:'Character practice', ex_sent:'Sentence copying', ex_1:'1 row', ex_2:'2 rows', ex_on:'On', ex_off:'Off',
+  qrOn:'QR code to hear each sentence', h_qrOn:'Prints a small QR code next to each sentence. Scanning it with a phone opens that sentence and reads it aloud in Chinese. The box below is the website address the QR codes point to; leave it empty to use the default.',
+  scan:'Scan to listen', tap:'Tap to listen', slowBtn:'Slow', notFound:'Sentence not found.',
+  pyRow:'Pinyin above every practice cell', h_pyRow:'Prints the pinyin above each practice square, so learners see how to say every character while they write it, not only in the model sentence.',
+  wsLang:'Translation line', wl_en:'English only', wl_id:'Bahasa Indonesia + English', wl_vi:'Tiếng Việt + English', soon:' (coming soon)',
+  h_wsLang:'English is always printed. If you add a second language, it prints on the line directly above the English line, for sentences and for character meanings. The English line stays where it is.'},
+ zh:{vStd:'一般版', vFun:'爆笑版', topic:'主題', subtopic:'子題', level:'等級', selAll:'全選目前列表', selNone:'清除勾選',
+  expTitle:'匯出練習頁', mode:'模式', mChar:'單字練習', mCharD:'每個字一次，不重複；範字在最左格',
+  mSent:'抄寫句子', mSentD:'句子在上，拼音在每個字下面', grid:'格子', gTian:'田字格', gMi:'米字格', gPlain:'方格',
+  trace:'描紅格數', rows:'每字行數', row1:'1 行', row2:'2 行', showSeq:'顯示筆畫數與筆順', showEn:'顯示英文翻譯', traceRow:'第一遍描紅',
+  copies:'每句練習遍數', header:'頁首', showTopic:'右上角顯示主題', showName:'第一頁加姓名／日期欄', pdf:'下載 A4 PDF', preview:'預覽 A4 頁面',
+  dl:'下載 HTML', copy:'複製 HTML', print:'列印',
+  foot1:'詞彙與字的分級：臺灣華語文能力基準（TBCL）華語文詞表 2026 修訂版、漢字表（國家教育研究院）。詞性標註與英文解釋為本工具自編；詞表未收錄的詞，等級以句中最難的字計算，標示「表外」者為漢字表未收錄的字。',
+  foot2:'字型「全字庫正楷體 TW-Kai」與筆畫、筆順資料：CNS11643 中文標準交換碼全字庫（國家發展委員會），依政府資料開放授權條款第1版釋出，',
+  foot3:'PDF 拉丁字型 Source Sans 3（Adobe，SIL Open Font License 1.1）。',
+  title:'每日華語', titleFun:'每日華語・爆笑版',
+  sub:'用每天用得到的真實句子學讀中文。',
+  subFun:'主題一樣，但每一句都是笑話。選個主題，先笑，再寫。',
+  pickTopic:'請先選主題', beyond:'表外', lvBasic:'基礎', lvInter:'進階', lvAdv:'精熟',
+  nSent:n => n + ' 句', target:'目標詞', select:'選取',
+  pos:{V:'動詞', N:'名詞', A:'形容詞', '其他':'其他', PN:'專有名詞'},
+  intQ:'你想用中文做什麼？最多選 3 個。', intGo:'開始', intSkip:'略過，隨便來', intEdit:'修改', intClear:'清空我的興趣',
+  funT:'搞笑模式', funD:'每一句都變成笑話', yourTopics:'你的主題：', allTopics:'全部主題',
+  intNames:{daily:['生活','Daily life'], factory:['工廠','Work in a factory'], money:['金融','Money & banking'], health:['醫療','Health & doctors'], dating:['搭訕約會','Dating & flirting'], friends:['交朋友','Making friends'], family:['家人','Family'], local:['道地說法','Talk like a local']},
+  tabProg:'學習紀錄', vaultTitle:'我的收藏庫', vaultExport:'把這個清單做成練習頁', vLikedD:'你喜歡的句子', vSavedD:'要練習的句子',
+  vLikedN:n => `喜歡（${n}）`, vSavedN:n => `收藏（${n}）`, likedEmpty:'還沒有喜歡的句子。在卡片上按愛心就會出現在這裡。',
+  progTitle:'學習紀錄', pDays:'最近 14 天', pGot:'看懂', pAgain:'再一次', pTopics:'各主題', pLevels:'各程度', pType:'打字練習', pBadges:'里程碑',
+  pNote:'學習紀錄存在這台裝置的瀏覽器裡。',
+  pSeenOf:(t) => `看過的句子（共 ${t} 句）`, sSeen:'看過的句子', sKnown:'看懂的句子', sStreak:'連續天數', sBest:'最長連續', sToday:'今天滑卡', sLiked:'喜歡',
+  tBegAcc:'初級正確率', tIntAcc:'中級正確率', tDone:n => `${n} 題`,
+  badgeSeen:n => `${n} 句`, badgeStreak:n => `連續 ${n} 天`,
+  swHead:'今日練習', tabSwipe:'隨機滑卡', tabType:'打字練習',
+  typeTitle:'打字練習', tBeg:'初級', tBegD:'選出正確的拼音', tInt:'中級', tIntD:'自己打出拼音',
+  tTone:'檢查聲調（打 1–4 或聲調符號；輕聲打 5 或不打）',
+  tPick:'標出的這個字，拼音是哪一個？', tTypeQ:'打出整句的拼音', tPh:'例如 wo3 yao4 huan4 qian2',
+  tCheck:'檢查', tNext:'下一題', tReveal:'看答案', tGood:'答對了！', tBad:'差一點，正確答案已標出。',
+  tLegend:'綠色：全對。黃色：字母對、聲調錯。紅色：字母錯。',
+  tStat:(c, n, k) => `這次：${n} 題答對 ${c} 題 · 連續答對 ${k}`,
+  share:'分享', shareTitle:'分享這張卡', close:'關閉', shDl:'存圖片（給 IG 用）', shCopy:'複製文字和連結',
+  shCopied:'已複製，可以貼到任何地方。', shSaved:'圖片已存好，到 IG 從相簿發文。', shIg:'IG 沒有網頁分享連結，請先存圖片，再從相簿發文。', shLink:'這句太長放不進圖片，只分享網址。', tabTopics:'主題學習', tabPdf:'PDF 練習單', backCards:'← 回滑卡',
+  navSaved:n => `收藏庫（${n}）`, levelLbl:'我的程度', lvQ:'你的程度是？之後隨時可以改。',
+  bands:[['入門','第 1–2 級'],['初級','第 3 級'],['中級','第 4 級'],['進階','第 5 級以上']],
+  again:'再一次', got:'看懂了', like:'喜歡', save:'收藏', tapReveal:'先讀讀看，再點一下看答案',
+  swHelp:'先自己讀，再點卡片看拼音和英文。看懂就往右滑，要再練就往左滑。鍵盤：← 再一次、→ 看懂了、空白鍵翻面。',
+  stat:(n, g) => `這次：${n} 張 · 看懂 ${g} 張`,
+  savedTitle:'收藏的句子', savedEmpty:'還沒有收藏。在卡片上按「收藏」就會出現在這裡。', savedExport:'把收藏做成練習頁', remove:'移除',
+  stampL:'再一次', stampR:'看懂了',
+  navExport:'匯出練習頁', tRand:'隨機', tRandD:'依你的程度抽卡，左右滑著學', tDaily:'日常生活', tDailyD:'打招呼、買東西、吃飯、交通、租屋、看醫生',
+  tFactory:'工廠', tFactoryD:'打卡、安全、機器、品管、請假、薪水', tFinance:'金融', tFinanceD:'匯款、換錢、ATM、借貸、利息、股票、加密貨幣',
+  tMedical:'醫療', tMedicalD:'常見症狀、掛號、健保卡、看診、拿藥、急診',
+  tFlirt:'搭訕約會', tFlirtD:'開口搭訕、稱讚、約出去、傳訊息、約會',
+  tFriends:'朋友問候', tFriendsD:'打招呼、關心近況、約朋友、生日節日、安慰鼓勵',
+  tGrandma:'阿嬤語錄', tGrandmaD:'吃飽沒？多穿一點！早點睡！',
+  tKids:'跟小孩說話', tKidsD:'起床上學、吃飯、玩耍安全、睡前',
+  tComplain:'抱怨', tComplainD:'工作、天氣、交通、生活小事', tSwear:'實用髒話', tSwearD:'大家真正會說的話，以及什麼時候不能說',
+  back:'← 回首頁', choose:'選一個你想練習的子題：', shuffle:'再抽一次', toExport:'做成練習頁', randTitle:'隨機',
+  listen:'朗讀（只念中文）', speed:'朗讀速度', sp1:'正常', sp2:'慢', sp3:'很慢',
+  noVoice:'這台裝置沒有安裝中文語音，可能無法朗讀。請到系統的語音設定加裝「中文（台灣）」語音。',
+  noTTS:'這個瀏覽器不支援朗讀。',
+  none:'沒有符合的句子。', pickSub:'先在上面點一個子題，就會出現句子。', nothing:'請先選子題再匯出。', loading:'載入句庫中…', loadFail:'句庫載入失敗，請重新整理。',
+  countSel:(n, t) => `已選 ${n} 句（目前列表共 ${t} 句）`, countAll:t => `未勾選：將匯出目前列表全部 ${t} 句`,
+  autoTopic:'自動：', pvTitle:(n, m) => `預覽 · ${n} 頁 A4 直式（${m}）`,
+  making:'產生 PDF 中…', makingN:(i, n) => `產生 PDF 中… ${i} / ${n} 頁`, saved:(f, n) => `已下載 ${f}（A4 直式，${n} 頁）。`,
+  noDl:'這個檢視不能下載檔案。請在 claude.ai 打開這個頁面再按一次。', declined:'已取消下載。',
+  busy:'已有一個下載視窗在等你確認，請先處理它。', fail:'產生 PDF 失敗：',
+  htmlSaved:'已下載。用瀏覽器開啟檔案，按「列印／存成 PDF」。', htmlFail:'這裡無法下載，請改用「複製 HTML」。',
+  copied:'已複製。貼到文字編輯器存成 .html 後用瀏覽器開啟列印。', copyFail:'複製失敗，請在瀏覽器中開啟此頁再試。',
+  barPages:n => `${n} 頁 · A4 直式`, barPrint:'列印／存成 PDF', infoAria:'這是做什麼的？', selected:'目前選擇',
+  h_mode:'單字練習：把所選句子裡的每個字列出來，一個字只出現一次。抄寫句子：整句照抄，句子下面有拼音，再接練習格。',
+  h_grid:'每個格子裡的輔助線，幫助學習者抓筆畫位置和字的比例。',
+  h_trace:n => `黑色範字後面要接幾個淡灰色的描紅字。目前：${n} 格。其餘格子留白自己寫。`,
+  h_rows:n => n === 2 ? '每個字多一整行空格可以練習，但一頁放的字會變少。' : '每個字一行，一頁可以放比較多字。',
+  h_showSeq:'顯示這個字有幾畫，以及每一筆的筆畫類型順序（一 橫、丨 豎、丿 撇、丶 點、乛 折）。',
+  h_showEn:'在拼音下面印出整句的英文意思。',
+  h_traceRow:'第一遍練習格裡會有淡灰色的句子，先描一遍再自己寫。',
+  h_copies:n => `每句要寫幾遍。目前：${n} 遍。`,
+  h_header:'每頁上方和下方要印的內容。頁碼固定在右下角。',
+  h_level:'TBCL 等級：數字越小越簡單。每句的等級取句中最難的詞，所以不會出現超過程度的詞。「表外」是漢字表沒收的字。',
+  ex_char:'單字練習', ex_sent:'抄寫句子', ex_1:'1 行', ex_2:'2 行', ex_on:'開', ex_off:'關',
+  qrOn:'每句加 QR code 掃碼聽讀音', h_qrOn:'每句旁邊印一個小 QR code，用手機掃描就會打開那一句並用中文念出來。下面的欄位是 QR code 指向的網址，留空就用預設網址。',
+  scan:'掃碼聽', tap:'點這裡聽', slowBtn:'慢速', notFound:'找不到這個句子。',
+  pyRow:'每個練習格上方加拼音', h_pyRow:'每個練習格上面都印出該字的拼音，寫的時候每個字都知道怎麼念，不用抬頭看範句。',
+  wsLang:'翻譯語言', wl_en:'只印英文', wl_id:'印尼文＋英文', wl_vi:'越南文＋英文', soon:'（尚未提供）',
+  h_wsLang:'英文一定會印。加選第二語言時，它會印在英文的上一行，句子翻譯和字義都一樣；英文那行的位置不變。'}
+};
+const T = k => (I18N[st.lang] || I18N.en)[k];
+const mc = (ch, ghost, sz = 24, grid = st.grid) => `<div class="mc" style="width:${sz}px;height:${sz}px"><svg><use href="#ws-${grid}"/></svg>${ch ? `<i class="${ghost ? 'g' : ''}" style="font-size:${Math.round(sz * .78)}px">${esc(ch)}</i>` : ''}</div>`;
+const EXS = [['我','wǒ'],['要','yào'],['換','huàn'],['錢','qián'],['。','']];
+function exUnits(){ return `<div class="mrow">${EXS.map(([c,p]) => `<div class="mu">${c}<small>${p || '&nbsp;'}</small></div>`).join('')}</div>`; }
+function exRow(ghost, n = 9){ let h = ''; for(let k = 0; k < n; k++){ const x = EXS[k]; h += mc(ghost && x ? x[0] : '', true, 22); } return `<div class="mrow">${h}</div>`; }
+function exCharRow(tr, n = 13, sz = 22){ let h = mc('錢', false, sz); for(let k = 1; k < n; k++) h += mc(k <= tr ? '錢' : '', true, sz); return `<div class="mrow">${h}</div>`; }
+function exTop(seq){ const d = D && D.C['錢'] || ['qián','1',16,'','money'];
+  return `<div class="mtop"><b>qián</b><span>${esc(d[4])}</span><span class="lvb">TBCL L${esc(d[1])}</span>${seq ? `<span class="sq">${d[2]} strokes · ${[...d[3]].map(x => SEQ[x] || '').join('')}</span>` : ''}</div>`; }
+function helpHTML(k){
+  const tr = Math.min(+st.trace, 12), cp = +st.copies, sel = ` <small>(${esc(T('selected'))})</small>`;
+  let text = T('h_' + k); if(typeof text === 'function') text = text(k === 'trace' ? tr : k === 'rows' ? +st.rows : cp);
+  let ill = '';
+  if(k === 'mode') ill = `<b>${esc(T('ex_char'))}${st.mode === 'char' ? sel : ''}</b>${exTop(false)}${exCharRow(3, 9)}<b>${esc(T('ex_sent'))}${st.mode === 'sent' ? sel : ''}</b>${exUnits()}${exRow(true)}${exRow(false)}`;
+  if(k === 'grid') ill = `<div class="flex3">${[['tian','gTian'],['mi','gMi'],['plain','gPlain']].map(([g,l]) => `<div>${mc('錢', g === st.grid ? false : true, 44, g)}<small>${esc(T(l))}${g === st.grid ? ' ✓' : ''}</small></div>`).join('')}</div>`;
+  if(k === 'trace') ill = exCharRow(tr);
+  if(k === 'rows') ill = `${exTop(false)}${exCharRow(tr, 9)}${+st.rows === 2 ? `<div class="mrow">${Array(9).fill(mc('', true, 22)).join('')}</div>` : ''}`;
+  if(k === 'showSeq') ill = exTop(true) + exCharRow(tr, 9);
+  if(k === 'showEn') ill = `${exUnits()}${st.showEn ? '<i style="font-size:12px">I want to exchange money.</i>' : ''}${exRow(st.traceRow)}`;
+  if(k === 'qrOn') ill = `<div style="display:flex;gap:10px;align-items:center">${exUnits()}${st.qrOn ? '<svg viewBox="0 0 7 7" width="40" height="40" shape-rendering="crispEdges"><path d="M0 0h3v3h-3zM4 0h3v3h-3zM0 4h3v3h-3zM4 4h1v1h-1zM6 6h1v1h-1zM5 5h1v1h-1z" fill="#000"/></svg>' : ''}</div><small>${esc(st.qrBase.trim() || DEF_BASE)}#say-…</small>`;
+  if(k === 'pyRow'){ const band = `<div class="mrow" style="font-size:9px;color:#666">${EXS.map(([c,p]) => `<span style="width:22px;text-align:center">${p}</span>`).join('')}</div>`;
+    ill = `${exUnits()}${st.pyRow ? band : ''}${exRow(st.traceRow)}${st.pyRow ? band : ''}${exRow(false)}<small>${esc(T(st.pyRow ? 'ex_on' : 'ex_off'))}</small>`; }
+  if(k === 'traceRow') ill = `${exUnits()}${exRow(st.traceRow)}${exRow(false)}<small>${esc(T(st.traceRow ? 'ex_on' : 'ex_off'))}</small>`;
+  if(k === 'copies'){ ill = exUnits(); for(let c = 0; c < cp; c++) ill += exRow(c === 0 && st.traceRow); }
+  if(k === 'wsLang'){ const ex = {id:'Saya mau menukar uang.', vi:'Tôi muốn đổi tiền.'};
+    ill = `${exUnits()}${st.wsLang ? `<i style="font-size:12px;color:#b8322a">${esc(ex[st.wsLang])}</i>` : `<i style="font-size:12px;color:#b8322a">Saya mau menukar uang. <small>(${esc(T('wl_id'))})</small></i>`}<i style="font-size:12px">I want to exchange money.</i>${exRow(st.traceRow)}`; }
+  if(k === 'header') ill = `<div class="mpage"><span class="t1">${esc(st.wsTitle)}</span>${st.showTopic ? `<span class="t2">${esc((st.topicText.trim() || autoTopic()).slice(0, 18))}</span>` : ''}${st.showName ? '<div class="nm"><span>Name</span><span>Date</span></div>' : ''}<div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><span class="pn">1 / 3</span></div>`;
+  return `<p>${esc(text)}</p>${ill ? `<div class="ill">${ill}</div>` : ''}`;
+}
+function refreshTips(){ for(const t of document.querySelectorAll('.tip:not(.hide)')) t.innerHTML = helpHTML(t.dataset.tip); }
+function applyLang(){
+  document.documentElement.lang = st.lang === 'zh' ? 'zh-Hant' : 'en';
+  for(const el of document.querySelectorAll('[data-t]')){ const v = T(el.dataset.t); if(typeof v === 'string') el.textContent = v; }
+  for(const b of document.querySelectorAll('.info')) b.setAttribute('aria-label', T('infoAria'));
+  refreshTips();
+  $('lEn').setAttribute('aria-pressed', st.lang === 'en'); $('lZh').setAttribute('aria-pressed', st.lang === 'zh');
+}
 let D = null, fontB64 = null, dlNs = null;
 
-const st = {v:'std', cats:CATS.map(c=>c[0]), subs:null, lvMin:'1', lvMax:'表外', sel:[], mode:'char',
+const WSL = [['', 'wl_en'], ['id', 'wl_id'], ['vi', 'wl_vi']];
+const ROUTES = {'daily-life':'日常生活', factory:'工廠', finance:'金融', medical:'醫療', flirting:'搭訕約會', friends:'朋友問候', grandma:'阿嬤語錄', kids:'跟小孩說話', complaining:'抱怨', swearing:'實用髒話'};
+const DEF_BASE = (/^https?:$/.test(location.protocol) && !window.claude && !/claude/.test(location.hostname)) ? location.origin + location.pathname : 'https://chinese-sentence-reader.pages.dev/';
+const BANDS = [[1, 2.5], [3, 3.5], [4, 4.5], [5, 9]];
+const INTS = {daily:['日常生活'], factory:['工廠'], money:['金融'], health:['醫療'], dating:['搭訕約會'], friends:['朋友問候'], family:['阿嬤語錄','跟小孩說話'], local:['抱怨','實用髒話']};
+const INT_ICONS = {"daily": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><path d=\"M14 48L50 16l36 32\" fill=\"#e4572e\" stroke=\"#1b1a19\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"22\" y=\"46\" width=\"56\" height=\"40\" fill=\"#fff3d6\" stroke=\"#1b1a19\" stroke-width=\"3\"/><rect x=\"42\" y=\"60\" width=\"16\" height=\"26\" fill=\"#b9775a\" stroke=\"#1b1a19\" stroke-width=\"3\"/></svg>", "factory": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><path d=\"M10 86V46l20 12V46l20 12V46l20 12V22h12v64z\" fill=\"#9fb8d6\" stroke=\"#1b1a19\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"18\" y=\"66\" width=\"10\" height=\"10\" fill=\"#fff59d\"/><rect x=\"38\" y=\"66\" width=\"10\" height=\"10\" fill=\"#fff59d\"/><rect x=\"58\" y=\"66\" width=\"10\" height=\"10\" fill=\"#fff59d\"/><path d=\"M76 16c4-6 10 0 14-6\" stroke=\"#999\" stroke-width=\"3\" fill=\"none\"/></svg>", "money": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><rect x=\"10\" y=\"28\" width=\"80\" height=\"44\" rx=\"6\" fill=\"#7bc67e\" stroke=\"#1b1a19\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"50\" r=\"12\" fill=\"#bfe6c0\" stroke=\"#1b1a19\" stroke-width=\"3\"/><text x=\"50\" y=\"56\" font-size=\"16\" text-anchor=\"middle\" font-family=\"Arial\" font-weight=\"700\" fill=\"#1b1a19\">$</text></svg>", "health": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><rect x=\"16\" y=\"16\" width=\"68\" height=\"68\" rx=\"14\" fill=\"#fff\" stroke=\"#1b1a19\" stroke-width=\"3\"/><path d=\"M50 30v40M30 50h40\" stroke=\"#e53935\" stroke-width=\"12\"/></svg>", "dating": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><path d=\"M50 84S14 62 14 36a18 18 0 0 1 36-6 18 18 0 0 1 36 6c0 26-36 48-36 48z\" fill=\"#e53935\" stroke=\"#1b1a19\" stroke-width=\"3\"/></svg>", "friends": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><path d=\"M14 22h72v44H44L26 82V66H14z\" fill=\"#fff\" stroke=\"#1b1a19\" stroke-width=\"3\" stroke-linejoin=\"round\"/><circle cx=\"34\" cy=\"44\" r=\"4\" fill=\"#1b1a19\"/><circle cx=\"50\" cy=\"44\" r=\"4\" fill=\"#1b1a19\"/><circle cx=\"66\" cy=\"44\" r=\"4\" fill=\"#1b1a19\"/></svg>", "family": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><circle cx=\"50\" cy=\"30\" r=\"14\" fill=\"#f3d9b1\" stroke=\"#1b1a19\" stroke-width=\"3\"/><path d=\"M22 88c0-20 12-32 28-32s28 12 28 32z\" fill=\"#6fa8dc\" stroke=\"#1b1a19\" stroke-width=\"3\"/></svg>", "local": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><circle cx=\"50\" cy=\"50\" r=\"34\" fill=\"#f5c542\" stroke=\"#1b1a19\" stroke-width=\"3\"/><path d=\"M32 42h12M56 42h12\" stroke=\"#1b1a19\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M36 48v16M64 48v16\" stroke=\"#5bb4f0\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M38 70c8-8 16-8 24 0\" stroke=\"#1b1a19\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/></svg>"};
+const catInt = c => Object.keys(INTS).find(k => INTS[k].includes(c));
+const st = {seen:{}, log:{}, tst:{beg:{n:0, c:0}, int:{n:0, c:0}}, vTab:'liked', interests:null, boost:{}, tMode:'beg', tTone:true, myLv:-1, liked:[], saved:[], known:{}, again:[], shown:0, qrOn:true, qrBase:'', pyRow:true, lang:'en', rate:'1', lsubs:{}, rand:[], wsLang:'', v:'std', cats:['日常生活'], subs:null, lvMin:'1', lvMax:'表外', sel:[], mode:'char',
   grid:'tian', trace:'4', rows:'1', showSeq:true, showEn:true, traceRow:true, copies:'2',
   wsTitle:'Chinese Writing Practice', showTopic:true, topicText:'', showName:true};
-const KEY = 'hz-ws-state-v1';
+const KEY = 'hz-ws-state-v2';
 function save(){ try{ localStorage.setItem(KEY, JSON.stringify(st)); }catch(e){} }
 function restore(d){ if(d && typeof d === 'object') for(const k in st) if(k in d) st[k] = d[k]; }
 
@@ -254,18 +810,21 @@ function filtered(){
 }
 
 function renderFilters(){
-  $('cats').innerHTML = CATS.map(([z,e]) => `<button class="chip big" data-cat="${esc(z)}" aria-pressed="${st.cats.includes(z)}"><span class="zh">${esc(z)}</span> ${esc(e)}</button>`).join('');
+  const en = st.lang === 'en';
+  $('cats').innerHTML = CATS.map(([z,e]) => `<button class="chip big" data-cat="${esc(z)}" aria-pressed="${st.cats.includes(z)}">${en ? `${esc(e)} <span class="zh">${esc(z)}</span>` : `<span class="zh">${esc(z)}</span> ${esc(e)}`}</button>`).join('');
   const subs = subsOf(st.v, st.cats);
-  if(!st.subs) st.subs = subs.map(s => s[0]);
-  $('subs').innerHTML = subs.map(([z,e]) => `<button class="chip" data-sub="${esc(z)}" aria-pressed="${st.subs.includes(z)}"><span class="zh">${esc(z)}</span> · ${esc(e)}</button>`).join('') || '<span class="empty">請先選主題</span>';
-  const opt = sel => LEVELS.map(l => `<option value="${esc(l)}"${l === sel ? ' selected' : ''}>${l === '表外' ? '表外' : 'L' + esc(l)}</option>`).join('');
+  if(!st.subs) st.subs = subs.slice(0, 1).map(s => s[0]);
+  $('subs').innerHTML = subs.map(([z,e]) => `<button class="chip" data-sub="${esc(z)}" aria-pressed="${st.subs.includes(z)}">${en ? `${esc(e)} <span class="zh">${esc(z)}</span>` : `<span class="zh">${esc(z)}</span> · ${esc(e)}`}</button>`).join('') || `<span class="empty">${esc(T('pickTopic'))}</span>`;
+  const opt = sel => LEVELS.map(l => `<option value="${esc(l)}"${l === sel ? ' selected' : ''}>${l === '表外' ? esc(T('beyond')) : 'L' + esc(l)}</option>`).join('');
   $('lvMin').innerHTML = opt(st.lvMin); $('lvMax').innerHTML = opt(st.lvMax);
   $('vStd').setAttribute('aria-pressed', st.v === 'std'); $('vFun').setAttribute('aria-pressed', st.v === 'fun');
   document.body.dataset.v = st.v;
-  $('title').textContent = st.v === 'fun' ? '華語句子讀寫・爆笑版' : '華語句子讀寫練習';
-  $('sub').textContent = st.v === 'fun'
-    ? 'Same topics, same TBCL order, but every sentence is a joke. Laugh first, then write it down.'
-    : 'Learn to read Chinese through real sentences. Sorted by TBCL level, then verbs, nouns and adjectives. Pick sentences, then export A4 worksheets.';
+  $('title').textContent = T(st.v === 'fun' ? 'titleFun' : 'title');
+  $('title').classList.toggle('zh', !en); $('titleZh').classList.toggle('hide', !en);
+  $('titleZh').textContent = st.v === 'fun' ? '每日華語・爆笑版' : '每日華語';
+  $('sub').textContent = T(st.v === 'fun' ? 'subFun' : 'sub');
+  document.title = T('title');
+  applyLang();
 }
 
 function sentHTML(s){
@@ -276,22 +835,26 @@ function sentHTML(s){
     return t[0] === s.f ? `<span class="fw">${rb}</span>` : rb;
   }).join('');
 }
-function renderList(){
-  const L = filtered(); let html = '', cur = null;
+function listHTML(L, check){
+  let html = '', cur = null;
   for(const s of L){
     if(s.lv !== cur){
       cur = s.lv;
       const n = L.filter(x => x.lv === cur).length;
-      html += `<div class="lvh"><b>${cur === '表外' ? '表外' : 'Level ' + esc(cur)}</b><span>${esc(LVNAME(cur))} · ${n} 句</span></div>`;
+      html += `<div class="lvh"><b>${cur === '表外' ? esc(T('beyond')) : (st.lang === 'zh' ? '第 ' + esc(cur) + ' 級' : 'Level ' + esc(cur))}</b><span>${esc(LVNAME(cur))} · ${esc(T('nSent')(n))}</span></div>`;
     }
     const on = st.sel.includes(s.i);
-    html += `<label class="card"><input type="checkbox" data-i="${s.i}"${on ? ' checked' : ''} aria-label="選取">
-      <div class="sent zh">${sentHTML(s)}</div>
+    html += `<${check ? 'label' : 'div'} class="card">${check ? `<input type="checkbox" data-i="${s.i}"${on ? ' checked' : ''} aria-label="${esc(T('select'))}">` : ''}
+      <div class="sent zh">${sentHTML(s)}<button class="say" data-say="${s.i}" aria-label="${esc(T('listen'))}" title="${esc(T('listen'))}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16 8.5a4.5 4.5 0 0 1 0 7M18.5 6a8 8 0 0 1 0 12" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg></button></div>
       <div class="en">${esc(s.en)}</div>
-      <div class="meta"><span class="tag lv">${s.lv === '表外' ? '表外' : 'L' + esc(s.lv)}</span><span class="tag pos">目標詞 <span class="zh">${esc(s.f)}</span> · ${esc(POSNAME[s.fp] || s.fp)}</span><span class="tag"><span class="zh">${esc(s.s)}</span></span></div>
-    </label>`;
+      <div class="meta"><span class="tag lv">${s.lv === '表外' ? esc(T('beyond')) : 'L' + esc(s.lv)}</span><span class="tag pos">${esc(T('target'))} <span class="zh">${esc(s.f)}</span> · ${esc(POSNAME(s.fp))}</span><span class="tag">${st.lang === 'en' ? esc(s.se) : `<span class="zh">${esc(s.s)}</span>`}</span></div>
+    </${check ? 'label' : 'div'}>`;
   }
-  $('list').innerHTML = html || '<p class="empty">沒有符合的句子。No sentences match these filters.</p>';
+  return html;
+}
+function renderList(){
+  const L = filtered(); const html = listHTML(L, true);
+  $('list').innerHTML = html || `<p class="empty">${esc(T(st.subs.length ? 'none' : 'pickSub'))}</p>`;
   updateCount();
 }
 function exportSet(){
@@ -300,27 +863,33 @@ function exportSet(){
 }
 function updateCount(){
   const L = filtered(), n = L.filter(s => st.sel.includes(s.i)).length;
-  $('count').textContent = n ? `已選 ${n} 句（目前列表共 ${L.length} 句）` : `未勾選：將匯出目前列表全部 ${L.length} 句`;
+  $('count').textContent = n ? T('countSel')(n, L.length) : T('countAll')(L.length);
 }
 function autoTopic(){
   const L = exportSet(); const subs = [...new Set(L.map(s => s.s))]; const cats = [...new Set(L.map(s => s.c))];
   const en = [...new Set(L.map(s => s.se))];
-  if(subs.length === 1) return `${cats[0]} · ${subs[0]}  ${en[0]}`;
-  return cats.map(c => c + ' ' + (CATS.find(x => x[0] === c) || ['',''])[1]).join(' / ');
+  const ce = c => (CATS.find(x => x[0] === c) || ['',''])[1];
+  if(subs.length === 1) return `${ce(cats[0])} · ${en[0]}  ${subs[0]}`;
+  return cats.map(c => ce(c) + ' ' + c).join(' / ');
 }
 function syncForm(){
-  for(const k of ['grid','trace','rows','copies']) $(k).value = st[k];
-  for(const k of ['showSeq','showEn','traceRow','showTopic','showName']) $(k).checked = st[k];
+  const has = l => !l || D.S.some(s => s.x && s.x[l]) || Object.values(D.C).some(c => c[5] && c[5][l]);
+  $('wsLang').innerHTML = WSL.map(([l, key]) => `<option value="${l}"${has(l) ? '' : ' disabled'}${st.wsLang === l ? ' selected' : ''}>${esc(T(key) + (has(l) ? '' : T('soon')))}</option>`).join('');
+  if(!has(st.wsLang)) st.wsLang = '';
+  for(const k of ['grid','trace','rows','copies','rate']) $(k).value = st[k];
+  for(const k of ['showSeq','showEn','traceRow','showTopic','showName','pyRow','qrOn']) $(k).checked = st[k];
+  $('qrBase').value = st.qrBase; $('qrBase').placeholder = DEF_BASE; $('qrBase').classList.toggle('hide', !st.qrOn);
   $('wsTitle').value = st.wsTitle; $('topicText').value = st.topicText;
-  $('topicText').placeholder = '自動：' + autoTopic();
+  $('topicText').placeholder = T('autoTopic') + autoTopic();
   $('mChar').setAttribute('aria-pressed', st.mode === 'char'); $('mSent').setAttribute('aria-pressed', st.mode === 'sent');
   $('fChar').classList.toggle('hide', st.mode !== 'char'); $('fSent').classList.toggle('hide', st.mode !== 'sent');
+  refreshTips();
 }
 function renderAll(){ renderFilters(); renderList(); syncForm(); save(); }
 
 /* ---------- worksheet layout model (all sizes in mm) ---------- */
 const CONTENT_H = 267, X0 = 14, Y0 = 16, PAGE_W = 210, XR = 196;
-const CH = {N:13, sz:14, fs:11}, SE = {N:15, sz:12, fs:9.4};
+const CH = {N:13, sz:14, fs:11}, SE = {N:15, sz:12, fs:9.4}, PYB = 5;
 
 function charItems(L){
   const m = new Map();
@@ -335,7 +904,7 @@ function charItems(L){
       if(p && !m.get(c).includes(p)) m.get(c).push(p);
     });
   }
-  return [...m].map(([c, pys]) => { const d = D.C[c] || ['', '表外', null, '', '']; return {c, py:pys.join(' / '), lv:d[1], sc:d[2], seq:d[3], en:d[4]}; });
+  return [...m].map(([c, pys]) => { const d = D.C[c] || ['', '表外', null, '', '']; return {c, py:pys.join(' / '), lv:d[1], sc:d[2], seq:d[3], en:d[4], l2:(st.wsLang && d[5] && d[5][st.wsLang]) || ''}; });
 }
 function units(s){
   const u = [];
@@ -344,16 +913,33 @@ function units(s){
     const py = t[1].split(' ');
     [...t[0]].forEach((c,k) => u.push({c, p:py[k] || '', lat:false}));
   }
+  // a closing mark that would sit alone at the start of a new line rides in the previous cell
+  if(u.length > SE.N && (u.length - 1) % SE.N === 0 && /^[。，？！、：；」…]+$/.test(u[u.length - 1].c)){
+    const last = u.pop(); u[u.length - 1].tail = last.c;
+  }
   return u;
+}
+function qrURL(id){ const b = (st.qrBase.trim() || DEF_BASE).replace(/#.*$/, ''); return b + '#say-' + id; }
+function qrMatrix(text){ const q = qrcode(0, 'M'); q.addData(text); q.make(); const n = q.getModuleCount(); const m = []; for(let r = 0; r < n; r++){ m.push([]); for(let c = 0; c < n; c++) m[r].push(q.isDark(r, c)); } return m; }
+function qrSVG(text, mm){ const m = qrMatrix(text), n = m.length; let d = '';
+  for(let r = 0; r < n; r++) for(let c = 0; c < n; c++) if(m[r][c]) d += `M${c} ${r}h1v1h-1z`;
+  return `<svg viewBox="-2 -2 ${n + 4} ${n + 4}" style="width:${mm}mm;height:${mm}mm" shape-rendering="crispEdges"><rect x="-2" y="-2" width="${n + 4}" height="${n + 4}" fill="#fff"/><path d="${d}" fill="#000"/></svg>`; }
+function loadQR(){
+  if(window.qrcode) return Promise.resolve();
+  return new Promise((res, rej) => { const s = document.createElement('script'); s.src = 'https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js'; s.onload = res; s.onerror = rej; document.head.appendChild(s); });
 }
 function layout(){
   const L = exportSet();
   const rows = +st.rows, copies = +st.copies, tr = Math.min(+st.trace, CH.N - 1);
   const blocks = st.mode === 'char'
-    ? charItems(L).map(it => ({k:'c', ...it, rows, tr, seqOn:st.showSeq, h: rows === 2 ? 38 : 24}))
+    ? charItems(L).map(it => ({k:'c', ...it, rows, tr, seqOn:st.showSeq, h: (rows === 2 ? 39 : 25) + (it.l2 ? 5 : 0)}))
     : L.map(s => { const u = units(s), lines = Math.ceil(u.length / SE.N);
-        return {k:'s', u, en:st.showEn ? s.en : '', lines, gRows:lines, copies, ghost:st.traceRow,
-          h: lines * 12.5 + (st.showEn ? 5 : 0) + copies * lines * SE.sz + (copies - 1) * 1.5 + 5}; });
+        const l2 = (st.wsLang && s.x && s.x[st.wsLang]) || '';
+        const pb = st.pyRow ? PYB : 0, qr = st.qrOn ? qrURL(s.id) : '';
+        const mN = qr ? SE.N - 2 : SE.N, mLines = Math.ceil(u.length / mN), gRows = lines;
+        let top = mLines * 13.5 + (l2 ? 6 : 0) + (st.showEn ? 6 : 0); if(qr) top = Math.max(top, 19);
+        return {k:'s', u, l2, en:st.showEn ? s.en : '', mN, mLines, top, qr, gRows, copies, ghost:st.traceRow, pb,
+          h: top + copies * gRows * (SE.sz + pb) + (copies - 1) * 1.5 + 5}; });
   const pages = []; let cur = [], used = st.showName ? 9 : 0;
   for(const b of blocks){
     if(used + b.h > CONTENT_H && cur.length){ pages.push(cur); cur = []; used = 0; }
@@ -370,28 +956,31 @@ function charHTML(b){
   for(let k = 1; k < CH.N; k++) row1 += cellH(CH.sz, k <= b.tr ? b.c : '', 'g', CH.fs);
   let row2 = '';
   if(b.rows === 2) for(let k = 0; k < CH.N; k++) row2 += cellH(CH.sz, '', '', CH.fs);
-  const seq = b.seqOn && b.seq ? `<span class="sq">${b.sc} 畫 · <em>${[...b.seq].map(d => SEQ[d] || '').join('')}</em></span>` : '';
-  return `<div class="ws-cb${b.rows === 2 ? ' r2' : ''}"><div class="ws-ch"><b>${esc(b.py)}</b><span>${esc(b.en)}</span><span class="lv">${b.lv === '表外' ? '表外' : 'TBCL L' + esc(b.lv)}</span>${seq}</div>
+  const seq = b.seqOn && b.seq ? `<span class="sq">${b.sc} strokes · <em>${[...b.seq].map(d => SEQ[d] || '').join('')}</em></span>` : '';
+  return `<div class="ws-cb" style="height:${b.h}mm">${b.l2 ? `<div class="ws-l2">${esc(b.l2)}</div>` : ''}<div class="ws-ch"><b>${esc(b.py)}</b><span>${esc(b.en)}</span><span class="lv">${b.lv === '表外' ? 'Beyond TBCL' : 'TBCL L' + esc(b.lv)}</span>${seq}</div>
     <div class="ws-row">${row1}</div>${row2 ? `<div class="ws-row">${row2}</div>` : ''}</div>`;
 }
 function sentHTMLws(b){
-  const model = `<div class="ws-model">${b.u.map(x => `<div class="ws-u"><span class="z ws-z${x.lat ? ' l' : ''}">${esc(x.c)}</span><span class="p">${esc(x.p)}</span></div>`).join('')}</div>`;
+  const model = `<div class="ws-model" style="width:${b.mN * SE.sz}mm">${b.u.map(x => `<div class="ws-u"><span class="z ws-z${x.lat ? ' l' : ''}">${esc(x.c)}${x.tail ? `<sub class="tl">${esc(x.tail)}</sub>` : ''}</span><span class="p">${esc(x.p)}</span></div>`).join('')}</div>`;
   let grid = '';
   for(let cp = 0; cp < b.copies; cp++){
     const ghost = cp === 0 && b.ghost;
     for(let r = 0; r < b.gRows; r++){
+      if(b.pb){ let band = ''; for(let k = 0; k < SE.N; k++){ const x = b.u[r * SE.N + k]; band += `<span>${x && x.p ? esc(x.p) : ''}</span>`; } grid += `<div class="ws-pyb">${band}</div>`; }
       let row = '';
-      for(let k = 0; k < SE.N; k++){ const x = b.u[r * SE.N + k]; row += cellH(SE.sz, ghost && x ? x.c : '', 'g' + (x && x.lat ? ' l' : ''), SE.fs); }
+      for(let k = 0; k < SE.N; k++){ const x = b.u[r * SE.N + k]; let c = cellH(SE.sz, ghost && x ? x.c : '', 'g' + (x && x.lat ? ' l' : ''), SE.fs); if(ghost && x && x.tail) c = c.replace('</div>', `<b class="tl ws-z">${esc(x.tail)}</b></div>`); row += c; }
       grid += `<div class="ws-row">${row}</div>`;
     }
     if(cp < b.copies - 1) grid += '<div class="ws-gap"></div>';
   }
-  return `<div class="ws-sb" style="height:${b.h}mm;margin:0">${model}${b.en ? `<div class="ws-en">${esc(b.en)}</div>` : ''}${grid}</div>`;
+  const qr = b.qr ? `<div class="ws-qr">${qrSVG(b.qr, 14)}<span>${esc(I18N.en.scan)}</span></div>` : '';
+  const tw = b.qr ? `style="width:${b.mN * SE.sz}mm"` : '';
+  return `<div class="ws-sb" style="height:${b.h}mm;margin:0;position:relative">${qr}<div style="min-height:${b.top}mm">${model}${b.l2 ? `<div class="ws-en l2" ${tw}>${esc(b.l2)}</div>` : ''}${b.en ? `<div class="ws-en" ${tw}>${esc(b.en)}</div>` : ''}</div>${grid}</div>`;
 }
 function buildPages(M = layout()){
   const total = M.pages.length;
   return M.pages.map((p, i) => `<div class="ws-page"><div class="ws-top"><span>${esc(M.title)}</span><span class="tp">${esc(M.topic)}</span></div>
-    ${i === 0 && M.name ? '<div class="ws-name"><span>Name 姓名</span><span>Date 日期</span></div>' : ''}${p.map(b => b.k === 'c' ? charHTML(b) : sentHTMLws(b)).join('')}
+    ${i === 0 && M.name ? '<div class="ws-name"><span>Name</span><span>Date</span></div>' : ''}${p.map(b => b.k === 'c' ? charHTML(b) : sentHTMLws(b)).join('')}
     <div class="ws-num">${i + 1} / ${total}</div></div>`);
 }
 
@@ -438,14 +1027,15 @@ function pdfGlyph(doc, ch, cx, cy, fs, ghost, lat){
   else { doc.setFont('kai', 'normal'); doc.setFontSize(PT(fs)); doc.text(ch, cx, cy + 0.36 * fs, {align:'center'}); }
 }
 function pdfChar(doc, b, y, grid){
-  const base = y + 4.7; let x = X0;
-  x += pdfMixed(doc, b.py, x, base, 4.2, {bold:true}) + 3;
-  x += pdfMixed(doc, b.en, x, base, 3.5, {color:[40, 40, 40], max: 70}) + 3;
-  const lv = b.lv === '表外' ? '表外' : 'TBCL L' + b.lv;
-  const lw = pdfMixed(doc, lv, x + 1.2, base - 0.2, 3, {bold:true});
-  doc.setDrawColor(20, 20, 20); doc.setLineWidth(0.25); doc.roundedRect(x, base - 3.1, lw + 2.4, 4.1, 0.8, 0.8, 'S');
-  if(b.seqOn && b.seq) pdfMixed(doc, `${b.sc} 畫 · ${[...b.seq].map(d => SEQ[d] || '').join('')}`, XR, base, 3.2, {align:'right', color:[100, 100, 100], max: XR - x - lw - 8});
-  const r1 = y + 6.5;
+  if(b.l2){ pdfMixed(doc, b.l2, X0, y + 4, 4.2, {color:[20, 20, 20], max: XR - X0}); y += 5; }
+  const base = y + 5.4; let x = X0;
+  x += pdfMixed(doc, b.py, x, base, 5, {bold:true}) + 3;
+  x += pdfMixed(doc, b.en, x, base, 4.2, {color:[40, 40, 40], max: 72}) + 3;
+  const lv = b.lv === '表外' ? 'Beyond TBCL' : 'TBCL L' + b.lv;
+  const lw = pdfMixed(doc, lv, x + 1.2, base - 0.2, 3.4, {bold:true});
+  doc.setDrawColor(20, 20, 20); doc.setLineWidth(0.25); doc.roundedRect(x, base - 3.4, lw + 2.4, 4.5, 0.8, 0.8, 'S');
+  if(b.seqOn && b.seq) pdfMixed(doc, `${b.sc} strokes · ${[...b.seq].map(d => SEQ[d] || '').join('')}`, XR, base, 3.6, {align:'right', color:[100, 100, 100], max: XR - x - lw - 8});
+  const r1 = y + 7.5;
   for(let k = 0; k < CH.N; k++){
     const cx = X0 + k * CH.sz; pdfCell(doc, cx, r1, CH.sz, grid);
     if(k === 0 || k <= b.tr) pdfGlyph(doc, b.c, cx + CH.sz / 2, r1 + CH.sz / 2, CH.fs, k > 0, false);
@@ -453,20 +1043,34 @@ function pdfChar(doc, b, y, grid){
   if(b.rows === 2) for(let k = 0; k < CH.N; k++) pdfCell(doc, X0 + k * CH.sz, r1 + CH.sz, CH.sz, grid);
 }
 function pdfSent(doc, b, y, grid){
+  if(b.qr){ const m = qrMatrix(b.qr), n = m.length, q = 14, px = q / n, qx = XR - 4 - q, qy = y;
+    doc.setFillColor(0, 0, 0);
+    for(let r = 0; r < n; r++) for(let c = 0; c < n; c++) if(m[r][c]) doc.rect(qx + c * px, qy + r * px, px + 0.01, px + 0.01, 'F');
+    doc.setFont('sans', 'normal'); doc.setFontSize(PT(2.6)); doc.setTextColor(85, 85, 85); doc.text(I18N.en.scan, qx + q / 2, qy + q + 2.6, {align:'center'}); }
   b.u.forEach((x, i) => {
-    const line = Math.floor(i / SE.N), cx = X0 + (i % SE.N) * SE.sz + SE.sz / 2, top = y + line * 12.5;
+    const line = Math.floor(i / b.mN), cx = X0 + (i % b.mN) * SE.sz + SE.sz / 2, top = y + line * 13.5;
     pdfGlyph(doc, x.c, cx, top + 4.3, 8.2, false, x.lat);
-    if(x.p){ doc.setFont('sans', 'normal'); doc.setFontSize(PT(2.9)); doc.setTextColor(50, 50, 50); doc.text(x.p, cx, top + 11.2, {align:'center'}); }
+    if(x.tail){ doc.setFont('kai', 'normal'); doc.setFontSize(PT(4.2)); doc.setTextColor(20, 20, 20); doc.text(x.tail, cx + 4.2, top + 8.6, {align:'center'}); }
+    if(x.p){ doc.setFont('sans', 'normal'); doc.setFontSize(PT(3.6)); doc.setTextColor(50, 50, 50); doc.text(x.p, cx, top + 12.1, {align:'center'}); }
   });
-  let yy = y + b.lines * 12.5;
-  if(b.en){ pdfMixed(doc, b.en, X0, yy + 3.6, 3.5, {color:[60, 60, 60], max: XR - X0}); yy += 5; }
+  let yy = y + b.mLines * 13.5; const tw = b.mN * SE.sz;
+  if(b.l2){ pdfMixed(doc, b.l2, X0, yy + 4.3, 4.2, {color:[20, 20, 20], max: tw}); yy += 6; }
+  if(b.en){ pdfMixed(doc, b.en, X0, yy + 4.3, 4.2, {color:[60, 60, 60], max: tw}); yy += 6; }
+  yy = y + b.top;
   for(let cp = 0; cp < b.copies; cp++){
     const ghost = cp === 0 && b.ghost;
     for(let r = 0; r < b.gRows; r++){
+      if(b.pb){
+        doc.setFont('sans', 'normal'); doc.setFontSize(PT(3.4)); doc.setTextColor(100, 100, 100);
+        for(let k = 0; k < SE.N; k++){ const x = b.u[r * SE.N + k]; if(x && x.p) doc.text(x.p, X0 + k * SE.sz + SE.sz / 2, yy + 3.9, {align:'center'}); }
+        doc.setDrawColor(240, 196, 191); doc.setLineWidth(0.2); doc.line(X0, yy + b.pb, X0 + SE.N * SE.sz, yy + b.pb);
+        yy += b.pb;
+      }
       for(let k = 0; k < SE.N; k++){
         const cx = X0 + k * SE.sz; pdfCell(doc, cx, yy, SE.sz, grid);
         const x = b.u[r * SE.N + k];
         if(ghost && x) pdfGlyph(doc, x.c, cx + SE.sz / 2, yy + SE.sz / 2, SE.fs, true, x.lat);
+        if(ghost && x && x.tail){ doc.setFont('kai', 'normal'); doc.setFontSize(PT(4.2)); doc.setTextColor(190, 190, 190); doc.text(x.tail, cx + SE.sz - 2, yy + SE.sz - 0.8, {align:'center'}); }
       }
       yy += SE.sz;
     }
@@ -474,7 +1078,7 @@ function pdfSent(doc, b, y, grid){
   }
 }
 async function makePDF(onProgress){
-  const [jsPDF, K, R, B] = await Promise.all([loadJsPDF(), fontB64Of('kai.ttf'), fontB64Of('sans-r.ttf'), fontB64Of('sans-b.ttf')]);
+  const [jsPDF, K, R, B] = await Promise.all([loadJsPDF(), fontB64Of('kai.ttf'), fontB64Of('sans-r.ttf'), fontB64Of('sans-b.ttf'), st.qrOn && st.mode === 'sent' ? loadQR() : null]);
   const doc = new jsPDF({unit:'mm', format:'a4', orientation:'portrait', compress:true});
   doc.addFileToVFS('kai.ttf', K); doc.addFont('kai.ttf', 'kai', 'normal');
   doc.addFileToVFS('sr.ttf', R); doc.addFont('sr.ttf', 'sans', 'normal');
@@ -488,8 +1092,8 @@ async function makePDF(onProgress){
     let y = Y0;
     if(i === 0 && M.name){
       doc.setDrawColor(136, 136, 136); doc.setLineWidth(0.25);
-      pdfMixed(doc, 'Name 姓名', X0, y + 3.6, 3.6); doc.line(X0, y + 5, 101, y + 5);
-      pdfMixed(doc, 'Date 日期', 111, y + 3.6, 3.6); doc.line(111, y + 5, XR, y + 5);
+      pdfMixed(doc, 'Name', X0, y + 3.6, 3.6); doc.line(X0, y + 5, 101, y + 5);
+      pdfMixed(doc, 'Date', 111, y + 3.6, 3.6); doc.line(111, y + 5, XR, y + 5);
       y += 9;
     }
     for(const b of M.pages[i]){ if(b.k === 'c') pdfChar(doc, b, y, M.grid); else pdfSent(doc, b, y, M.grid); y += b.h; }
@@ -506,11 +1110,13 @@ function fitPreview(){
   const one = 210 * 96 / 25.4; const z = Math.min(1, w < 900 ? (w - 2) / one : (w - 18) / 2 / one);
   for(const p of box.children) p.style.zoom = z.toFixed(3);
 }
-function doPreview(){
+async function doPreview(){
+  if(!exportSet().length){ $('msg').textContent = T('nothing'); return; }
+  if(st.qrOn && st.mode === 'sent'){ try{ await loadQR(); }catch(e){ st.qrOn = false; syncForm(); } }
   const pages = buildPages();
   $('pages').innerHTML = pages.join('');
   $('pv').classList.remove('hide');
-  $('pvTitle').textContent = `預覽 · ${pages.length} 頁 A4 直式（${st.mode === 'char' ? '單字練習' : '抄寫句子'}）`;
+  $('pvTitle').textContent = T('pvTitle')(pages.length, T(st.mode === 'char' ? 'mChar' : 'mSent'));
   fitPreview();
   $('dl').classList.toggle('hide', !dlNs);
   $('pv').scrollIntoView({behavior:'smooth'});
@@ -527,71 +1133,589 @@ function exportDoc(){
 @media print{html,body{background:#fff}body{display:block;padding:0}.bar{display:none}.ws-page{box-shadow:none}}
 .ws-page{box-shadow:0 2px 10px rgba(0,0,0,.2)}
 ${$('wscss').textContent}</style></head><body>
-<div class="bar"><span>${pages.length} pages · A4 portrait</span><button onclick="print()">列印／存成 PDF Print</button></div>
+<div class="bar"><span>${esc(T('barPages')(pages.length))}</span><button onclick="print()">${esc(T('barPrint'))}</button></div>
 <svg width="0" height="0" style="position:absolute">${defs}</svg>
 ${pages.join('\n')}
 </body></html>`;
 }
 function fname(ext){ return `${st.v === 'fun' ? 'fun-' : ''}${st.mode === 'char' ? 'character-practice' : 'sentence-copy'}-A4.${ext}`; }
 
+/* ---------- views: home / learn / export ---------- */
+const sortRule = (a, b) => a.n - b.n || (POSR[a.fp] ?? 3) - (POSR[b.fp] ?? 3) || a.i - b.i;
+function route(){ return decodeURIComponent(location.hash.replace(/^#/, '')); }
+function pickRandom(){
+  const pool = D.S.map((s, i) => i).filter(i => D.S[i].v === st.v);
+  for(let i = pool.length - 1; i > 0; i--){ const j = Math.floor(Math.random() * (i + 1)); [pool[i], pool[j]] = [pool[j], pool[i]]; }
+  st.rand = pool.slice(0, 10);
+}
+function learnSet(){
+  const r = route();
+  if(r === 'random'){ if(!st.rand.length || st.rand.some(i => D.S[i].v !== st.v)) pickRandom(); return st.rand.map(i => ({...D.S[i], i})).sort(sortRule); }
+  const cat = ROUTES[r]; const subs = subsOf(st.v, [cat]);
+  const pick = (st.lsubs[st.v + cat] || []).filter(x => subs.some(s => s[0] === x));
+  st.lsubs[st.v + cat] = pick;
+  return D.S.map((s, i) => ({...s, i})).filter(s => s.v === st.v && s.c === cat && pick.includes(s.s)).sort(sortRule);
+}
+function renderLearn(){
+  const r = route(), en = st.lang === 'en';
+  const L = learnSet();
+  if(r === 'random'){
+    $('lTitle').innerHTML = `${esc(T('randTitle'))}${en ? '<span class="zh">隨機</span>' : ''}`;
+    $('lSubs').innerHTML = '';
+  } else {
+    const cat = ROUTES[r], ce = (CATS.find(c => c[0] === cat) || ['', ''])[1];
+    $('lTitle').innerHTML = en ? `${esc(ce)}<span class="zh">${esc(cat)}</span>` : `<span class="zh" style="margin:0;color:inherit;font-size:30px">${esc(cat)}</span>`;
+    const pick = st.lsubs[st.v + cat], subs = subsOf(st.v, [cat]);
+    const count = z => D.S.filter(x => x.v === st.v && x.c === cat && x.s === z).length;
+    $('lSubs').className = pick.length ? 'rowc' : 'subgrid';
+    $('lSubs').innerHTML = pick.length
+      ? subs.map(([z, e]) => `<button class="chip" data-lsub="${esc(z)}" aria-pressed="${pick.includes(z)}">${en ? `${esc(e)} <span class="zh">${esc(z)}</span>` : `<span class="zh">${esc(z)}</span> · ${esc(e)}`}</button>`).join('')
+      : `<p class="pickh">${esc(T('choose'))}</p>` + subs.map(([z, e]) => `<button class="stile" data-lsub="${esc(z)}"><b>${esc(en ? e : z)}</b><span class="zh">${esc(en ? z : e)}</span><small>${esc(T('nSent')(count(z)))}</small></button>`).join('');
+  }
+  $('shuffle').classList.toggle('hide', r !== 'random');
+  $('toExport').classList.toggle('hide', !L.length);
+  $('lList').innerHTML = L.length ? listHTML(L, false) : '';
+}
+function showView(){
+  const r = route(); const v = r === 'export' ? 'exportView' : r.startsWith('say-') ? 'sayView' : r === 'topics' ? 'home' : (r === 'saved' || r === 'vault') ? 'savedView' : r === 'progress' ? 'progView' : r === 'typing' ? 'typeView' : ROUTES[r] ? 'learn' : 'swipeView';
+  const tab = v === 'exportView' ? 'export' : v === 'savedView' ? 'vault' : v === 'progView' ? 'progress' : v === 'typeView' ? 'typing' : (v === 'home' || v === 'learn') ? 'topics' : 'swipe';
+  for(const b of document.querySelectorAll('[data-tab]')) b.toggleAttribute('aria-current', b.dataset.tab === tab), b.dataset.tab === tab && b.setAttribute('aria-current', 'page');
+  for(const id of ['home', 'learn', 'exportView', 'sayView', 'swipeView', 'savedView', 'typeView', 'progView']) $(id).classList.toggle('hide', id !== v);
+  if(v === 'progView') renderProgress();
+  if(v === 'typeView') renderTyping();
+  if(v === 'swipeView') renderSwipe();
+  if(v === 'savedView') renderSaved();
+  if(v === 'sayView') renderSay(r.slice(4));
+  document.body.classList.toggle('inner', v !== 'home');
+  if(v === 'learn') renderLearn();
+  if(v === 'exportView') renderAll();
+  stopAll();
+  window.scrollTo(0, 0);
+}
+addEventListener('hashchange', showView);
+
+/* ---------- read aloud (Chinese only, browser speech) ---------- */
+const TTS = window.speechSynthesis || null;
+function zhVoice(){
+  if(!TTS) return null;
+  const vs = TTS.getVoices();
+  const by = re => vs.find(v => re.test(v.lang.replace('_', '-')));
+  return by(/^zh-TW/i) || by(/^cmn.*TW/i) || by(/^zh-Hant/i) || by(/^zh-CN|^cmn/i) || by(/^zh/i) || null;
+}
+function voiceNote(){
+  const n = $('vnote');
+  if(!TTS){ n.textContent = T('noTTS'); n.classList.remove('hide'); return; }
+  if(TTS.getVoices().length && !zhVoice()){ n.textContent = T('noVoice'); n.classList.remove('hide'); } else n.classList.add('hide');
+}
+if(TTS) TTS.addEventListener?.('voiceschanged', voiceNote);
+function sayText(s){ return s.t.map(t => t[0]).join(''); }
+let AUD = new Set(), curAudio = null;
+fetch('audio/index.json').then(r => r.ok ? r.json() : []).then(a => { if(Array.isArray(a)) AUD = new Set(a); }).catch(() => {});
+function stopAll(){ TTS && TTS.cancel(); if(curAudio){ curAudio.pause(); curAudio = null; } for(const b of document.querySelectorAll('.say.on,.bigplay .on')) b.classList.remove('on'); }
+function playSentence(i, btn, rate){
+  const s = D.S[i]; stopAll();
+  const done = () => { if(btn) btn.classList.remove('on'); };
+  btn && btn.classList.add('on');
+  if(AUD.has(s.id)){ curAudio = new Audio(`audio/${s.id}.mp3`); curAudio.playbackRate = rate; curAudio.onended = curAudio.onerror = done; curAudio.play().catch(done); return; }
+  if(!TTS){ voiceNote(); done(); return; }
+  const u = new SpeechSynthesisUtterance(sayText(s));
+  const v = zhVoice(); if(v) u.voice = v;
+  u.lang = v ? v.lang : 'zh-TW'; u.rate = rate;
+  u.onend = u.onerror = done; TTS.speak(u);
+}
+function speak(i, btn){
+  if(btn.classList.contains('on')){ stopAll(); return; }
+  playSentence(i, btn, +st.rate);
+}
+function renderSay(id){
+  const i = D.S.findIndex(s => s.id === id);
+  if(i < 0){ $('sayBox').innerHTML = `<p class="empty">${esc(T('notFound'))}</p>`; return; }
+  const s = D.S[i], spk = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16 8.5a4.5 4.5 0 0 1 0 7M18.5 6a8 8 0 0 1 0 12" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>';
+  $('sayBox').innerHTML = `<div class="sent zh">${sentHTML(s)}</div><div class="en">${esc(s.en)}</div>
+    <div class="bigplay"><button id="sayN">${spk}${esc(T('tap'))}</button><button class="alt" id="sayS">${spk}${esc(T('slowBtn'))}</button></div>`;
+  $('sayN').onclick = e => playSentence(i, e.currentTarget, 1);
+  $('sayS').onclick = e => playSentence(i, e.currentTarget, .6);
+}
+
+/* ---------- swipe deck ---------- */
+let IMG = {}, PH = {};  // IMG: real images, id -> extension (images/index.json); PH: placeholder SVG drawings (images/placeholders.json)
+const imgReady = Promise.all([
+  fetch('images/index.json').then(r => r.ok ? r.json() : {}).then(a => { IMG = Array.isArray(a) ? Object.fromEntries(a.map(id => [id, 'webp'])) : (a || {}); }).catch(() => {}),
+  fetch('images/placeholders.json').then(r => r.ok ? r.json() : {}).then(a => { PH = a || {}; }).catch(() => {})
+]).then(() => { if(D && !$('swipeView').classList.contains('hide') && !$('deckBox').classList.contains('hide')) renderDeck(); });
+function imgSrc(id){
+  const ext = IMG[id];
+  if(ext && /^(svg|webp|jpg|png)$/.test(ext)) return `images/${id}.${ext}`;
+  if(PH[id]) return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(PH[id]);
+  return '';
+}
+const sess = {n:0, g:0, recent:[], cur:-1, next:-1};
+const bandOf = n => BANDS.findIndex(([lo, hi]) => n >= lo && n <= hi);
+function pickCard(exclude){
+  const due = st.again.filter(a => a.due <= st.shown && D.S[a.i] && D.S[a.i].v === st.v && !exclude.includes(a.i)).sort((a, b) => a.due - b.due)[0];
+  if(due){ st.again = st.again.filter(a => a !== due); return due.i; }
+  const cur = Math.max(0, st.myLv), r = Math.random();
+  const order = r < .7 ? [cur, cur - 1, cur + 1] : r < .9 ? [cur - 1, cur, cur + 1] : [cur + 1, cur, cur - 1];
+  for(const b of order){
+    if(b < 0 || b >= BANDS.length) continue;
+    let cand = D.S.map((s, i) => i).filter(i => D.S[i].v === st.v && bandOf(D.S[i].n) === b && !exclude.includes(i) && !sess.recent.includes(i));
+    if(!cand.length) continue;
+    const mine = st.interests && st.interests.length ? st.interests : null;
+    if(mine){
+      const inside = cand.filter(i => mine.includes(catInt(D.S[i].c))), outside = cand.filter(i => !mine.includes(catInt(D.S[i].c)));
+      cand = (Math.random() < .8 ? inside : outside).length ? (Math.random() < .8 ? inside : outside) : (inside.length ? inside : outside);
+      if(!cand.length) cand = inside.length ? inside : outside;
+    }
+    const w = cand.map(i => (st.known[D.S[i].id] ? .25 : 1) * (1 + Math.min(4, st.boost[catInt(D.S[i].c)] || 0) * .5)), tot = w.reduce((a, x) => a + x, 0);
+    let x = Math.random() * tot;
+    for(let k = 0; k < cand.length; k++){ x -= w[k]; if(x <= 0) return cand[k]; }
+    return cand[cand.length - 1];
+  }
+  const any = D.S.map((s, i) => i).filter(i => D.S[i].v === st.v && !exclude.includes(i));
+  return any[Math.floor(Math.random() * any.length)];
+}
+const spkSVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16 8.5a4.5 4.5 0 0 1 0 7M18.5 6a8 8 0 0 1 0 12" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>';
+function cardHTML(i, back){
+  const s = D.S[i], src = imgSrc(s.id), img = src ? `<div class="cimg"><img src="${esc(src)}" alt="" draggable="false"></div>` : '';
+  return `<div class="c3${back ? ' back' : ''}" data-ci="${i}">
+    <div class="ctop"><span class="tag lv">${s.lv === '表外' ? esc(T('beyond')) : 'L' + esc(s.lv)}</span><span class="tag">${st.lang === 'en' ? esc(s.se) : `<span class="zh">${esc(s.s)}</span>`}</span></div>
+    ${img}
+    <div class="cmain"><div class="cz zh">${esc(sayText(s))}</div><div class="hint">${esc(T('tapReveal'))}</div></div>
+    <div class="stamp l">${esc(T('stampL'))}</div><div class="stamp r">${esc(T('stampR'))}</div></div>`;
+}
+function reveal(card){
+  if(card.dataset.rev) return; card.dataset.rev = '1';
+  const i = +card.dataset.ci, s = D.S[i];
+  card.querySelector('.cmain').innerHTML = `<div class="sent zh">${sentHTML(s)}<button class="say" data-say="${i}" aria-label="${esc(T('listen'))}">${spkSVG}</button></div><div class="en">${esc(s.en)}</div>`;
+  playSentence(i, card.querySelector('.say'), +st.rate);
+}
+function bump(s){ const k = catInt(s.c); if(st.interests && st.interests.length && !st.interests.includes(k)) st.boost[k] = (st.boost[k] || 0) + 1; }
+function renderInterests(){
+  const names = T('intNames'), sel = st._draft || [];
+  $('intTiles').innerHTML = Object.keys(INTS).map(k => { const on = sel.includes(k); return `<button class="itile" data-int="${k}" aria-pressed="${on}"${!on && sel.length >= 3 ? ' disabled' : ''}>${INT_ICONS[k]}<b>${esc(names[k][0])}</b><span class="${st.lang === 'en' ? 'zh' : ''}">${esc(names[k][1])}</span></button>`; }).join('');
+  $('intGo').disabled = !sel.length;
+  $('funSw').checked = st.v === 'fun';
+}
+function renderMyTopics(){
+  const names = T('intNames'), mine = st.interests || [];
+  $('myTopicsTxt').textContent = `${T('yourTopics')} ${mine.length ? mine.map(k => names[k][0]).join(' · ') : T('allTopics')}`;
+}
+function renderDeck(){
+  if(sess.cur < 0 || !D.S[sess.cur] || D.S[sess.cur].v !== st.v){ sess.cur = pickCard([]); sess.next = pickCard([sess.cur]); }
+  $('deck').innerHTML = cardHTML(sess.next, true) + cardHTML(sess.cur, false);
+  const s = D.S[sess.cur];
+  $('aLike').setAttribute('aria-pressed', st.liked.includes(s.id)); $('aSave').setAttribute('aria-pressed', st.saved.includes(s.id));
+  $('swStat').textContent = T('stat')(sess.n, sess.g);
+  bindDrag($('deck').lastElementChild);
+}
+function decide(dir){
+  const card = $('deck').lastElementChild; if(!card || card.classList.contains('fly')) return;
+  const i = +card.dataset.ci, s = D.S[i];
+  stopAll();
+  card.classList.add('fly'); card.style.transform = `translateX(${dir * 140}%) rotate(${dir * 18}deg)`; card.style.opacity = '0';
+  st.shown++; sess.n++;
+  st.seen[s.id] = (st.seen[s.id] || 0) + 1; logDay(dir > 0 ? 'g' : 'a');
+  if(dir > 0){ sess.g++; st.known[s.id] = (st.known[s.id] || 0) + 1; bump(s); }
+  else { delete st.known[s.id]; st.again = st.again.filter(a => a.i !== i); st.again.push({i, due: st.shown + 5 + Math.floor(Math.random() * 4)}); }
+  sess.recent = [i, ...sess.recent].slice(0, 12);
+  save(); snap();
+  setTimeout(() => { sess.cur = sess.next; sess.next = pickCard([sess.cur]); renderDeck(); }, matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 300);
+}
+function bindDrag(card){
+  let x0 = null, dx = 0;
+  card.addEventListener('pointerdown', e => { if(e.target.closest('.say')) return; x0 = e.clientX; dx = 0; card.setPointerCapture(e.pointerId); card.classList.remove('snap'); });
+  card.addEventListener('pointermove', e => { if(x0 === null) return; dx = e.clientX - x0;
+    card.style.transform = `translateX(${dx}px) rotate(${dx / 18}deg)`;
+    card.querySelector('.stamp.l').style.opacity = Math.min(1, Math.max(0, -dx / 90));
+    card.querySelector('.stamp.r').style.opacity = Math.min(1, Math.max(0, dx / 90)); });
+  const end = () => { if(x0 === null) return; x0 = null;
+    if(Math.abs(dx) > 100) return decide(dx > 0 ? 1 : -1);
+    card.classList.add('snap'); card.style.transform = ''; card.querySelectorAll('.stamp').forEach(x => x.style.opacity = 0);
+    if(Math.abs(dx) < 6) reveal(card); };
+  card.addEventListener('pointerup', end); card.addEventListener('pointercancel', end);
+}
+function renderSwipe(){
+  const en = st.lang === 'en';
+  $('swTitle').innerHTML = `${esc(T('swHead'))}${en ? '<span class="zh">今日練習</span>' : ''}`;
+  const bands = T('bands');
+  $('myLv').innerHTML = bands.map(([n, d], k) => `<option value="${k}"${k === st.myLv ? ' selected' : ''}>${esc(n)} · ${esc(d)}</option>`).join('');
+  const needLv = st.myLv < 0, needInt = !needLv && (st.interests === null || !!st.editing);
+  $('lvPick').classList.toggle('hide', !needLv); $('intPick').classList.toggle('hide', !needInt);
+  $('deckBox').classList.toggle('hide', needLv || needInt); $('myLvBox').classList.toggle('hide', needLv || needInt); $('myTopics').classList.toggle('hide', needLv || needInt);
+  if(needLv){ $('lvTiles').innerHTML = bands.map(([n, d], k) => `<button class="stile" data-band="${k}"><b>${esc(n)}</b><small>${esc(d)}</small></button>`).join(''); return; }
+  if(needInt){ if(!st._draft) st._draft = [...(st.interests || [])]; renderInterests(); return; }
+  renderMyTopics(); renderDeck();
+}
+function renderSaved(){
+  const key = st.vTab === 'saved' ? 'saved' : 'liked';
+  $('vLiked').setAttribute('aria-pressed', key === 'liked'); $('vSaved').setAttribute('aria-pressed', key === 'saved');
+  $('vLikedN').textContent = T('vLikedN')(st.liked.length); $('vSavedN').textContent = T('vSavedN')(st.saved.length);
+  const L = st[key].map(id => D.S.findIndex(s => s.id === id)).filter(i => i >= 0);
+  $('savedExport').classList.toggle('hide', !L.length);
+  $('savedList').innerHTML = L.length ? L.map(i => { const s = D.S[i]; return `<div class="srow"><div><div class="sent zh">${sentHTML(s)}<button class="say" data-say="${i}" aria-label="${esc(T('listen'))}">${spkSVG}</button></div><div class="en">${esc(s.en)}</div></div><button class="ghost" data-unsave="${esc(s.id)}">${esc(T('remove'))}</button></div>`; }).join('')
+    : `<p class="empty">${esc(T(key === 'liked' ? 'likedEmpty' : 'savedEmpty'))}</p>`;
+}
+function navCounts(){ $('navSaved').textContent = T('navSaved')(new Set([...st.liked, ...st.saved]).size); }
+const dayKey = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+function logDay(k){ const t = dayKey(new Date()); const e = st.log[t] || (st.log[t] = {g:0, a:0, tc:0, tw:0}); e[k] = (e[k] || 0) + 1; }
+function streaks(){
+  const active = new Set(Object.keys(st.log).filter(k => { const e = st.log[k]; return e.g + e.a + e.tc + e.tw > 0; }));
+  let cur = 0; const d = new Date();
+  if(!active.has(dayKey(d))) d.setDate(d.getDate() - 1);
+  while(active.has(dayKey(d))){ cur++; d.setDate(d.getDate() - 1); }
+  const days = [...active].sort(); let best = 0, run = 0, prev = null;
+  for(const k of days){ const t = new Date(k + 'T00:00:00'); run = prev && (t - prev) / 864e5 === 1 ? run + 1 : 1; best = Math.max(best, run); prev = t; }
+  return {cur, best};
+}
+function renderProgress(){
+  const pool = D.S.filter(s => s.v === st.v), ids = new Set(pool.map(s => s.id));
+  const seen = pool.filter(s => st.seen[s.id]).length, known = pool.filter(s => st.known[s.id]).length;
+  const pct = pool.length ? seen / pool.length : 0, R = 88, C = 2 * Math.PI * R;
+  $('pRing').innerHTML = `<svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="${R}" fill="none" stroke="var(--line)" stroke-width="18"/><circle cx="100" cy="100" r="${R}" fill="none" stroke="var(--acc)" stroke-width="18" stroke-linecap="round" stroke-dasharray="${(C * pct).toFixed(1)} ${C.toFixed(1)}"/></svg>
+    <div class="rt"><b>${seen}</b><small>${esc(T('pSeenOf')(pool.length))}</small></div>`;
+  const {cur, best} = streaks(), today = st.log[dayKey(new Date())] || {g:0, a:0};
+  const statTile = (n, label, hot) => `<div class="stat${hot ? ' hot' : ''}"><b>${n}</b><span>${esc(label)}</span></div>`;
+  $('pStats').innerHTML = statTile(known, T('sKnown')) + statTile(cur, T('sStreak'), cur > 0) + statTile(best, T('sBest')) + statTile((today.g || 0) + (today.a || 0), T('sToday')) + statTile(st.liked.length, T('sLiked'));
+  const days = []; for(let k = 13; k >= 0; k--){ const d = new Date(); d.setDate(d.getDate() - k); days.push(d); }
+  const vals = days.map(d => st.log[dayKey(d)] || {g:0, a:0}), mx = Math.max(5, ...vals.map(v => (v.g || 0) + (v.a || 0)));
+  $('pDays').innerHTML = days.map((d, k) => { const v = vals[k], g = v.g || 0, a = v.a || 0, tot = g + a;
+    return `<div class="day" title="${dayKey(d)}: ${tot}"><em>${d.getMonth() + 1}/${d.getDate()}</em><i class="g" style="height:${g / mx * 100}%"></i><i class="a" style="height:${a / mx * 100}%"></i>${tot ? `<b style="bottom:calc(${tot / mx * 100}% + 2px)">${tot}</b>` : ''}</div>`; }).join('');
+  const names = T('intNames'), bar = (label, n, t) => `<div class="bar"><div class="bl"><b>${esc(label)}</b><span>${n} / ${t}</span></div><div class="bt"><div class="bf" style="width:${t ? n / t * 100 : 0}%"></div></div></div>`;
+  $('pTopics').innerHTML = Object.keys(INTS).map(k => { const L = pool.filter(s => INTS[k].includes(s.c)); return bar(names[k][0], L.filter(s => st.seen[s.id]).length, L.length); }).join('');
+  const bands = T('bands');
+  $('pLevels').innerHTML = BANDS.map((b, k) => { const L = pool.filter(s => bandOf(s.n) === k); return bar(`${bands[k][0]} · ${bands[k][1]}`, L.filter(s => st.seen[s.id]).length, L.length); }).join('');
+  const acc = m => st.tst[m].n ? Math.round(st.tst[m].c / st.tst[m].n * 100) + '%' : '—';
+  $('pType').innerHTML = `<div class="stat"><b>${acc('beg')}</b><span>${esc(T('tBegAcc'))} · ${esc(T('tDone')(st.tst.beg.n))}</span></div><div class="stat"><b>${acc('int')}</b><span>${esc(T('tIntAcc'))} · ${esc(T('tDone')(st.tst.int.n))}</span></div>`;
+  const allSeen = Object.keys(st.seen).length;
+  const badges = [10, 50, 100, 250, 500].map(n => [n, allSeen >= n, T('badgeSeen')(n)]).concat([3, 7, 30].map(n => [n + 'd', best >= n, T('badgeStreak')(n)]));
+  $('pBadges').innerHTML = badges.map(([n, on, label]) => `<div class="badge${on ? ' on' : ''}"><div class="bc">${esc(String(n))}</div>${esc(label)}</div>`).join('');
+}
+
+/* ---------- pinyin helpers ---------- */
+const TONEMARK = {'\u0304':1, '\u0301':2, '\u030c':3, '\u0300':4};
+function sylNum(sy){ // 'hǎo' -> {b:'hao', t:3}
+  let t = 5, b = '';
+  for(const ch of sy.normalize('NFD')){ if(TONEMARK[ch]) t = TONEMARK[ch]; else if(ch === '\u0308') b += ':'; else b += ch.toLowerCase(); }
+  return {b: b.replace(/u:/g, 'v'), t};
+}
+const MARKS = {a:'āáǎà', e:'ēéěè', i:'īíǐì', o:'ōóǒò', u:'ūúǔù', v:'ǖǘǚǜ'};
+function sylMark(b, t){
+  if(t < 1 || t > 4) return b.replace(/v/g, 'ü');
+  let k = b.indexOf('a'); if(k < 0) k = b.indexOf('e'); if(k < 0 && b.includes('ou')) k = b.indexOf('o');
+  if(k < 0){ for(let j = b.length - 1; j >= 0; j--) if('aeiouv'.includes(b[j])){ k = j; break; } }
+  if(k < 0) return b;
+  return (b.slice(0, k) + MARKS[b[k]][t - 1] + b.slice(k + 1)).replace(/v/g, 'ü');
+}
+function unitsOf(s){ const u = []; for(const t of s.t){ if(t.length < 2) continue; const py = t[1].split(' '); [...t[0]].forEach((c, k) => { if(/[\u3400-\u9fff]/.test(c)) u.push({c, p: py[k] || ''}); }); } return u; }
+function toneOK(c, want, got){
+  if(want === 5) return true;
+  if(got === null) return false;
+  if(c === '一') return [1, 2, 4].includes(got);
+  if(c === '不') return [2, 4].includes(got);
+  return got === want;
+}
+function gradeTyping(raw, units, tones){
+  // flatten input into letters with tone info; digits attach to the letters before them
+  const L = [], src = raw.toLowerCase().replace(/u:/g, 'v').normalize('NFD');
+  for(const ch of src){
+    if(/[a-z]/.test(ch)) L.push({c: ch === 'ü' ? 'v' : ch, t: null});
+    else if(TONEMARK[ch] && L.length) L[L.length - 1].t = TONEMARK[ch];
+    else if(ch === '\u0308' && L.length && L[L.length - 1].c === 'u') L[L.length - 1].c = 'v';
+    else if(/[0-5]/.test(ch)) L.push({d: +ch});
+    else L.push({sep: true});
+  }
+  let p = 0; const out = [];
+  const skip = () => { while(p < L.length && L[p].sep) p++; };
+  const matchAt = (q, b) => { for(let j = 0; j < b.length; j++){ const x = L[q + j]; if(!x || x.c === undefined) return false; if(x.c !== b[j] && !(b[j] === 'v' && x.c === 'u')) return false; } return true; };
+  for(const u of units){
+    const e = sylNum(u.p); skip();
+    let ok = false, tone = null;
+    if(matchAt(p, e.b)){
+      ok = true;
+      for(let j = 0; j < e.b.length; j++) if(L[p + j].t) tone = L[p + j].t;
+      p += e.b.length;
+      if(L[p] && L[p].d !== undefined){ tone = L[p].d === 0 ? 5 : L[p].d; p++; }
+      if(tone === null && e.t === 5) tone = 5;
+      if(tone === 5 && e.t !== 5) tone = 5;
+    } else {
+      // resync: jump to the next separator or digit
+      while(p < L.length && !L[p].sep && L[p].d === undefined) p++;
+      if(L[p] && L[p].d !== undefined) p++;
+    }
+    const tOk = !tones || toneOK(u.c, e.t, tone);
+    out.push({c: u.c, p: u.p, cls: !ok ? 'r' : tOk ? 'g' : 'o'});
+  }
+  return out;
+}
+
+/* ---------- typing practice ---------- */
+const tsess = {n:0, c:0, k:0, cur:-1, recent:[], answered:false};
+function pickTyping(){
+  const lv = st.myLv < 0 ? 0 : st.myLv, order = [lv, lv - 1, lv + 1];
+  for(const b of order){
+    if(b < 0 || b >= BANDS.length) continue;
+    const cand = D.S.map((s, i) => i).filter(i => D.S[i].v === st.v && bandOf(D.S[i].n) === b && !tsess.recent.includes(i) && unitsOf(D.S[i]).length);
+    if(cand.length) return cand[Math.floor(Math.random() * cand.length)];
+  }
+  return D.S.findIndex(s => s.v === st.v);
+}
+function tStat(){ $('tStat').textContent = T('tStat')(tsess.c, tsess.n, tsess.k); }
+function newTyping(){
+  tsess.cur = pickTyping(); tsess.recent = [tsess.cur, ...tsess.recent].slice(0, 15); tsess.answered = false;
+  renderTyping();
+}
+function renderTyping(){
+  const bands = T('bands');
+  $('tLv').innerHTML = bands.map(([n, d], k) => `<option value="${k}"${k === Math.max(0, st.myLv) ? ' selected' : ''}>${esc(n)} · ${esc(d)}</option>`).join('');
+  $('tmB').setAttribute('aria-pressed', st.tMode !== 'int'); $('tmI').setAttribute('aria-pressed', st.tMode === 'int');
+  $('toneBox').classList.toggle('hide', st.tMode !== 'int'); $('tTone').checked = st.tTone;
+  if(tsess.cur < 0 || !D.S[tsess.cur] || D.S[tsess.cur].v !== st.v){ newTyping(); return; }
+  const i = tsess.cur, s = D.S[i], units = unitsOf(s);
+  const speak = `<button class="say" data-say="${i}" aria-label="${esc(T('listen'))}">${spkSVG}</button>`;
+  if(st.tMode !== 'int'){
+    let cands = units.map((u, k) => ({...u, k})).filter(u => !'一不'.includes(u.c) && sylNum(u.p).t !== 5);
+    if(!cands.length) cands = units.map((u, k) => ({...u, k}));
+    const focus = cands.filter(u => s.f.includes(u.c));
+    const tgt = (focus.length ? focus : cands)[Math.floor(Math.random() * (focus.length || cands.length))];
+    const e = sylNum(tgt.p);
+    const opts = new Set([tgt.p]);
+    for(const t of [1, 2, 3, 4].sort(() => Math.random() - .5)){ if(opts.size >= 3) break; opts.add(sylMark(e.b, t)); }
+    let guard = 0;
+    while(opts.size < 4 && guard++ < 50){ const o = D.S[Math.floor(Math.random() * D.S.length)]; const uu = unitsOf(o); if(uu.length){ const x = uu[Math.floor(Math.random() * uu.length)].p; if(x) opts.add(x); } }
+    const list = [...opts].sort(() => Math.random() - .5);
+    let k = -1;
+    const zh = s.t.map(t => t.length < 2 ? esc(t[0]) : [...t[0]].map(c => { if(/[\u3400-\u9fff]/.test(c)) k++; return k === tgt.k && /[\u3400-\u9fff]/.test(c) ? `<span class="tgt">${esc(c)}</span>` : esc(c); }).join('')).join('');
+    $('tBox').innerHTML = `<p class="legend">${esc(T('tPick'))}</p><div class="tq zh">${zh}</div><p class="ten">${esc(s.en)}</p>
+      <div class="opts">${list.map(o => `<button class="opt" data-opt="${esc(o)}" data-right="${o === tgt.p ? 1 : 0}">${esc(o)}</button>`).join('')}</div>
+      <div class="trow" id="tAfter"></div>`;
+  } else {
+    $('tBox').innerHTML = `<p class="legend">${esc(T('tTypeQ'))}</p><div class="tq zh">${esc(sayText(s))}${speak}</div><p class="ten">${esc(s.en)}</p>
+      <input class="tin" id="tIn" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${esc(T('tPh'))}" aria-label="${esc(T('tTypeQ'))}">
+      <div class="trow"><button class="btn" id="tGo" style="flex:1">${esc(T('tCheck'))}</button><button class="ghost" id="tShow">${esc(T('tReveal'))}</button></div>
+      <div id="tRes"></div>`;
+    $('tIn').addEventListener('keydown', e => { if(e.key === 'Enter'){ e.preventDefault(); checkTyping(false); } });
+    $('tGo').onclick = () => tsess.answered ? newTyping() : checkTyping(false);
+    $('tShow').onclick = () => checkTyping(true);
+  }
+  tStat();
+}
+function finishQ(right){
+  if(tsess.answered) return; tsess.answered = true; tsess.n++;
+  const m = st.tMode === 'int' ? 'int' : 'beg'; st.tst[m].n++; if(right) st.tst[m].c++; logDay(right ? 'tc' : 'tw'); save(); snap();
+  if(right){ tsess.c++; tsess.k++; } else tsess.k = 0;
+  tStat();
+}
+function checkTyping(reveal){
+  const s = D.S[tsess.cur], units = unitsOf(s);
+  const res = reveal ? units.map(u => ({...u, cls: 'g'})) : gradeTyping($('tIn').value, units, st.tTone);
+  const right = !reveal && res.every(x => x.cls === 'g');
+  $('tRes').innerHTML = `<div class="res">${res.map(x => `<span class="${x.cls}"><i>${esc(x.p)}</i><b>${esc(x.c)}</b></span>`).join('')}</div>
+    <p class="legend">${esc(right ? T('tGood') : T('tLegend'))}</p>`;
+  if(!tsess.answered) finishQ(right);
+  $('tGo').textContent = T('tNext');
+  playSentence(tsess.cur, null, +st.rate);
+}
+
+/* ---------- share ---------- */
+async function shareCanvas(i){
+  const s = D.S[i];
+  try{ await Promise.all([document.fonts.load('60px TWKai', sayText(s)), document.fonts.load('700 40px "Source Sans 3"'), document.fonts.load('30px "Source Sans 3"')]); }catch(e){}
+  const W = 1080, H = 1350, cv = document.createElement('canvas'); cv.width = W; cv.height = H;
+  const g = cv.getContext('2d');
+  g.fillStyle = '#ffffff'; g.fillRect(0, 0, W, H);
+  const src = imgSrc(s.id);
+  if(src){ try{ const im = new Image(); im.src = src; await im.decode(); g.drawImage(im, 0, 0, W, Math.round(W * 0.6)); }catch(e){} }
+  const band = getComputedStyle(document.body).getPropertyValue('--band').trim() || '#b8322a';
+  g.fillStyle = band; g.fillRect(0, H - 110, W, 110);
+  // sentence with pinyin above each character, wrapped
+  const toks = []; for(const t of s.t){ if(t.length < 2){ toks.push({c: t[0], p: ''}); continue; } const py = t[1].split(' '); [...t[0]].forEach((c, k) => toks.push({c, p: py[k] || ''})); }
+  const cw = 86, perLine = Math.floor((W - 120) / cw), lines = Math.ceil(toks.length / perLine);
+  g.font = '34px "Source Sans 3", Arial, sans-serif';
+  const enLines = Math.max(1, Math.ceil(g.measureText(s.en).width / (W - 140)));
+  const blockH = lines * 128 + 20 + enLines * 46, top = Math.round(W * 0.6), avail = H - 110 - top;
+  let y = top + Math.max(110, (avail - blockH) / 2 + 100);
+  g.textAlign = 'center'; g.textBaseline = 'alphabetic';
+  for(let l = 0; l < lines; l++){
+    const row = toks.slice(l * perLine, (l + 1) * perLine), x0 = (W - row.length * cw) / 2 + cw / 2;
+    row.forEach((t, k) => {
+      const lat = /[A-Za-z0-9]/.test(t.c);
+      g.fillStyle = '#555'; g.font = '26px "Source Sans 3", Arial, sans-serif'; if(t.p) g.fillText(t.p, x0 + k * cw, y - 64);
+      g.fillStyle = '#141414'; g.font = lat ? '600 40px "Source Sans 3", Arial, sans-serif' : '68px TWKai, "DFKai-SB", serif';
+      g.fillText(t.c, x0 + k * cw, y);
+    });
+    y += 128;
+  }
+  g.fillStyle = '#333'; g.font = '34px "Source Sans 3", Arial, sans-serif';
+  const words = s.en.split(' '); let line = '', ly = y - 30;
+  for(const w of words){ if(g.measureText(line + w).width > W - 140){ g.fillText(line.trim(), W / 2, ly); ly += 46; line = ''; } line += w + ' '; }
+  g.fillText(line.trim(), W / 2, ly);
+  g.fillStyle = getComputedStyle(document.body).getPropertyValue('--bandInk').trim() || '#fff';
+  g.font = '700 38px "Source Sans 3", Arial, sans-serif'; g.fillText('Daily Dose of Mandarin · 每日華語', W / 2, H - 44);
+  return new Promise(res => cv.toBlob(res, 'image/png'));
+}
+let shareCtx = null;
+async function openShare(i){
+  const s = D.S[i], url = qrURL(s.id);
+  const py = s.t.filter(t => t.length > 1).map(t => t[1]).join(' ');
+  const text = `${sayText(s)}\n${py}\n${s.en}\n— Daily Dose of Mandarin 每日華語`;
+  const nChars = s.t.reduce((n, t) => n + (t.length > 1 ? [...t[0]].length : 1), 0);
+  const tooLong = nChars > 33 || s.en.length > 140;   // won't fit the picture: share the link only
+  let blob = null, file = null;
+  if(!tooLong){ blob = await shareCanvas(i); file = new File([blob], `daily-mandarin-${s.id}.png`, {type: 'image/png'}); }
+  shareCtx = {blob, file, text: tooLong ? 'Daily Dose of Mandarin 每日華語' : text, url, s};
+  try{
+    if(!tooLong && navigator.canShare && navigator.canShare({files: [file]})){ await navigator.share({files: [file], text: text + '\n' + url}); return; }
+    if(tooLong && navigator.share){ await navigator.share({title: 'Daily Dose of Mandarin 每日華語', url}); return; }
+  }catch(e){ if(e && e.name === 'AbortError') return; }
+  $('shImg').classList.toggle('hide', tooLong); $('shDl').classList.toggle('hide', tooLong);
+  if(blob) $('shImg').src = URL.createObjectURL(blob);
+  const enc = encodeURIComponent;
+  const msg = shareCtx.text + '\n' + url;
+  $('shWa').href = `https://wa.me/?text=${enc(msg)}`;
+  $('shLine').href = `https://line.me/R/msg/text/?${enc(msg)}`;
+  $('shFb').href = `https://www.facebook.com/sharer/sharer.php?u=${enc(url)}`;
+  $('shMsg').textContent = tooLong ? T('shLink') : T('shIg');
+  $('shareModal').classList.remove('hide'); $('shClose').focus();
+}
+
 /* ---------- events ---------- */
 document.addEventListener('click', e => {
+  const go = e.target.closest('[data-go]');
+  if(go){ e.preventDefault(); location.hash = go.dataset.go; return; }
+  const ls = e.target.closest('[data-lsub]');
+  if(ls){ const cat = ROUTES[route()], k = st.v + cat, z = ls.dataset.lsub, cur = st.lsubs[k] || [];
+    st.lsubs[k] = cur.includes(z) ? cur.filter(x => x !== z) : [...cur, z]; renderLearn(); save(); snap(); return; }
+  const bd = e.target.closest('[data-band]');
+  if(bd){ st.myLv = +bd.dataset.band; sess.cur = -1; save(); snap(); renderSwipe(); return; }
+  const us = e.target.closest('[data-unsave]');
+  if(us){ const key = st.vTab === 'saved' ? 'saved' : 'liked'; st[key] = st[key].filter(x => x !== us.dataset.unsave); save(); snap(); renderSaved(); navCounts(); return; }
+  const sy = e.target.closest('[data-say]');
+  if(sy){ e.preventDefault(); e.stopPropagation(); speak(+sy.dataset.say, sy); return; }
   const c = e.target.closest('[data-cat]'), sb = e.target.closest('[data-sub]');
   if(c){ const z = c.dataset.cat; st.cats = st.cats.includes(z) ? st.cats.filter(x => x !== z) : [...st.cats, z];
-    const avail = subsOf(st.v, st.cats).map(s => s[0]); const was = subsOf(st.v, CATS.map(c=>c[0])).filter(s => s[2] === z).map(s => s[0]);
-    st.subs = st.cats.includes(z) ? [...new Set([...st.subs, ...was])].filter(s => avail.includes(s)) : st.subs.filter(s => avail.includes(s)); renderAll(); }
+    const avail = subsOf(st.v, st.cats).map(s => s[0]);
+    st.subs = st.subs.filter(s => avail.includes(s)); renderAll(); snap(); }
   if(sb){ const z = sb.dataset.sub; st.subs = st.subs.includes(z) ? st.subs.filter(x => x !== z) : [...st.subs, z]; renderAll(); }
 });
 $('list').addEventListener('change', e => {
   const i = +e.target.dataset.i; if(isNaN(i)) return;
   st.sel = e.target.checked ? [...st.sel, i] : st.sel.filter(x => x !== i); updateCount(); syncForm(); save(); snap();
 });
-for(const [id, v] of [['vStd','std'],['vFun','fun']]) $(id).onclick = () => { if(st.v !== v){ st.v = v; st.subs = null; st.sel = []; renderAll(); snap(); } };
+for(const [id, v] of [['vStd','std'],['vFun','fun']]) $(id).onclick = () => { if(st.v !== v){ st.v = v; st.subs = null; st.sel = []; st.rand = []; sess.cur = -1; renderAll(); if(!$('learn').classList.contains('hide')) renderLearn(); if(!$('swipeView').classList.contains('hide')) renderSwipe(); if(!$('typeView').classList.contains('hide')){ tsess.cur = -1; renderTyping(); } snap(); } };
+// never persist the in-progress picker state
+const _save0 = save;
+$('aShare').onclick = () => openShare(sess.cur);
+$('intTiles').addEventListener('click', e => { const b = e.target.closest('[data-int]'); if(!b) return; const k = b.dataset.int, d = st._draft || [];
+  st._draft = d.includes(k) ? d.filter(x => x !== k) : d.length < 3 ? [...d, k] : d; renderInterests(); });
+$('funSw').onchange = e => { const v = e.target.checked ? 'fun' : 'std'; if(st.v !== v){ st.v = v; st.subs = null; st.sel = []; sess.cur = -1; renderFilters(); } save(); snap(); };
+const finishInts = list => { st.interests = list; st._draft = null; st.editing = false; sess.cur = -1; sess.recent = []; save(); snap(); renderSwipe(); };
+$('intGo').onclick = () => finishInts([...(st._draft || [])]);
+$('intSkip').onclick = () => finishInts([]);
+$('intEdit').onclick = () => { st.editing = true; st._draft = [...(st.interests || [])]; renderSwipe(); };
+$('intClear').onclick = () => { st.interests = null; st.boost = {}; st._draft = []; st.editing = false; save(); snap(); renderSwipe(); };
+$('shClose').onclick = () => $('shareModal').classList.add('hide');
+$('shareModal').addEventListener('click', e => { if(e.target.id === 'shareModal') $('shareModal').classList.add('hide'); });
+$('shCopy').onclick = async () => { try{ await navigator.clipboard.writeText(shareCtx.text + '\n' + shareCtx.url); $('shMsg').textContent = T('shCopied'); }catch(e){ $('shMsg').textContent = shareCtx.text + ' ' + shareCtx.url; } };
+$('shDl').onclick = async () => {
+  const name = shareCtx.file.name;
+  try{ if(dlNs){ await dlNs.save({filename: name, data: shareCtx.blob}); } else { const a = document.createElement('a'); a.href = URL.createObjectURL(shareCtx.blob); a.download = name; a.click(); } $('shMsg').textContent = T('shSaved'); }
+  catch(e){ $('shMsg').textContent = e && e.code === 'declined' ? T('declined') : T('noDl'); }
+};
+$('tmB').onclick = () => { st.tMode = 'beg'; save(); snap(); newTyping(); };
+$('tmI').onclick = () => { st.tMode = 'int'; save(); snap(); newTyping(); };
+$('tTone').onchange = e => { st.tTone = e.target.checked; save(); snap(); };
+$('tLv').onchange = e => { st.myLv = +e.target.value; save(); snap(); newTyping(); };
+$('tBox').addEventListener('click', e => {
+  const o = e.target.closest('[data-opt]'); if(!o || tsess.answered) return;
+  const right = o.dataset.right === '1';
+  for(const b of document.querySelectorAll('[data-opt]')){ if(b.dataset.right === '1') b.classList.add('ok'); else if(b === o) b.classList.add('no'); b.disabled = true; }
+  finishQ(right);
+  $('tAfter').innerHTML = `<p class="legend" style="flex:1;text-align:left">${esc(right ? T('tGood') : T('tBad'))}</p><button class="say" data-say="${tsess.cur}" aria-label="${esc(T('listen'))}">${spkSVG}</button><button class="btn" id="tNextB">${esc(T('tNext'))}</button>`;
+  $('tNextB').onclick = newTyping;
+  playSentence(tsess.cur, null, +st.rate);
+});
+$('aNo').onclick = () => decide(-1);
+$('aYes').onclick = () => decide(1);
+for(const [btn, key] of [['aLike', 'liked'], ['aSave', 'saved']]) $(btn).onclick = () => {
+  const id = D.S[sess.cur].id; if(key === 'liked' && !st[key].includes(id)) bump(D.S[sess.cur]); st[key] = st[key].includes(id) ? st[key].filter(x => x !== id) : [...st[key], id];
+  $(btn).setAttribute('aria-pressed', st[key].includes(id)); navCounts(); save(); snap(); };
+$('myLv').onchange = e => { st.myLv = +e.target.value; sess.cur = -1; save(); snap(); renderDeck(); };
+$('vLiked').onclick = () => { st.vTab = 'liked'; save(); renderSaved(); };
+$('vSaved').onclick = () => { st.vTab = 'saved'; save(); renderSaved(); };
+$('savedExport').onclick = () => {
+  const list = st[st.vTab === 'saved' ? 'saved' : 'liked'];
+  const first = D.S.find(s => s.id === list[0]); if(first) st.v = first.v;
+  st.cats = CATS.map(c => c[0]); st.subs = subsOf(st.v, st.cats).map(s => s[0]);
+  st.sel = list.map(id => D.S.findIndex(s => s.id === id)).filter(i => i >= 0 && D.S[i].v === st.v); st.lvMin = '1'; st.lvMax = '表外'; save(); location.hash = 'export'; };
+addEventListener('keydown', e => {
+  if($('swipeView').classList.contains('hide') || $('deckBox').classList.contains('hide') || /INPUT|SELECT|TEXTAREA/.test(document.activeElement?.tagName || '')) return;
+  if(e.key === 'ArrowLeft') decide(-1); else if(e.key === 'ArrowRight') decide(1);
+  else if(e.key === ' '){ e.preventDefault(); const c = $('deck').lastElementChild; c && reveal(c); }
+});
+$('shuffle').onclick = () => { pickRandom(); renderLearn(); snap(); };
+$('toExport').onclick = () => {
+  const r = route();
+  if(r === 'random'){ st.cats = CATS.map(c => c[0]); st.subs = subsOf(st.v, st.cats).map(s => s[0]); st.sel = [...st.rand]; }
+  else { const cat = ROUTES[r]; if(!(st.lsubs[st.v + cat] || []).length) return; st.cats = [cat]; st.subs = [...st.lsubs[st.v + cat]]; st.sel = []; }
+  st.lvMin = '1'; st.lvMax = '表外'; save(); location.hash = 'export';
+};
 $('lvMin').onchange = e => { st.lvMin = e.target.value; if(LVN(st.lvMax) < LVN(st.lvMin)) st.lvMax = st.lvMin; renderAll(); snap(); };
 $('lvMax').onchange = e => { st.lvMax = e.target.value; if(LVN(st.lvMax) < LVN(st.lvMin)) st.lvMin = st.lvMax; renderAll(); snap(); };
 $('selAll').onclick = () => { st.sel = [...new Set([...st.sel, ...filtered().map(s => s.i)])]; renderList(); syncForm(); save(); snap(); };
 $('selNone').onclick = () => { st.sel = []; renderList(); syncForm(); save(); snap(); };
 $('mChar').onclick = () => { st.mode = 'char'; syncForm(); save(); snap(); };
 $('mSent').onclick = () => { st.mode = 'sent'; syncForm(); save(); snap(); };
-for(const k of ['grid','trace','rows','copies']) $(k).onchange = e => { st[k] = e.target.value; save(); snap(); };
-for(const k of ['showSeq','showEn','traceRow','showTopic','showName']) $(k).onchange = e => { st[k] = e.target.checked; save(); snap(); };
-for(const k of ['wsTitle','topicText']) $(k).oninput = e => { st[k] = e.target.value; save(); snap(); };
+$('rate').onchange = e => { st.rate = e.target.value; save(); snap(); };
+for(const k of ['grid','trace','rows','copies','wsLang']) $(k).onchange = e => { st[k] = e.target.value; save(); snap(); refreshTips(); };
+for(const k of ['showSeq','showEn','traceRow','showTopic','showName','pyRow','qrOn']) $(k).onchange = e => { st[k] = e.target.checked; save(); snap(); refreshTips(); };
+for(const k of ['wsTitle','topicText','qrBase']) $(k).oninput = e => { st[k] = e.target.value; save(); snap(); refreshTips(); };
 $('preview').onclick = doPreview;
+document.addEventListener('click', e => {
+  const b = e.target.closest('.info'); if(!b) return;
+  e.preventDefault();
+  const k = b.dataset.h, tip = document.querySelector(`.tip[data-tip="${k}"]`), open = tip.classList.contains('hide');
+  for(const t of document.querySelectorAll('.tip')) t.classList.add('hide');
+  for(const x of document.querySelectorAll('.info')) x.setAttribute('aria-expanded', 'false');
+  if(open){ tip.innerHTML = helpHTML(k); tip.classList.remove('hide'); b.setAttribute('aria-expanded', 'true'); }
+});
+addEventListener('keydown', e => { if(e.key === 'Escape'){ $('shareModal').classList.add('hide'); for(const t of document.querySelectorAll('.tip')) t.classList.add('hide'); for(const x of document.querySelectorAll('.info')) x.setAttribute('aria-expanded', 'false'); } });
+for(const [id, l] of [['lEn','en'],['lZh','zh']]) $(id).onclick = () => { if(st.lang !== l){ st.lang = l; renderAll(); navCounts(); if(!$('learn').classList.contains('hide')) renderLearn(); if(!$('swipeView').classList.contains('hide')) renderSwipe(); if(!$('savedView').classList.contains('hide')) renderSaved(); if(!$('typeView').classList.contains('hide')) renderTyping(); if(!$('progView').classList.contains('hide')) renderProgress(); if(!$('pv').classList.contains('hide')) $('pvTitle').textContent = T('pvTitle')($('pages').children.length, T(st.mode === 'char' ? 'mChar' : 'mSent')); snap(); } };
 $('pdf').onclick = async () => {
-  const btn = $('pdf'); btn.disabled = true; $('msg').textContent = '產生 PDF 中…';
+  if(!exportSet().length){ $('msg').textContent = T('nothing'); return; }
+  const btn = $('pdf'); btn.disabled = true; $('msg').textContent = T('making');
   try{
-    const doc = await makePDF((i, n) => { $('msg').textContent = `產生 PDF 中… ${i} / ${n} 頁`; });
+    const doc = await makePDF((i, n) => { $('msg').textContent = T('makingN')(i, n); });
     const name = fname('pdf'), n = doc.getNumberOfPages();
     if(dlNs){
       await dlNs.save({filename: name, data: doc.output('blob')});
-      $('msg').textContent = `已下載 ${name}（A4 直式，${n} 頁）。`;
-    } else if(!window.claude){ doc.save(name); $('msg').textContent = `已下載 ${name}（${n} 頁）。`; }
-    else $('msg').textContent = '這個檢視不能下載檔案。請在 claude.ai 打開這個頁面再按一次。';
+      $('msg').textContent = T('saved')(name, n);
+    } else if(!window.claude){ doc.save(name); $('msg').textContent = T('saved')(name, n); }
+    else $('msg').textContent = T('noDl');
   }catch(err){
-    $('msg').textContent = err && err.code === 'declined' ? '已取消下載。' : err && err.code === 'rate_limited' ? '已有一個下載視窗在等你確認，請先處理它。' : '產生 PDF 失敗：' + (err && (err.message || err.code) || err);
+    $('msg').textContent = err && err.code === 'declined' ? T('declined') : err && err.code === 'rate_limited' ? T('busy') : T('fail') + (err && (err.message || err.code) || err);
   }finally{ btn.disabled = false; }
 };
 $('dl').onclick = async () => {
-  try{ await dlNs.save({filename: fname('html'), data: exportDoc()}); $('msg').textContent = '已下載。用瀏覽器開啟檔案，按「列印／存成 PDF」。'; }
-  catch(err){ $('msg').textContent = err && err.code === 'declined' ? '已取消下載。' : '這裡無法下載，請改用「複製 HTML」。'; if(err && err.code !== 'declined'){ $('copy').classList.remove('hide'); } }
+  try{ await dlNs.save({filename: fname('html'), data: exportDoc()}); $('msg').textContent = T('htmlSaved'); }
+  catch(err){ $('msg').textContent = err && err.code === 'declined' ? T('declined') : T('htmlFail'); if(err && err.code !== 'declined'){ $('copy').classList.remove('hide'); } }
 };
 $('copy').onclick = async () => {
-  try{ await navigator.clipboard.writeText(exportDoc()); $('msg').textContent = '已複製。貼到文字編輯器存成 .html 後用瀏覽器開啟列印。'; }
-  catch(e){ $('msg').textContent = '複製失敗，請在瀏覽器中開啟此頁再試。'; }
+  try{ await navigator.clipboard.writeText(exportDoc()); $('msg').textContent = T('copied'); }
+  catch(e){ $('msg').textContent = T('copyFail'); }
 };
 $('print').onclick = () => { $('pv').classList.remove('hide'); window.print(); };
 new ResizeObserver(() => { if(!$('pv').classList.contains('hide')) fitPreview(); }).observe($('pages'));
-addEventListener('claude:export', e => e.detail.setRows('#list', filtered().map(s => ({'等級':s.lv, '句子':s.t.map(t => t[0]).join(''), '拼音':s.t.filter(t => t.length > 1).map(t => t[1]).join(' '), 'English':s.en, '目標詞':s.f, '詞性':s.fp, '主題':s.c, '子題':s.s, '已選':st.sel.includes(s.i) ? '是' : ''}))));
+addEventListener('claude:export', e => e.detail.setRows('#list', filtered().map(s => ({'Level':s.lv, 'Chinese':s.t.map(t => t[0]).join(''), 'Pinyin':s.t.filter(t => t.length > 1).map(t => t[1]).join(' '), 'English':s.en, 'Target word':s.f, 'Part of speech':POSNAME(s.fp), 'Topic':s.c, 'Subtopic':s.se, 'Selected':st.sel.includes(s.i) ? 'yes' : ''}))));
 
 let snap = () => {};
 async function start(hot){
   try{ restore(JSON.parse(localStorage.getItem(KEY) || 'null')); }catch(e){}
   restore(hot);
-  $('list').innerHTML = '<p class="empty">載入句庫中…</p>';
+  applyLang(); $('list').innerHTML = `<p class="empty">${esc(T('loading'))}</p>`;
   try{
     D = await (await fetch('data.json')).json();
-  }catch(e){ $('list').innerHTML = '<p class="empty">句庫載入失敗，請重新整理。</p>'; return; }
-  renderAll();
+  }catch(e){ $('list').innerHTML = `<p class="empty">${esc(T('loadFail'))}</p>`; return; }
+  renderAll(); voiceNote(); navCounts(); showView();
   snap = () => window.claude?.hot?.snapshot?.(() => JSON.parse(JSON.stringify(st)));
   snap();
   fetch('kai.woff2').then(r => r.arrayBuffer()).then(b => {

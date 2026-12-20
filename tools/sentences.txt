@@ -1,4 +1,5 @@
-# Format: "## version | 主題 | 子題 | Subtopic (EN)" then "詞/詞性 詞 ... | English"
+# Format: "## version | 主題 | 子題 | Subtopic (EN)" then "詞/詞性 詞 ... | English | id=印尼文 | vi=越南文"
+# id= / vi= 可省略；有填的句子，練習頁選了該語言時會在英文上一行印出
 # 詞性: V 動詞, N 名詞, A 形容詞（含狀態動詞）; 未標 = 功能詞
 
 ## std | 日常生活 | 打招呼與自我介紹 | Greetings & introductions
@@ -342,3 +343,631 @@ ATM 吃/V 了 我 的 卡片/N ， 它 一定 很 餓/A 。 | The ATM ate my car
 我 把 錢 存 在 豬公/N 裡 ， 豬公 越來越 胖/A 。 | I put my money in my piggy bank, and the piggy keeps getting fatter.
 轉帳/V 給 朋友 很 快 ， 他 還{huán}/V 錢 很 慢/A 。 | Transferring money to a friend is fast. Getting it back is slow.
 提款/V 以後 ， 錢 在 我 的 口袋/N 只 住/V 了 一 天 。 | After I withdrew it, the money lived in my pocket for just one day.
+
+## std | 搭訕約會 | 開口搭訕 | Starting a conversation
+請問 ， 這裡 有 人/N 坐/V 嗎 ？ | Excuse me, is anyone sitting here?
+你 也 常常 來/V 這 家 咖啡店/N 嗎 ？ | Do you often come to this café too?
+我 可以 認識/V 你 嗎 ？ | Can I get to know you?
+你 叫/V 什麼 名字/N ？ | What's your name?
+你 的 中文/N 說 得{de} 很 好/A 。 | You speak Chinese very well.
+你 是/V 學生/N 嗎 ？ | Are you a student?
+我 第一次 來/V 這裡 ， 你 可以 推薦/V 嗎 ？ | It's my first time here. Can you recommend something?
+我們 可以 交換/V LINE 嗎 ？ | Can we exchange LINE contacts?
+
+## std | 搭訕約會 | 稱讚對方 | Compliments
+你 今天 很 漂亮/A 。 | You look beautiful today.
+你 的 笑容/N 很 好看/A 。 | You have a lovely smile.
+你 穿/V 這 件 衣服/N 很 好看/A 。 | You look great in that outfit.
+你 很 有趣/A 。 | You're really fun.
+跟 你 聊天/V 很 開心/A 。 | I really enjoy talking with you.
+你 的 眼睛/N 很 美/A 。 | Your eyes are beautiful.
+你 很 會 唱歌/V 。 | You're a great singer.
+你 是 我 見/V 過 最 可愛/A 的 人 。 | You're the cutest person I've ever met.
+
+## std | 搭訕約會 | 約對方出去 | Asking someone out
+你 週末 有空/A 嗎 ？ | Are you free this weekend?
+我們 一起 去 吃 晚餐/N ， 好 嗎 ？ | Shall we go for dinner together?
+你 想 去 看/V 電影/N 嗎 ？ | Do you want to go see a movie?
+我 請/V 你 喝 咖啡/N 。 | Let me buy you a coffee.
+星期六 晚上 七 點 可以 嗎 ？ | Is seven o'clock on Saturday evening OK?
+我 去 接/V 你 。 | I'll pick you up.
+我們 在 捷運站/N 見面/V 吧 。 | Let's meet at the MRT station.
+如果 你 不 方便/A ， 沒關係 。 | If it's not convenient for you, that's fine.
+
+## std | 搭訕約會 | 傳訊息 | Texting
+你 到/V 家/N 了 嗎 ？ | Are you home yet?
+今天 很 開心/A ， 謝謝 你 。 | I had a great time today. Thank you.
+晚安/N ， 好好 睡/V 。 | Good night, sleep well.
+你 在 做/V 什麼 ？ | What are you doing?
+我 想/V 你 了 。 | I miss you.
+明天 見/V ！ | See you tomorrow!
+你 吃/V 飯/N 了 嗎 ？ | Have you eaten?
+看到 這 個 ， 我 就 想到/V 你 。 | When I saw this, I thought of you.
+
+## std | 搭訕約會 | 約會中 | On a date
+你 想 吃/V 什麼 ？ | What would you like to eat?
+這 家 餐廳/N 很 有名/A 。 | This restaurant is famous.
+你 平常 喜歡/V 做 什麼 ？ | What do you usually like to do?
+我 很 喜歡/V 跟 你 在一起 。 | I really like being with you.
+我們 拍/V 一 張 照片/N 吧 。 | Let's take a photo.
+我 送/V 你 回家 。 | I'll take you home.
+下 次 我們 去 海邊/N ， 好不好 ？ | Next time let's go to the beach, OK?
+你 願意/V 當 我 的 女朋友/N 嗎 ？ | Would you like to be my girlfriend?
+
+## std | 朋友問候 | 打招呼 | Saying hi
+嗨 ， 好久不見 ！ | Hi, long time no see!
+你 最近 好/A 嗎 ？ | How have you been lately?
+我 很 好/A ， 你 呢 ？ | I'm good, and you?
+早安/N ！ 今天 天氣/N 很 好/A 。 | Good morning! The weather is nice today.
+你 要 去/V 哪裡 ？ | Where are you going?
+你 看起來 很 開心/A 。 | You look happy.
+有空 來 我 家/N 玩/V 。 | Come over to my place when you're free.
+下 次 見/V ！ | See you next time!
+
+## std | 朋友問候 | 關心近況 | Catching up
+你 最近 忙/A 嗎 ？ | Have you been busy recently?
+工作/N 還 順利/A 嗎 ？ | Is work going well?
+你 的 家人/N 都 好/A 嗎 ？ | Is your family doing well?
+你 身體/N 好 一點 了 嗎 ？ | Are you feeling better?
+你 新 的 工作/N 怎麼樣 ？ | How's your new job?
+你 搬家/V 了 嗎 ？ | Did you move?
+你 還 住/V 在 宿舍/N 嗎 ？ | Do you still live in the dorm?
+有 什麼 新 消息/N 嗎 ？ | Any news?
+
+## std | 朋友問候 | 約朋友 | Making plans
+這 個 週末 一起 吃 飯/N 吧 ！ | Let's have a meal together this weekend!
+我們 去 唱 KTV ， 好 嗎 ？ | Shall we go sing karaoke?
+你 星期天 有空/A 嗎 ？ | Are you free on Sunday?
+我們 幾 點 見面/V ？ | What time shall we meet?
+我 在 門口/N 等/V 你 。 | I'll wait for you at the entrance.
+我 會 晚/A 十 分鐘 到 ， 對不起 。 | I'll be ten minutes late, sorry.
+要不要 叫 別的 朋友/N 一起 去 ？ | Should we invite other friends too?
+今天 我 請客/V ！ | It's my treat today!
+
+## std | 朋友問候 | 生日與節日 | Birthdays & holidays
+生日/N 快樂/A ！ | Happy birthday!
+祝/V 你 新年/N 快樂/A ！ | Happy New Year!
+這 是 送/V 你 的 禮物/N 。 | This is a present for you.
+中秋節/N 你 要 回家/V 嗎 ？ | Are you going home for the Moon Festival?
+過年/V 的 時候 你 去 哪裡 ？ | Where are you going for Chinese New Year?
+我們 一起 吃 蛋糕/N 吧 ！ | Let's eat cake together!
+祝/V 你 身體 健康/A 。 | I wish you good health.
+謝謝 你 記得/V 我 的 生日/N 。 | Thank you for remembering my birthday.
+
+## std | 朋友問候 | 安慰與鼓勵 | Comfort & encouragement
+不要 擔心/V ， 沒問題 的 。 | Don't worry, it'll be fine.
+你 已經 很 努力/A 了 。 | You've already worked really hard.
+有 事/N 可以 找/V 我 。 | You can come to me if anything happens.
+加油/V ！ 你 一定 可以 。 | You can do it! I know you can.
+你 不 是 一 個 人/N 。 | You're not alone.
+休息/V 一下 吧 ， 不要 太 累/A 。 | Take a break, don't get too tired.
+想 家/N 的 時候 ， 打 電話/N 給 我 。 | When you miss home, call me.
+明天 會 更 好/A 。 | Tomorrow will be better.
+
+## fun | 搭訕約會 | 爛梗開場白 | Cheesy opening lines
+你 有 地圖/N 嗎 ？ 我 在 你 的 眼睛/N 裡 迷路/V 了 。 | Do you have a map? I got lost in your eyes.
+你 累/A 嗎 ？ 你 在 我 的 腦袋/N 裡 跑 了 一 整 天 。 | Aren't you tired? You've been running through my mind all day.
+你 的 名字 是 Wi-Fi 嗎 ？ 我 覺得/V 我們 有 連線/N 。 | Is your name Wi-Fi? Because I feel a connection.
+你 跟 珍珠奶茶/N 一樣 ， 讓 我 停 不 下來 。 | You're like bubble tea — I can't stop.
+我 的 手機/N 壞/A 了 ， 裡面 沒有 你 的 電話/N 。 | My phone is broken — it doesn't have your number in it.
+你 是 小偷/N 嗎 ？ 你 偷走/V 了 我 的 心 。 | Are you a thief? You stole my heart.
+你 的 笑容/N 太 亮/A 了 ， 我 要 戴/V 太陽眼鏡/N 。 | Your smile is so bright I need sunglasses.
+
+## fun | 搭訕約會 | 誇過頭 | Over-the-top compliments
+你 太 漂亮/A 了 ， 我 的 手機/N 自動 開/V 美顏/N 。 | You're so beautiful my phone switched on beauty mode by itself.
+你 笑/V 的 時候 ， 太陽/N 都 不好意思 出來 。 | When you smile, even the sun is too shy to come out.
+你 唱歌/V 比 我 的 鬧鐘/N 好聽/A 一百 倍 。 | Your singing is a hundred times nicer than my alarm clock.
+你 很 聰明/A ， Google 要 來 問 你 問題 。 | You're so smart, Google should come ask you questions.
+你 煮/V 的 泡麵/N 是 五星級 的 。 | The instant noodles you cook are five-star.
+你 的 頭髮/N 比 洗髮精 廣告/N 還 漂亮/A 。 | Your hair is prettier than a shampoo commercial.
+你 是 我 今天 看到 最 好看/A 的 東西 ， 比 炸雞/N 還 好看 。 | You're the best-looking thing I've seen today — better than fried chicken.
+
+## fun | 搭訕約會 | 約會大作戰 | Operation: ask them out
+你 週末 有空/A 嗎 ？ 我 的 週末 很 空{kōng}/A ， 跟 我 的 錢包/N 一樣 。 | Are you free this weekend? My weekend is empty, just like my wallet.
+我們 去 看 電影/N 吧 ， 我 保證/V 不 吃 你 的 爆米花/N 。 | Let's see a movie — I promise not to eat your popcorn.
+我 請 你 喝 咖啡/N ， 你 請 我 吃 晚餐/N ， 很 公平/A 吧 ？ | I'll buy you coffee, you buy me dinner. Fair, right?
+這 句 話 我 練習/V 了 三十 次 ： 「 你 要 跟 我 出去 嗎 ？ 」 | I've practised this line thirty times: "Will you go out with me?"
+如果 你 說 不要 ， 我 就 去 約/V 你 的 貓/N 。 | If you say no, I'll ask your cat out instead.
+我 媽媽/N 一直 問 我 有沒有 女朋友/N ， 你 可以 幫/V 我 嗎 ？ | My mom keeps asking if I have a girlfriend. Can you help me?
+約會 地點/N 你 選 ， 帳單/N 我們 猜拳/V 。 | You pick the place; we'll play rock-paper-scissors for the bill.
+
+## fun | 搭訕約會 | 已讀不回 | Left on read
+我 傳/V 了 十 個 訊息/N ， 他 回 了 一 個 「 喔 」 。 | I sent ten messages and he replied with one "oh."
+已讀不回/V ， 比 下雨天/N 還 冷/A 。 | Being left on read is colder than a rainy day.
+我 打 了 很 長 的 訊息/N ， 然後 全部 刪掉/V 。 | I typed a really long message, then deleted all of it.
+她 說 「 晚安 」 ， 現在 才 下午 三 點 。 | She said "good night" — it's only 3 p.m.
+我 一直 看 手機/N ， 手機 都 累/A 了 。 | I keep checking my phone; even my phone is tired.
+他 回 我 一 個 貼圖/N ， 我 研究/V 了 一 個 小時 。 | He replied with one sticker, and I analyzed it for an hour.
+我 問 他 在 做 什麼 ， 他 說 在 想 晚餐/N 吃 什麼 。 | I asked what he was doing; he said he was thinking about what to eat for dinner.
+
+## fun | 搭訕約會 | 約會災難 | Date disasters
+我 很 緊張/A ， 把 菜單/N 拿 反 了 。 | I was so nervous I held the menu upside down.
+約會 的 時候 ， 我 的 肚子/N 一直 叫/V 。 | During the date my stomach kept growling.
+我 想 帥帥 地 結帳/V ， 可是 忘了 帶 錢包/N 。 | I wanted to pay the bill like a boss, but I forgot my wallet.
+我們 去 看 恐怖片/N ， 我 叫/V 得{de} 比 她 大聲/A 。 | We watched a horror movie and I screamed louder than she did.
+我 穿 了 新 鞋子/N ， 走 了 十 分鐘 就 想 回家/V 。 | I wore new shoes; ten minutes later I wanted to go home.
+她 點/V 了 沙拉/N ， 我 點 了 三 個 漢堡/N 。 | She ordered a salad; I ordered three burgers.
+第一次 約會 ， 我 叫 錯/A 她 的 名字/N 。 | On our first date I called her by the wrong name.
+
+## fun | 朋友問候 | 好久不見 | Long time no see
+好久不見 ！ 你 變 帥/A 了 ， 還是 我 的 眼鏡/N 壞 了 ？ | Long time no see! Did you get more handsome, or are my glasses broken?
+你 最近 好 嗎 ？ 我 很 好 ， 只是 我 的 錢/N 不 好 。 | How are you? I'm fine — it's my money that isn't.
+你 怎麼 都 沒 變/V ？ 你 有 吃 防腐劑/N 嗎 ？ | How have you not changed at all? Do you eat preservatives?
+我們 上 次 見面 ， 珍珠奶茶/N 還 是 三十 塊 。 | Last time we met, bubble tea was still thirty dollars.
+你 看起來 很 累/A ， 是不是 又 熬夜/V 看 劇/N ？ | You look tired — up all night binge-watching dramas again?
+嗨 ！ 你 的 新 髮型/N 很 勇敢/A 。 | Hi! Your new haircut is very brave.
+我 很 想/V 你 ， 也 很 想 你 欠 我 的 一百 塊 。 | I missed you — and the hundred dollars you owe me.
+
+## fun | 朋友問候 | 群組聊天 | Group chat chaos
+群組/N 裡 有 一百 個 訊息/N ， 都 是 貼圖/N 。 | There are a hundred messages in the group chat, all stickers.
+說 好 七 點 見面 ， 大家 七 點 才 出門/V 。 | We agreed to meet at seven; everyone left home at seven.
+「 我 快 到 了 」 的 意思/N 是 「 我 還 在 洗澡/V 」 。 | "I'm almost there" means "I'm still in the shower."
+每 次 決定/V 吃 什麼 ， 都 要 開會 一 個 小時 。 | Every time we decide what to eat, it takes an hour-long meeting.
+他 說 「 隨便 」 ， 可是 我 選/V 的 他 都 不 要 。 | He says "whatever," but he rejects everything I pick.
+我們 拍 了 五十 張 照片/N ， 只 有 一 張 大家 都 滿意/A 。 | We took fifty photos, and only one made everyone happy.
+「 我 請客/V 」 ， 他 說 完 就 去 廁所/N 了 。 | "My treat," he said — and then went to the bathroom.
+
+## fun | 朋友問候 | 生日驚喜 | Birthday surprises
+生日/N 快樂/A ！ 你 又 老/A 了 一 歲 ， 我 沒有 。 | Happy birthday! You got a year older — I didn't.
+我 送/V 你 的 禮物/N 是 ： 我 。 | My present for you is... me.
+蛋糕/N 上 的 蠟燭/N 太 多 ， 消防車/N 來 了 。 | Too many candles on the cake — the fire truck came.
+我們 準備/V 了 驚喜/N ， 結果 壽星/N 沒 來 。 | We prepared a surprise, and the birthday person never showed up.
+祝 你 新年 快樂 ， 紅包/N 給 我 就 好 。 | Happy New Year — just give me the red envelope.
+過年/V 回家 ， 親戚/N 問 我 薪水 多少 。 | Home for New Year, and the relatives asked how much I earn.
+中秋節/N 烤肉/V ， 月亮/N 都 被 煙/N 擋住 了 。 | Moon Festival barbecue — the smoke blocked the moon.
+
+## fun | 朋友問候 | 很爛的安慰 | Terrible comfort
+不要 哭/V ， 至少 你 很 會 吃 。 | Don't cry — at least you're great at eating.
+被 甩/V 了 ？ 沒關係 ， 炸雞/N 不 會 離開 你 。 | Got dumped? It's OK — fried chicken will never leave you.
+考試/N 考 不 好 ？ 我 也 是 ， 我們 一起 哭 。 | Did badly on the test? Me too — let's cry together.
+加油/V ！ 如果 失敗 了 ， 也 是 很 好 的 故事/N 。 | You can do it! And if you fail, it'll make a great story.
+你 不 笨/A ， 你 只是 聰明 得{de} 比較 慢 。 | You're not dumb — you're just slow at being smart.
+老闆/N 罵/V 你 ？ 他 也 罵 我 ， 我們 是 同 一 隊/N 的 。 | The boss yelled at you? He yells at me too — we're on the same team.
+想 家 的 時候 打 給 我 ， 我 學 你 媽媽/N 罵 你 。 | When you miss home, call me — I'll scold you like your mom does.
+
+## std | 阿嬤語錄 | 吃飽沒 | Have you eaten?
+你 吃 飽/A 了 沒 ？ | Have you eaten yet?
+多 吃 一點 ， 你 太 瘦/A 了 。 | Eat a little more, you're too thin.
+飯/N 要 吃 完 ， 不 可以 浪費/V 。 | Finish your rice — don't waste food.
+我 煮/V 了 你 最 喜歡 的 湯/N 。 | I made your favourite soup.
+水果/N 洗 好 了 ， 快 來 吃 。 | The fruit's washed — come and eat.
+外面 的 東西/N 不 乾淨/A ， 回家 吃 。 | Food outside isn't clean — come home and eat.
+吃 飯 的 時候 不要 看 手機/N 。 | Don't look at your phone while you eat.
+帶/V 一些 菜/N 回去 吃 。 | Take some food home with you.
+
+## std | 阿嬤語錄 | 穿暖一點 | Dress warmly
+天氣/N 冷/A ， 多 穿/V 一 件 衣服 。 | It's cold — put on another layer.
+頭髮/N 吹/V 乾 再 睡覺 。 | Dry your hair before you sleep.
+不要 喝 冰/A 的 ， 對 身體/N 不 好 。 | Don't drink cold drinks — they're bad for you.
+出門 要 帶/V 雨傘/N 。 | Take an umbrella when you go out.
+腳/N 冷 會 感冒/V 。 | Cold feet will give you a cold.
+你 的 臉色/N 不 好 ， 是不是 太 累 ？ | You look pale — are you too tired?
+生病/V 了 要 去 看 醫生/N 。 | If you're sick, go see a doctor.
+多 喝 熱水/N 。 | Drink more hot water.
+
+## std | 阿嬤語錄 | 早點睡 | Early to bed
+早 一點 睡覺/V ， 不要 熬夜/V 。 | Go to bed earlier — don't stay up late.
+早睡早起 ， 身體 好/A 。 | Early to bed and early to rise keeps you healthy.
+房間/N 要 整理/V 乾淨 。 | Keep your room tidy.
+錢/N 要 省 著{zhe} 用 。 | Spend your money carefully.
+出門 前 要 關/V 燈/N 。 | Turn off the lights before you go out.
+到 了 要 打 電話/N 給 我 。 | Call me when you get there.
+晚上 不要 一 個 人 出去/V 。 | Don't go out alone at night.
+有空 要 回來/V 看 阿嬤/N 。 | Come back and visit Grandma when you're free.
+
+## std | 阿嬤語錄 | 人生道理 | Life advice
+做人/V 要 誠實/A 。 | Always be honest.
+慢慢 來 ， 不要 急/A 。 | Take it slow, don't rush.
+朋友/N 要 好好 珍惜/V 。 | Treasure your friends.
+錢/N 不 是 最 重要/A 的 ， 健康/N 才 是 。 | Money isn't the most important thing — health is.
+學/V 一 個 技術/N ， 走 到 哪裡 都 有 飯 吃 。 | Learn a skill and you'll never go hungry wherever you go.
+對 人 要 客氣/A 。 | Be polite to people.
+家人/N 最 重要/A 。 | Family comes first.
+吃 虧/V 就 是 占 便宜 。 | Losing a little now is gaining in the end.
+
+## std | 跟小孩說話 | 起床上學 | Morning & school
+起床/V 了 ！ 太陽/N 出來 了 。 | Time to get up! The sun is out.
+快 去 刷牙/V 洗臉/V 。 | Go brush your teeth and wash your face.
+你 的 書包/N 準備 好 了 嗎 ？ | Is your schoolbag ready?
+要 穿 外套/N ， 外面 很 冷/A 。 | Put on your jacket — it's cold outside.
+過 馬路/N 要 小心/V 。 | Be careful crossing the street.
+在 學校/N 要 聽 老師/N 的 話 。 | Listen to your teacher at school.
+今天 在 學校 開心/A 嗎 ？ | Did you have fun at school today?
+先 寫 功課/N ， 再 玩 。 | Do your homework first, then play.
+
+## std | 跟小孩說話 | 吃飯時間 | Mealtime
+吃飯/V 了 ！ 去 洗手/V 。 | Dinner time! Go wash your hands.
+青菜/N 也 要 吃 。 | Eat your vegetables too.
+慢慢 吃 ， 不要 急/A 。 | Eat slowly — don't rush.
+吃 完 飯 才 可以 吃 點心/N 。 | You can have a snack after you finish your meal.
+坐 好 ， 不要 跑/V 來 跑 去 。 | Sit properly — don't run around.
+你 想 喝 牛奶/N 還是 果汁/N ？ | Do you want milk or juice?
+吃 飽/A 了 嗎 ？ | Are you full?
+謝謝 媽媽/N 煮 飯 。 | Say thank you to Mom for cooking.
+
+## std | 跟小孩說話 | 玩耍與安全 | Play & safety
+我們 去 公園/N 玩/V 吧 ！ | Let's go play at the park!
+要 跟 朋友 分享/V 玩具/N 。 | Share your toys with your friends.
+不要 跑 太 快 ， 會 跌倒/V 。 | Don't run too fast — you'll fall.
+玩 完 要 收/V 玩具/N 。 | Put your toys away when you're done.
+不 可以 跟 不 認識 的 人/N 走 。 | Never go with people you don't know.
+手 不 可以 摸/V 插座/N 。 | Don't touch the electrical socket.
+你 好 棒/A ！ | You're doing great!
+做 錯 事 要 說 對不起 。 | When you do something wrong, say sorry.
+
+## std | 跟小孩說話 | 睡前時間 | Bedtime
+該 睡覺/V 了 。 | It's time for bed.
+去 洗澡/V ， 然後 刷牙 。 | Take a bath, then brush your teeth.
+你 想 聽/V 什麼 故事/N ？ | What story do you want to hear?
+我 要 關 燈/N 了 喔 。 | I'm turning off the light now.
+不要 怕/V ， 媽媽 在 這裡 。 | Don't be scared — Mom's right here.
+明天 還 要 早 起 。 | We have to get up early tomorrow.
+晚安/N ， 我 愛/V 你 。 | Good night, I love you.
+做 個 好 夢/N 。 | Sweet dreams.
+
+## fun | 阿嬤語錄 | 阿嬤覺得你餓 | Grandma thinks you're hungry
+我 說 我 吃 飽 了 ， 阿嬤/N 又 拿 了 三 個 便當/N 。 | I said I was full — Grandma brought out three more lunch boxes.
+阿嬤/N 說 我 太 瘦/A ， 我 已經 胖 了 十 公斤 。 | Grandma says I'm too thin; I've already gained ten kilos.
+在 阿嬤 家 ， 「 不 餓 」 的 意思/N 是 「 再 來 一 碗 」 。 | At Grandma's house, "I'm not hungry" means "one more bowl."
+阿嬤/N 煮 的 菜 ， 可以 餵飽 整 個 村子/N 。 | Grandma cooks enough to feed the whole village.
+我 回家 一 個 星期 ， 褲子/N 就 穿 不 下 了 。 | One week back home and my pants don't fit anymore.
+阿嬤/N 第一 句 話 ： 「 吃 飽 沒 ？ 」 第二 句 ： 「 怎麼 變 胖 了 ？ 」 | Grandma's first words: "Have you eaten?" Her second: "Why did you get fat?"
+離開 阿嬤 家 的 時候 ， 我 的 包包/N 裡 都 是 水果/N 。 | When I leave Grandma's house, my bag is full of fruit.
+
+## fun | 阿嬤語錄 | 阿嬤覺得你冷 | Grandma thinks you're cold
+外面 三十五 度 ， 阿嬤/N 叫 我 穿 外套/N 。 | It's 35 degrees outside, and Grandma tells me to wear a jacket.
+阿嬤/N 覺得 冷氣/N 是 很 危險/A 的 東西 。 | Grandma thinks air conditioning is very dangerous.
+我 喝 一 口 冰水/N ， 阿嬤 好像 看到 我 喝 毒藥/N 。 | I take one sip of ice water and Grandma looks like I'm drinking poison.
+阿嬤 說 我 的 手 很 冰/A ， 我 剛 從 冰箱/N 拿 東西 。 | Grandma says my hands are freezing — I just took something out of the fridge.
+頭髮 沒 吹 乾 就 睡覺 ， 阿嬤 說 我 會 頭痛 一輩子/N 。 | Sleep with wet hair and Grandma says I'll have headaches for the rest of my life.
+阿嬤/N 的 萬用 藥 ： 多 喝 熱水/N 。 | Grandma's cure-all: drink more hot water.
+我 打 了 一 個 噴嚏/N ， 阿嬤 煮 了 一 鍋 薑湯/N 。 | I sneezed once, and Grandma made a whole pot of ginger soup.
+
+## fun | 阿嬤語錄 | 阿嬤的養生 | Grandma's health tips
+阿嬤 說 十 點 以後 不 睡 ， 肝/N 會 生氣/V 。 | Grandma says if you're not asleep by ten, your liver gets angry.
+阿嬤 的 手機/N 裡 都 是 養生 影片/N 。 | Grandma's phone is full of health videos.
+阿嬤/N 相信/V LINE 群組 裡 的 每 一 個 消息 。 | Grandma believes every message in her LINE groups.
+吃 西瓜/N 不 可以 喝 牛奶 ， 這 是 阿嬤 的 法律/N 。 | No milk after watermelon — that's Grandma's law.
+阿嬤 早上 五 點 就 去 公園/N 跳舞/V 了 。 | Grandma goes dancing in the park at five in the morning.
+阿嬤 說 「 這 個 很 補 」 ， 我 不 敢 問 是 什麼 。 | Grandma says "this is very nourishing," and I don't dare ask what it is.
+阿嬤 九十 歲 ， 身體/N 比 我 還 好/A 。 | Grandma is ninety and healthier than I am.
+
+## fun | 阿嬤語錄 | 阿嬤的催婚 | When are you getting married?
+阿嬤 每 次 見到 我 都 問 什麼 時候 結婚/V 。 | Every time Grandma sees me, she asks when I'm getting married.
+我 說 我 在 忙 工作 ， 阿嬤 說 工作 不 會 陪/V 你 老 。 | I say I'm busy with work; Grandma says work won't keep you company when you're old.
+阿嬤 已經 幫 我 找 好 了 三 個 對象/N 。 | Grandma has already found three candidates for me.
+阿嬤 說 ： 「 你 的 貓/N 不 會 幫 你 煮 飯 。 」 | Grandma says, "Your cat won't cook for you."
+過年 的 時候 ， 我 最 怕/V 阿嬤 的 問題/N 。 | At Chinese New Year, what I fear most is Grandma's questions.
+阿嬤 想 在 一百 歲 以前 抱/V 曾孫/N 。 | Grandma wants to hold a great-grandchild before she turns a hundred.
+我 說 我 有 女朋友/N 了 ， 阿嬤 馬上 去 買 紅包/N 。 | I said I have a girlfriend, and Grandma immediately went out to buy red envelopes.
+
+## fun | 跟小孩說話 | 十萬個為什麼 | A hundred thousand whys
+「 天空/N 為什麼 是 藍色/N 的 ？ 」 「 因為 它 喜歡 。 」 | "Why is the sky blue?" "Because it likes it."
+我 回答/V 了 二十 個 為什麼 ， 他 又 問 ： 「 為什麼 ？ 」 | I answered twenty whys, and he asked, "Why?"
+小孩/N 問 我 錢 從 哪裡 來 ， 我 說 從 ATM 來 。 | My kid asked where money comes from; I said the ATM.
+「 狗/N 為什麼 不 會 說話 ？ 」 「 牠 會 ， 只是 不 想 跟 你 說 。 」 | "Why can't dogs talk?" "They can — they just don't want to talk to you."
+他 問 我 小時候 有沒有 恐龍/N ， 我 很 受傷/V 。 | He asked if there were dinosaurs when I was little. That hurt.
+「 爸爸 的 頭髮/N 為什麼 越來越 少 ？ 」 「 因為 你 。 」 | "Why is Dad's hair getting thinner?" "Because of you."
+小孩/N 的 問題 ， 比 考試/N 還 難/A 。 | Kids' questions are harder than exams.
+
+## fun | 跟小孩說話 | 討價還價 | Negotiating with kids
+「 吃 一 口 青菜/N 。 」 「 半 口 。 」 「 成交/V 。 」 | "Eat one bite of vegetables." "Half a bite." "Deal."
+他 說 再 玩 五 分鐘 ， 那 是 一 個 小時 前 。 | He said five more minutes — that was an hour ago.
+我 兒子/N 談判/V 比 我 的 老闆 還 厲害/A 。 | My son negotiates better than my boss.
+「 收 好 玩具/N 就 給 你 一 顆 糖果/N 。 」 「 兩 顆 。 」 | "Tidy up your toys and you get one candy." "Two."
+她 不 想 睡覺 ， 因為 夢/N 裡 沒有 冰淇淋/N 。 | She doesn't want to sleep because there's no ice cream in her dreams.
+「 我 不 餓 。 」 十 分鐘 後 ： 「 我 快 餓/A 死 了 ！ 」 | "I'm not hungry." Ten minutes later: "I'm starving!"
+我們 家 的 規定/N ， 都 是 小孩 訂/V 的 。 | All the rules in our house are made by the kids.
+
+## fun | 跟小孩說話 | 爸媽絕招 | Parent tricks
+「 我 數/V 到 三 ！ 」 沒有 人 知道 三 以後 會 怎樣 。 | "I'm counting to three!" Nobody knows what happens after three.
+把 青菜/N 叫 「 恐龍 的 樹 」 ， 小孩 就 吃 了 。 | Call broccoli "dinosaur trees" and the kids eat it.
+「 冰淇淋車/N 唱歌 ， 意思 是 賣完 了 。 」 | "When the ice cream truck plays music, it means it's sold out."
+媽媽/N 的 背後 也 有 眼睛/N 。 | Moms have eyes in the back of their heads.
+「 你 再 不 睡覺 ， 聖誕老人/N 會 知道 。 」 | "If you don't go to sleep, Santa will know."
+爸爸/N 說 「 去 問 媽媽 」 ， 媽媽 說 「 去 問 爸爸 」 。 | Dad says "ask Mom," and Mom says "ask Dad."
+玩具/N 收 得{de} 最 快 的 人 ， 可以 選 晚餐/N 。 | Whoever tidies up the toys fastest gets to choose dinner.
+
+## fun | 跟小孩說話 | 睡前大戰 | Bedtime battles
+睡覺 前 他 要 喝 水 、 上 廁所/N 、 再 喝 水 、 再 上 廁所 。 | Before bed he wants water, the toilet, more water, the toilet again.
+我 講/V 故事/N 講 到 自己 先 睡著{shuìzháo}/V 了 。 | I told a bedtime story and fell asleep first.
+她 說 床/N 下 有 怪物/N ， 我 說 怪物 也 要 睡覺 。 | She says there's a monster under the bed; I say the monster needs to sleep too.
+小孩 終於 睡 了 ， 現在 是 爸媽 的 派對/N 時間 。 | The kids are finally asleep — now it's the parents' party time.
+「 晚安 」 說 了 十 次 ， 他 還 在 聊天/V 。 | We said "good night" ten times, and he's still chatting.
+他 白天 很 累/A ， 晚上 突然 有 電/N 。 | He's exhausted all day, then suddenly fully charged at night.
+早上 叫 不 起來 ， 晚上 叫 不 睡 。 | Can't get him up in the morning, can't get him to sleep at night.
+
+## std | 金融 | 借錢與還錢 | Borrowing & repaying
+你 可以 借/V 我 一千 塊 嗎 ？ | Can you lend me a thousand dollars?
+我 下 個 月 還{huán}/V 你 。 | I'll pay you back next month.
+我 跟 銀行/N 借/V 錢 。 | I borrowed money from the bank.
+你 什麼 時候 可以 還{huán}/V 錢/N ？ | When can you pay the money back?
+我 已經 把 錢 還{huán}/V 給 你 了 。 | I've already paid you back.
+借/V 錢 要 寫 借據/N 。 | Write an IOU when you lend money.
+我 還 欠/V 你 多少 錢/N ？ | How much do I still owe you?
+對不起 ， 我 現在 沒有 錢 可以 借/V 你 。 | Sorry, I don't have money to lend you right now.
+
+## std | 金融 | 利息 | Interest
+利息/N 是 多少 ？ | How much is the interest?
+一 年 的 利率{lìlǜ}/N 是 百分之二 。 | The annual interest rate is two percent.
+存款/N 有 利息/N 嗎 ？ | Does the deposit earn interest?
+貸款/N 的 利息 很 高/A 。 | The interest on the loan is very high.
+晚/A 繳/V 會 多 付 利息/N 。 | If you pay late, you pay more interest.
+這 個 帳戶/N 沒有 利息 。 | This account pays no interest.
+利息/N 每 個 月 算/V 一 次 。 | Interest is calculated once a month.
+借 錢 以前 ， 先 問 清楚/A 利息 。 | Before you borrow, ask clearly about the interest.
+
+## std | 金融 | 分期付款 | Installments
+可以 分期付款/V 嗎 ？ | Can I pay in installments?
+分 十二 期 ， 一 期 多少 錢/N ？ | Over twelve installments, how much is each one?
+分期 有 手續費/N 嗎 ？ | Is there a fee for paying in installments?
+我 用 信用卡/N 分期 。 | I'll pay in installments with my credit card.
+這 支 手機/N 可以 零 利率{lìlǜ}/N 分期 。 | This phone can be paid in interest-free installments.
+每 個 月 要 繳/V 三千 塊 。 | I have to pay three thousand every month.
+還 有 幾 期 沒 繳/V ？ | How many installments are still unpaid?
+最後 一 期 繳/V 完 了 ！ | The last installment is paid!
+
+## std | 金融 | 投資與股票 | Investing & stocks
+我 想 學 投資/V 。 | I want to learn how to invest.
+你 有 買 股票/N 嗎 ？ | Do you buy stocks?
+開 證券 帳戶/N 要 帶 什麼 ？ | What do I need to open a brokerage account?
+今天 股市/N 漲/V 了 。 | The stock market went up today.
+這 支 股票/N 跌/V 了 很多 。 | This stock fell a lot.
+投資/V 有 風險/N 。 | Investing has risks.
+我 每 個 月 買 一點 基金/N 。 | I buy a little of a fund every month.
+不要 借 錢 買 股票/N 。 | Don't borrow money to buy stocks.
+
+## std | 金融 | 加密貨幣 | Cryptocurrency
+你 知道/V 比特幣/N 嗎 ？ | Have you heard of Bitcoin?
+加密貨幣/N 的 價格/N 變化 很 大/A 。 | Cryptocurrency prices change a lot.
+我 用 手機/N 買 加密貨幣 。 | I buy cryptocurrency on my phone.
+錢包/N 的 密碼/N 一定 要 記好 。 | You must keep your wallet password safe.
+小心 詐騙/N ， 不要 相信/V 陌生人 。 | Watch out for scams — don't trust strangers.
+保證 賺錢 的 都 是 騙人/V 的 。 | Anything that guarantees profit is a scam.
+這 個 交易所/N 安全/A 嗎 ？ | Is this exchange safe?
+我 只 放 一點點 錢 在 加密貨幣/N 。 | I only put a little money into crypto.
+
+## fun | 金融 | 借錢大師 | Master borrower
+他 借 錢 的 時候 很 熱情/A ， 還{huán} 錢 的 時候 很 安靜/A 。 | He's very friendly when he borrows money and very quiet when it's time to pay back.
+「 我 下 個 月 還{huán} 你 。 」 這 句 話 他 說 了 三 年 。 | "I'll pay you back next month." He's been saying that for three years.
+借/V 錢 給 朋友 ， 你 會 失去/V 錢 ， 也 會 失去 朋友 。 | Lend money to a friend and you lose the money and the friend.
+我 的 錢 不 是 借 出去 了 ， 是 去 朋友 家 住/V 了 。 | My money wasn't lent out — it moved into my friend's place.
+他 還{huán} 我 錢 的 那 天 ， 我 拍 照片/N 留念 。 | The day he paid me back, I took a photo to remember it.
+想 跟 我 借/V 錢 ？ 先 跟 我 的 豬公/N 談 。 | Want to borrow money? Talk to my piggy bank first.
+朋友 說 「 我們 這麼 好 」 ， 我 就 知道 他 要 借 錢 了 。 | When a friend says "we're so close," I know he's about to borrow money.
+
+## fun | 金融 | 利息的魔法 | The magic of interest
+銀行 一 年 的 利息/N ， 可以 買 一 杯 珍珠奶茶 。 | A year of bank interest buys one bubble tea.
+信用卡/N 的 利息 跑 得{de} 比 我 還 快 。 | Credit card interest runs faster than I do.
+我 存 了 十 年 ， 利息/N 終於 夠 買 一 個 便當 。 | After saving for ten years, my interest can finally buy one lunch box.
+利息/N 是 錢 生 小 錢 ， 可是 我 的 錢 不 想 生 。 | Interest is money having baby money, but my money doesn't want babies.
+看到 貸款/N 的 利息 ， 我 決定 繼續 走路 上班 。 | I saw the loan interest and decided to keep walking to work.
+複利/N 很 厲害 ， 可是 我 的 本金/N 很 害羞/A 。 | Compound interest is powerful, but my principal is shy.
+媽媽 的 利息/N 最 高 ： 借 一百 ， 要 還{huán} 一 個 擁抱/N 。 | Mom charges the highest interest: borrow a hundred, pay back a hug.
+
+## fun | 金融 | 分期人生 | Life in installments
+我 的 手機/N 分 二十四 期 ， 比 我 的 戀愛 還 長 。 | My phone is on 24 installments — longer than any of my relationships.
+分期付款/V 讓 我 覺得 自己 很 有錢 ， 一 秒鐘 。 | Installments make me feel rich — for one second.
+最後 一 期 繳/V 完 ， 手機 也 壞 了 。 | Right after the last installment, the phone broke.
+「 一 天 只要 十 塊 錢 ！ 」 我 就 這樣 買 了 按摩椅/N 。 | "Only ten dollars a day!" That's how I ended up with a massage chair.
+我 的 薪水/N 一 進來 ， 就 被 分期 分 光 了 。 | The moment my salary arrives, installments split it all up.
+如果 愛情/N 可以 分期 ， 我 也 付 不 起 。 | Even if love came in installments, I couldn't afford it.
+我 把 減肥/V 也 分期 ， 分 一百 期 。 | I'm doing my diet in installments too — a hundred of them.
+
+## fun | 金融 | 股市心臟病 | Stock market heart attacks
+我 一 買 ， 股票/N 就 跌 ； 我 一 賣 ， 股票 就 漲 。 | The moment I buy, the stock falls; the moment I sell, it rises.
+股市/N 一 片 綠 ， 我 的 臉 也 綠 了 。 | The market is all green, and so is my face.
+我 的 股票/N 是 長期 投資 ， 因為 賠 太 多 不 敢 賣 。 | My stocks are a long-term investment because I've lost too much to sell.
+上班 的 時候 ， 我 每 五 分鐘 看 一 次 股票/N 。 | At work I check my stocks every five minutes.
+大家 說 雞蛋/N 不要 放 在 同 一 個 籃子 ， 我 沒有 雞蛋 。 | They say don't put all your eggs in one basket. I don't have any eggs.
+菜市場/N 的 阿姨 開始 聊 股票 ， 我 就 準備 賣 了 。 | When the aunties at the market start talking stocks, I get ready to sell.
+我 最 成功 的 投資/N ， 是 買 了 一 台 電鍋/N 。 | My most successful investment was a rice cooker.
+
+## fun | 金融 | 幣圈奇幻 | Crypto fantasy
+朋友 說 這 個 幣 會 飛 上 月球/N ， 現在 它 在 地下室/N 。 | A friend said this coin would fly to the moon; now it's in the basement.
+我 忘記 錢包 密碼/N 了 ， 我 的 比特幣/N 在 睡 長 覺 。 | I forgot my wallet password; my Bitcoin is taking a very long nap.
+加密貨幣/N 一 天 漲 跌 的 次數 ， 比 我 的 心跳 還 多 。 | Crypto goes up and down more times a day than my heart beats.
+「 保證 一 個 月 賺 兩 倍 ！ 」 這 是 詐騙/N ， 不 是 投資 。 | "Guaranteed to double in a month!" That's a scam, not an investment.
+我 賣 了 狗狗幣/N 買 咖啡 ， 咖啡 至少 是 熱/A 的 。 | I sold my Dogecoin for a coffee — at least the coffee is hot.
+半夜 三 點 ， 幣圈 的 人 都 還 醒/A 著{zhe} 。 | At 3 a.m., everyone in crypto is still awake.
+我 的 投資/N ： 百分之九十 是 希望 ， 百分之十 是 比特幣 。 | My portfolio: ninety percent hope, ten percent Bitcoin.
+
+## std | 醫療 | 常見症狀 | Common symptoms
+我 喉嚨/N 痛/A 。 | My throat hurts.
+我 一直 咳嗽/V 。 | I keep coughing.
+我 流 鼻水/N 。 | I have a runny nose.
+我 肚子/N 痛/A ， 一直 拉肚子/V 。 | My stomach hurts and I keep having diarrhea.
+我 覺得 頭暈/A 。 | I feel dizzy.
+我 昨天 開始 發燒/V 。 | My fever started yesterday.
+我 全身 沒 力氣/N 。 | I have no energy at all.
+我 的 手/N 割傷/V 了 。 | I cut my hand.
+
+## std | 醫療 | 掛號與健保卡 | Registration & NHI card
+我 要 掛號/V ， 看 內科/N 。 | I'd like to register for internal medicine.
+請 給/V 我 你 的 健保卡/N 。 | Please give me your NHI card.
+第一次 來 要 填/V 資料/N 。 | First-time patients need to fill in a form.
+掛號費/N 多少 錢 ？ | How much is the registration fee?
+你 的 號碼/N 是 十五 號 。 | Your number is 15.
+我 可以 用 手機/N 預約/V 嗎 ？ | Can I book an appointment on my phone?
+沒 帶 健保卡/N ， 要 先 自費/V 。 | Without your NHI card, you pay out of pocket first.
+看 牙齒/N 要 掛 哪 一 科 ？ | Which department do I register with for my teeth?
+
+## std | 醫療 | 看診 | Seeing the doctor
+哪裡 不 舒服/A ？ | What's bothering you?
+這樣 多久 了 ？ | How long has it been like this?
+你 有 對 什麼 藥/N 過敏/V 嗎 ？ | Are you allergic to any medicine?
+請 張開/V 嘴巴/N ， 說 「 啊 」 。 | Please open your mouth and say "ah."
+你 需要/V 抽血 檢查/V 。 | You need a blood test.
+你 要 多 休息/V ， 多 喝 水 。 | You need to rest more and drink more water.
+我 可以 申請/V 診斷書/N 嗎 ？ | Can I get a medical certificate?
+三 天 以後 回來 複診/V 。 | Come back for a follow-up visit in three days.
+
+## std | 醫療 | 藥局拿藥 | At the pharmacy
+我 來 拿/V 藥/N 。 | I'm here to pick up my medicine.
+這 是 我 的 處方箋/N 。 | Here's my prescription.
+這 個 藥/N 一 天 吃 幾 次 ？ | How many times a day do I take this medicine?
+飯前 吃 還是 飯後 吃 ？ | Before or after meals?
+吃 了 會 想 睡覺/V 嗎 ？ | Will it make me sleepy?
+這 個 藥 可以 跟 別的 藥 一起 吃/V 嗎 ？ | Can I take this together with other medicine?
+藥/N 要 放/V 冰箱/N 嗎 ？ | Does this medicine need to go in the fridge?
+有 問題/N 可以 問 藥師/N 。 | If you have questions, ask the pharmacist.
+
+## std | 醫療 | 急診 | Emergencies
+請 叫/V 救護車/N ！ | Please call an ambulance!
+急診室/N 在 哪裡 ？ | Where is the emergency room?
+他 昏倒/V 了 ！ | He fainted!
+我 的 朋友 呼吸/V 困難/A 。 | My friend is having trouble breathing.
+我 被 車/N 撞/V 到 了 。 | I was hit by a car.
+在 臺灣/PN ， 叫 救護車 打 一一九{yīyījiǔ} 。 | In Taiwan, call 119 for an ambulance.
+他 流 了 很多 血/N 。 | He's bleeding a lot.
+請 快/A 一點 ！ | Please hurry!
+
+## fun | 醫療 | 症狀大集合 | Symptom party
+我 上網 查/V 症狀/N ， 網路 說 我 只 剩 三 天 。 | I looked up my symptoms online; the internet says I have three days left.
+喉嚨/N 痛 、 鼻子/N 塞 、 頭 也 痛 ， 只有 嘴巴 還 想 吃 。 | Sore throat, blocked nose, headache — only my mouth still wants to eat.
+星期一 早上 ， 我 的 身體/N 總是 特別 不 舒服 。 | My body always feels especially unwell on Monday mornings.
+我 打 噴嚏/N 太 大聲 ， 隔壁 的 狗 也 叫 了 。 | I sneezed so loudly that the neighbor's dog barked.
+我 感冒/V 了 ， 聲音/N 像 廣播 主持人 。 | I have a cold, and my voice sounds like a radio host.
+吃 了 太多 火鍋/N ， 第二 天 我 跟 廁所 變成 好 朋友 。 | Too much hot pot — the next day the toilet and I became best friends.
+頭暈/A 的 時候 ， 整 個 世界/N 都 在 跳舞 。 | When I'm dizzy, the whole world is dancing.
+
+## fun | 醫療 | 掛號大冒險 | Registration adventure
+我 掛 到 一百 號 ， 現在 才 叫 到 八 號 。 | I got number 100; they're only calling number 8.
+健保卡/N 忘 在 家 ， 我 的 錢包 哭 了 。 | I left my NHI card at home — my wallet cried.
+看 醫生/N 五 分鐘 ， 等/V 醫生 兩 個 小時 。 | Five minutes with the doctor, two hours waiting for the doctor.
+我 在 候診室/N 認識 了 三 個 新 朋友 。 | I made three new friends in the waiting room.
+網路 掛號/V 比 搶 演唱會 門票/N 還 難 。 | Booking a doctor online is harder than getting concert tickets.
+護士/N 叫 我 的 名字 ， 我 太 緊張 ， 回答 「 有 ！ 」 | The nurse called my name; I was so nervous I answered "Present!"
+我 走 錯 診間/N ， 差點 看 了 婦產科 。 | I walked into the wrong room and almost saw the gynecologist.
+
+## fun | 醫療 | 醫生說 | What the doctor says
+醫生/N 說 「 少 吃 炸雞 」 ， 我 聽到 「 多 吃 炸雞 」 。 | The doctor said "eat less fried chicken." I heard "eat more fried chicken."
+醫生 問 我 有沒有 運動/V ， 我 說 我 每天 走路 去 冰箱 。 | The doctor asked if I exercise; I said I walk to the fridge every day.
+醫生/N 叫 我 早點 睡 ， 他 自己 也 有 黑眼圈/N 。 | The doctor told me to sleep early — he has dark circles too.
+看 了 三 個 醫生 ， 都 說 我 的 問題 是 太 累/A 。 | Three doctors all said my problem is being too tired.
+醫生/N 寫 的 字 ， 只有 藥師/N 看 得{de} 懂 。 | Only pharmacists can read doctors' handwriting.
+醫生 說 要 多 喝 水 ， 珍珠奶茶/N 算 嗎 ？ | The doctor said to drink more water. Does bubble tea count?
+醫生/N 說 我 很 健康/A ， 只是 錢包 生病 了 。 | The doctor says I'm healthy — it's just my wallet that's sick.
+
+## fun | 醫療 | 藥袋人生 | Life according to the pill bag
+藥袋/N 上 寫 「 飯後 吃 」 ， 所以 我 一定 要 先 吃 飯 。 | The pill bag says "after meals," so I absolutely have to eat first.
+我 的 藥/N 比 我 的 早餐/N 還 多 。 | I have more pills than breakfast.
+「 吃 了 會 想 睡覺 」 ， 太好了 ， 我 本來 就 想 睡 。 | "May cause drowsiness." Great — I wanted to sleep anyway.
+藥/N 很 苦/A ， 我 配 了 一 顆 糖果 。 | The medicine was bitter, so I chased it with a candy.
+藥師/N 講 了 十 分鐘 ， 我 只 記得 「 謝謝 」 。 | The pharmacist explained for ten minutes; all I remember is "thank you."
+藥袋/N 上 的 字 太 小 ， 我 要 戴 阿嬤 的 眼鏡/N 。 | The writing on the pill bag is so small I need Grandma's glasses.
+吃 完 藥 ， 我 覺得 自己 又 是 一 條 好漢/N 。 | After my medicine, I feel like a hero again.
+
+## std | 抱怨 | 工作抱怨 | Complaining about work
+今天 又 要 加班/V ， 好 累/A 。 | Overtime again today — I'm so tired.
+老闆/N 一直 改/V 時間/N ， 很 煩/A 。 | The boss keeps changing the schedule. It's so annoying.
+這 個 工作/N 太 多 了 ， 做 不 完 。 | There's too much work; I can't finish it.
+薪水/N 太 少/A 了 。 | The pay is too low.
+我 的 同事/N 都 不 幫忙/V 。 | My coworkers never help.
+開會/V 開 了 三 個 小時 ， 什麼 都 沒 決定 。 | The meeting lasted three hours and nothing was decided.
+為什麼 又 是 我 ？ | Why is it me again?
+我 真的 不 想 上班/V 。 | I really don't want to go to work.
+
+## std | 抱怨 | 天氣與交通 | Weather & traffic
+今天 熱/A 死 了 ！ | It's so hot today!
+又 下雨/V 了 ， 真 討厭/V 。 | It's raining again. I hate it.
+路上 塞車/V 塞 了 一 個 小時 。 | I was stuck in traffic for an hour.
+公車/N 等 了 半 個 小時 都 沒 來 。 | I waited half an hour and the bus never came.
+捷運/N 上 人 太 多 了 。 | There are too many people on the MRT.
+停車位/N 太 難/A 找 了 。 | Parking spots are so hard to find.
+冷氣/N 太 冷/A 了 ， 可以 關 小 一點 嗎 ？ | The AC is too cold — can you turn it down a bit?
+濕度/N 好 高 ， 衣服 都 曬 不 乾 。 | The humidity is so high the clothes won't dry.
+
+## std | 抱怨 | 生活小事 | Everyday annoyances
+隔壁/N 太 吵/A 了 ， 我 睡 不 著{zháo} 。 | Next door is too noisy; I can't sleep.
+東西/N 越來越 貴/A 了 。 | Everything keeps getting more expensive.
+網路/N 好 慢/A ， 影片 一直 卡住 。 | The internet is so slow; the video keeps freezing.
+排隊/V 排 了 很 久 ， 結果 賣完 了 。 | I waited in line forever, and then it sold out.
+外送/N 送 錯/A 了 。 | The delivery was wrong.
+手機/N 又 沒 電/N 了 。 | My phone's dead again.
+他 每 次 都 遲到/V 。 | He's late every single time.
+這 裡 的 服務/N 很 差/A 。 | The service here is terrible.
+
+## std | 實用髒話 | 口頭禪 | Everyday exclamations
+天啊 ！ | Oh my god!
+真的假的{zhēndejiǎde} ？ | Seriously? No way!
+傻眼/A ！ | I'm speechless! (casual)
+靠 ！ 我 忘記/V 帶 鑰匙/N 了 。 | Damn! I forgot my keys. (rude, casual)
+糟糕/A ， 我 遲到 了 ！ | Oh no, I'm late!
+煩/A 死 了 ！ | I'm so fed up!
+見鬼 了 ， 錢包/N 不見 了 。 | What the heck — my wallet's gone.
+屁啦 ， 我 才 不 信/V 。 | Bull! I don't believe it. (rude, casual)
+
+## std | 實用髒話 | 罵人的話 | Insults to recognize
+你 很 白痴/N 耶 ！ | You're such an idiot! (rude)
+神經病/N ！ | You're crazy! (rude)
+他 很 機車/A 。 | He's really annoying. (slang; 機車 also means scooter)
+你 有 病/N 啊 ？ | What's wrong with you? (rude)
+閉嘴/V ！ | Shut up! (rude)
+滾/V ！ | Get lost! (very rude)
+你 是 豬/N 嗎 ？ | Are you a pig? Meaning: are you stupid? (rude)
+他媽的 ， 誰 拿 了 我 的 便當/N ？ | Who the hell took my lunch box? (very rude)
+
+## std | 實用髒話 | 什麼時候不能說 | When not to say it
+在 公司/N 不要 說 髒話/N 。 | Don't swear at work.
+在 長輩/N 面前 要 有 禮貌/N 。 | Be polite in front of older people.
+跟 好 朋友 開玩笑/V 可以 ， 跟 老闆 不 行 。 | Joking with close friends is fine — not with your boss.
+這 句 話 很 難聽/A ， 不要 對 人 說 。 | That phrase is very offensive. Don't say it to people.
+聽 得{de} 懂/V 就 好 ， 不 一定 要 說 。 | It's enough to understand it — you don't have to say it.
+生氣/V 的 時候 ， 先 深呼吸/V 。 | When you're angry, take a deep breath first.
+說 錯 話 要 道歉/V 。 | If you say something wrong, apologize.
+小孩/N 在 旁邊 ， 說話 要 小心/V 。 | Watch your language when kids are around.
+
+## fun | 抱怨 | 厭世上班族 | The over-it office worker
+星期一 的 我 ， 是 一 杯 沒有 珍珠/N 的 奶茶/N 。 | Me on a Monday: bubble tea with no bubbles.
+我 的 工作 很 穩定/A ， 穩定 地 讓 我 想 哭 。 | My job is very stable — it stably makes me want to cry.
+老闆/N 說 我們 是 一 家 人 ， 所以 加班 不 用 錢 。 | The boss says we're family, so overtime is free.
+離 下班 還 有 八 個 小時 ， 我 已經 累/A 了 。 | Eight hours until quitting time, and I'm already tired.
+我 的 薪水/N 跟 我 的 夢想/N 都 很 小 。 | My salary and my dreams are both very small.
+開會 的 時候 ， 我 的 靈魂/N 已經 下班 了 。 | During meetings, my soul has already clocked out.
+「 這 個 很 簡單/A ， 你 今天 做 完 。 」 每 個 老闆 都 這樣 說 。 | "This is easy, finish it today." Every boss says that.
+
+## fun | 抱怨 | 臺灣天氣 | Taiwan weather
+臺灣/PN 的 天氣/N ： 熱 、 很 熱 、 熱 到 想 回家 。 | Taiwan's weather: hot, very hot, too hot to function.
+我 走 出 冷氣房 五 秒 ， 衣服/N 就 濕/A 了 。 | Five seconds out of the AC and my shirt is soaked.
+颱風/N 天 不 放假 ， 我 要 跟 颱風 一起 上班 。 | No typhoon day off — I'm commuting with the typhoon.
+早上 冷 ， 中午 熱 ， 晚上 下雨 ， 我 的 衣櫃/N 很 困惑/A 。 | Cold morning, hot noon, rainy night — my wardrobe is confused.
+帶 了 雨傘/N 不 下雨 ， 沒 帶 就 下 大雨 。 | Bring an umbrella and it doesn't rain; forget it and it pours.
+夏天/N 的 機車 座位 ， 可以 煎/V 蛋 。 | In summer you can fry an egg on a scooter seat.
+蚊子/N 比 我 還 喜歡 臺灣 的 夏天 。 | Mosquitoes love Taiwan's summer even more than I do.
+
+## fun | 抱怨 | 小事崩潰 | Tiny meltdowns
+外送/N 晚 了 十 分鐘 ， 我 餓 到 開始 寫 詩/N 。 | The delivery was ten minutes late; I got so hungry I started writing poetry.
+手機 剩 百分之一 的 電 ， 我 的 心/N 也 是 。 | My phone's at one percent — and so is my heart.
+排隊/V 一 個 小時 ， 輪 到 我 剛好 賣完 。 | I queued for an hour, and it sold out the moment it was my turn.
+吸管/N 戳 不 進 珍珠奶茶 ， 我 跟 它 打 了 五 分鐘 。 | The straw wouldn't go into the bubble tea; we fought for five minutes.
+我 的 耳機/N 永遠 打結/V 。 | My earphones are always tangled.
+洗 好 澡 才 發現/V 沒 帶 毛巾/N 。 | Finished my shower, then realized I forgot a towel.
+Wi-Fi 太 慢 ， 我 可以 先 去 煮 一 碗 麵/N 。 | The Wi-Fi is so slow I could go cook a bowl of noodles first.
+
+## fun | 實用髒話 | 優雅地生氣 | Getting angry politely
+我 不 罵 人 ， 我 只 用 很 溫柔/A 的 聲音 說 「 靠 」 。 | I don't swear — I just say "damn" in a very gentle voice.
+阿嬤 在 旁邊 的 時候 ， 我 的 髒話/N 都 變成 「 哎呀 」 。 | When Grandma's around, all my swear words turn into "oh dear."
+我 生氣 的 時候 會 說 ： 「 你 是 一 顆 很 特別 的 西瓜/N 。 」 | When I'm angry I say, "You're a very special watermelon."
+朋友 罵 我 是 豬/N ， 我 說 謝謝 ， 豬 很 可愛 。 | My friend called me a pig; I said thanks, pigs are cute.
+「 你 有 病 啊 ？ 」 「 有 ， 我 有 健保卡/N 。 」 | "What's wrong with you?" "Plenty — I've got an NHI card."
+我 罵 電腦/N ， 電腦 沒 反應 ， 跟 我 老闆 一樣 。 | I yelled at my computer and it didn't respond — just like my boss.
+最 有 禮貌/N 的 髒話 ： 「 祝 你 有 美好 的 一 天 。 」 | The most polite swear: "Have a nice day."
+
+## fun | 實用髒話 | 機車的人 | Annoying people
+他 很 機車/A ， 不 是 因為 他 有 兩 個 輪子/N 。 | He's a jīchē (jerk) — and not because he has two wheels.
+插隊/V 的 人 ， 是 宇宙 級 的 機車 。 | People who cut in line are jerks on a cosmic scale.
+已讀不回 的 人 ， 我 在 心裡 罵 了 一百 次 。 | People who leave me on read — I've cursed them a hundred times in my head.
+在 電影院/N 講 電話 的 人 ， 讓 我 想 說 髒話 。 | People who take calls in the cinema make me want to swear.
+吃 我 的 薯條/N 還 說 「 一 根 而已 」 的 人 。 | People who eat my fries and say "just one."
+開會 說 「 我 補充/V 一下 」 ， 然後 講 半 個 小時 。 | The one who says "just a quick addition" in a meeting and talks for half an hour.
+借 錢 不 還{huán} 的 朋友 ， 是 最 高級 的 機車 。 | Friends who borrow money and never pay it back are top-tier jerks.
+
+## fun | 實用髒話 | 髒話翻譯機 | The swear-word translator
+「 靠 」 可以 是 生氣 ， 也 可以 是 太 好吃 了 。 | "Kào" can mean angry — or "this is so delicious."
+臺灣/PN 人 說 「 傻眼 」 ， 意思 是 不 知道 要 說 什麼 。 | When Taiwanese people say "shǎyǎn," it means they don't know what to say.
+「 屁啦 」 是 朋友 之間 的 「 我 不 信 」 。 | "Pì la" is how friends say "I don't believe you."
+「 你 很 機車 」 不 是 說 你 像 一 台 機車/N 。 | "You're very jīchē" doesn't mean you look like a scooter.
+「 夭壽 」 是 阿嬤 等級 的 驚訝/A 。 | "Yāoshòu" is grandma-level surprise.
+「 神經病 」 有時候 是 「 你 好 好笑/A 」 。 | "Shénjīngbìng" sometimes means "you're hilarious."
+學 髒話/N 以前 ， 先 學 什麼 時候 不能 說 。 | Before learning swear words, learn when not to use them.

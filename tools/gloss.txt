@@ -537,3 +537,334 @@
 偉 great
 直 straight; keep on
 越 more and more; cross
+常 often; usual
+第 (ordinal prefix) -th
+推 to push; recommend
+薦 to recommend
+容 to hold; appearance
+穿 to wear; put on
+趣 interest; fun
+見 to see; meet
+空 empty; free time
+影 shadow; film
+六 six
+七 seven
+吧 (suggestion particle) let's
+如 if; like
+果 fruit; result
+係 to relate; connection
+廳 hall; room
+平 flat; ordinary
+喜 to like; happy
+歡 joyful
+願 to wish; be willing
+女 woman; female
+嗨 hi
+近 near; recent
+呢 (question particle) and you?
+玩 to play; have fun
+忙 busy
+順 smooth; along
+利 benefit; interest
+宿 to stay overnight
+舍 house; dorm
+消 to vanish; news
+別 other; don't
+客 guest; customer
+祝 to wish
+秋 autumn
+節 festival; holiday
+蛋 egg
+糕 cake
+康 healthy
+擔 to carry; worry
+努 to exert
+力 strength; effort
+油 oil; keep going!
+腦 brain
+連 to connect; even
+線 line; thread
+陽 sun; sunshine
+鏡 mirror; glasses
+顏 face; color
+聽 to listen; hear
+倍 times; -fold
+聰 clever
+煮 to cook; boil
+級 level; grade
+洗 to wash
+精 essence; refined
+廣 wide; broad
+爆 to burst; pop
+米 rice; meter
+練 to practise
+習 to practise; habit
+約 to make a date; about
+猜 to guess
+拳 fist
+傳 to pass; send
+訊 message
+喔 oh
+讀 to read
+部 part; section
+刪 to delete
+她 she; her
+才 only then; just
+研 to research
+究 to investigate
+反 reverse; upside down
+恐 to fear
+怖 terrible
+聲 sound; voice
+鞋 shoe
+漢 Han; man
+堡 fort; burger
+防 to prevent
+劑 dose; agent
+熬 to boil; stay up
+劇 drama; play
+型 type; style
+勇 brave
+欠 to owe
+群 group; crowd
+澡 bath
+決 to decide
+隨 to follow; any
+滿 full; satisfied
+廁 toilet
+蠟 wax
+燭 candle
+備 to prepare
+驚 to surprise
+壽 long life; birthday
+親 relative; dear
+戚 relative
+烤 to roast; grill
+煙 smoke
+擋 to block
+至 to reach; at least
+甩 to throw; dump
+離 to leave
+考 to take a test
+試 to try; exam
+失 to lose
+敗 to fail
+故 old; story
+笨 stupid; clumsy
+罵 to scold
+瘦 thin
+浪 wave; waste
+吹 to blow
+傘 umbrella
+腳 foot
+冒 to emit; risk
+色 color
+熱 hot
+著 (ongoing action)
+誠 sincere
+實 real; honest
+惜 to cherish
+技 skill
+虧 loss
+占 to occupy; take
+牙 tooth
+書 book
+校 school
+功 achievement; work
+課 class; lesson
+青 green; young
+汁 juice
+園 garden; park
+享 to enjoy; share
+具 tool
+跌 to fall; drop
+倒 to fall over
+座 seat; socket
+棒 great; stick
+該 should
+餵 to feed
+村 village
+褲 pants
+危 danger
+險 risky
+毒 poison
+輩 generation; lifetime
+噴 to spray; sneeze
+嚏 sneeze
+鍋 pot; wok
+薑 ginger
+肝 liver
+養 to raise; nourish
+相 each other
+信 to believe; letter
+瓜 melon
+法 law; method
+補 to mend; nourish
+婚 marriage
+陪 to accompany
+象 elephant; image
+抱 to hug; hold
+曾 great- (grand)
+孫 grandchild
+藍 blue
+孩 child
+牠 it (animal)
+龍 dragon
+爸 dad
+半 half
+兒 son; child
+談 to talk
+判 to judge
+顆 (measure: small round things)
+糖 sugar; candy
+淇 (in "ice cream")
+淋 to pour; (in "ice cream")
+死 to die; extremely
+規 rule
+訂 to set; book
+知 to know
+樹 tree
+賣 to sell
+背 back
+聖 holy; saint
+誕 birth
+講 to speak; tell
+怪 strange; monster
+終 end; finally
+於 at; in
+派 to send; party
+借 to borrow; lend
+千 thousand
+之 of
+貸 to loan
+繳 to pay (a bill)
+支 (measure: phones, stocks)
+投 to throw; invest
+股 share; stock
+票 ticket
+券 ticket; voucher
+漲 to rise
+風 wind
+基 base
+特 special
+價 price
+化 to change
+詐 to cheat
+陌 strange; unfamiliar
+賺 to earn
+易 easy; trade
+情 feeling
+念 to think of; remember
+夠 enough
+繼 to continue
+本 root; principal
+擁 to embrace
+四 four
+戀 love
+秒 second (time)
+摩 to rub
+椅 chair
+進 to enter
+光 light; all gone
+綠 green
+賠 to lose money
+籃 basket
+姨 aunt
+球 ball
+圈 circle
+醒 awake
+希 to hope
+望 to hope; look
+喉 throat
+嚨 throat
+流 to flow
+鼻 nose
+暈 dizzy
+昨 yesterday
+割 to cut
+科 department; subject
+預 in advance
+齒 tooth
+舒 comfortable
+啊 ah
+需 to need
+血 blood
+診 to examine
+斷 to break; decide
+處 to handle; place
+箋 note; slip
+昏 to faint; dusk
+吸 to breathe in
+困 difficult; sleepy
+撞 to hit; crash
+症 illness; symptom
+狀 condition; shape
+剩 to be left over
+塞 to block; stuffed
+總 always; total
+音 sound
+播 to broadcast
+主 main; host
+持 to hold
+世 world; life
+界 boundary; world
+搶 to grab
+婦 woman
+黑 black
+懂 to understand
+配 to go with; match
+條 (measure: long things)
+改 to change
+煩 annoyed; annoying
+討 to ask for; (in "hate")
+厭 to dislike
+位 seat; place
+濕 wet; humid
+務 affair; service
+傻 silly; dumbfounded
+靠 to lean on; damn (slang)
+鑰 key
+匙 key; spoon
+糟 bad; messy
+鬼 ghost
+屁 fart; nonsense
+啦 (casual particle)
+痴 foolish
+耶 (emphatic particle)
+閉 to close
+滾 to roll; get lost
+誰 who
+髒 dirty
+貌 appearance; manner
+深 deep
+歉 apology
+旁 side; next to
+穩 stable
+靈 spirit
+魂 soul
+簡 simple
+颱 typhoon
+櫃 cabinet; wardrobe
+惑 confused
+夏 summer
+煎 to fry
+蚊 mosquito
+詩 poem
+輪 wheel; turn
+戳 to poke
+耳 ear
+毛 hair; fur
+巾 towel; cloth
+柔 soft; gentle
+哎 oh (sigh)
+呀 ah; oh
+應 to answer; should
+宇 universe
+宙 universe
+院 courtyard; institution
+薯 potato
+根 root; (measure: sticks)
+而 and; but
+充 to fill; add
+夭 to die young
+訝 surprised
