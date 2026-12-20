@@ -1,870 +1,982 @@
-你 you
-好 good; well
-我 I; me
-叫 to call; be named
-是 to be; yes
-菲 (used in "Philippines")
-律 law; rule
-賓 guest
-人 person
-很 very
-高 tall; high
-興 joy; interest
-認 to recognize
-識 to know
-哪 which
-國 country
-在 at; in; -ing
-工 work
-廠 factory
-作 to do; work
-來 to come
-臺 Taiwan; platform
-灣 bay
-兩 two
-年 year
-了 (completed action)
-會 can; will; meeting
-說 to say; speak
-中 middle; China
-文 writing; language
-嗎 (yes/no question)
-的 (possessive) 's
-不 not; no
-太 too; very
-請 please; to invite
-慢 slow
-一 one
-點 dot; o'clock; a bit
-這 this
-個 (general measure word)
-多 many; much
-少 few; little
-錢 money
-貴 expensive
-可 can; may
-以 by; with
-便 convenient
-宜 suitable
-要 to want; need
-買 to buy
-瓶 bottle
-水 water
-問 to ask
-超 to exceed; super
-市 market; city
-裡 inside
-刷 to brush; swipe
-卡 card
-袋 bag
-子 (noun suffix); child
-件 (measure: clothes, matters)
-衣 clothes
-服 clothes; to serve
-有 to have; there is
-大 big
-給 to give
-收 to receive
-據 evidence; according to
-餓 hungry
-碗 bowl
-牛 cow; ox
-肉 meat
-麵 noodles
-辣 spicy
-謝 to thank
-道 road; way; (measure: dishes)
-菜 dish; vegetable
-吃 to eat
-內 inside
-用 to use
-還 still; also; to return
-外 outside
-帶 to bring; take
-單 single; list; bill
-豬 pig
-老 old
-闆 boss
-結 to tie; settle
-帳 account; bill
-坐 to sit; ride
-捷 quick
-運 to transport; luck
-上 up; on; go to
-班 shift; class
-公 public
-車 car; vehicle
-站 station; to stand
-到 to arrive; to
-火 fire
-前 front; before
-面 face; side
-停 to stop; park
-迷 lost; fan
-路 road
-騎 to ride
-機 machine
-戴 to wear (hat, gloves)
-安 safe; calm
-全 whole; all
-帽 hat
-從 from
-走 to walk; leave
-過 to pass; cross
-去 to go
-久 long time
-悠 leisurely
-遊 to travel; tour
-沒 not have; not
-想 to want; think
-租 to rent
-房 house; room
-月 month; moon
-押 to pledge
-金 gold; money
-間 room; between
-乾 dry
-淨 clean
-冷 cold
-氣 air; gas
-壞 bad; broken
-垃 (in "garbage")
-圾 (in "garbage")
-幾 how many; which
-晚 evening; late
-吵 noisy
-電 electricity
-費 fee; cost
-另 another
-付 to pay
-頭 head
-痛 pain; ache
-發 to send out; issue
-燒 to burn; fever
-掛 to hang; register
-號 number; date
-藥 medicine
-天 day; sky
-三 three
-次 time (occurrence)
-飯 rice; meal
-後 after; behind
-健 healthy
-保 to protect; insure
-對 correct; to; toward
-海 sea
-鮮 fresh; seafood
-敏 quick; sensitive
-喝 to drink
-休 to rest
-息 breath; rest
-八 eight
-五 five
-下 down; below; next
-打 to hit; make (a call)
-今 now; today
-遲 late
-起 to rise; start
-忘 to forget
-記 to remember; record
-們 (plural suffix)
-午 noon
-小 small
-時 time; hour
-夜 night
-換 to change; exchange
-候 to wait; time
-交 to hand over
-接 to receive; connect
-清 clear
-楚 clear; neat
-心 heart; mind
-地 ground; floor
-滑 slippery
-抽 to draw; smoke
-菸 tobacco; cigarette
-手 hand
-套 cover; glove
-器 device; tool
-動 to move
-碰 to touch; bump
-受 to receive; suffer
-傷 wound; hurt
-馬 horse; right away
-告 to tell
-訴 to tell
-組 group; team
-長 long; to grow; chief
-緊 tight; urgent
-急 urgent
-出 to go out
-口 mouth; opening
-那 that
-搬 to move; carry
-重 heavy; important
-東 east
-西 west; thing
-先 first
-按 to press
-鈕 button
-紅 red
-燈 light; lamp
-亮 bright; to light up
-就 then; right away
-怎 how
-麼 (in "what", "how")
-辦 to do; handle
-教 to teach
-完 to finish
-關 to close; turn off
-源 source
-台 (measure: machines)
-每 every; each
-潔 clean
-溫 warm
-度 degree
-題 question; topic
-師 teacher; master
-傅 tutor; master
-產 to produce
-品 product; goods
-檢 to inspect
-查 to check
-些 some
-良 good
-尺 ruler; foot (length)
-寸 inch
-放 to put; release
-左 left
-邊 side
-右 right
-箱 box; case
-都 all; both
-貼 to stick; paste
-標 mark; label
-籤 label; tag
-做 to do; make
-百 hundred
-數 number; to count
-量 amount; quantity
-算 to calculate
-明 bright; tomorrow
-假 leave; holiday
-生 to be born; life
-病 illness
-填 to fill in
-家 home; family
-事 matter; thing
-回 to return
-星 star
-期 period; week
-幫 to help
-跟 with; and; to follow
-醫 doctor; medicine
-加 to add
-十 ten
-薪 salary
-匯 to remit
-銀 silver
-行 bank; row
-看 to look; see
-資 money; resources
-週 week
-末 end
-比 to compare; than
-較 relatively
-款 money; payment
-寄 to send; mail
-續 to continue
-方 side; square
-名 name
-字 character; word
-什 (in "what")
-護 to protect
-照 photo; to shine
-和 and; with
-居 to live; reside
-留 to stay; keep
-證 certificate; card
-把 (moves object before verb)
-美 beautiful; America
-成 to become
-幣 currency; coin
-萬 ten thousand
-塊 piece; dollar
-場 field; place
-也 also
-鈔 banknote
-率 rate
-樣 kind; appearance
-元 dollar; yuan
-二 two
-變 to change
-等 to wait; etc.
-再 again; then
-插 to insert
-入 to enter
-片 slice; piece
-輸 to enter; lose
-密 secret; dense
-碼 code; number
-領 to receive; withdraw
-選 to choose
-擇 to choose
-額 amount; forehead
-取 to take
-印 to print
-細 thin; detailed
-表 form; table
-錯 wrong
-被 (passive marker)
-鎖 lock; to lock
-跨 to cross
-開 to open; drive
-戶 household; account
-張 (measure: flat things)
-格 grid; form
-簽 to sign
-存 to save; deposit
-摺 to fold
-提 to lift; withdraw
-申 to apply
-網 net; internet
-餘 remaining
-轉 to turn; transfer
-朋 friend
-友 friend
-喂 hey; hello (phone)
-只 only
-快 fast
-他 he; him
-飽 full (after eating)
-狗 dog
-更 even more
-胖 fat
-斤 (unit of weight)
-歲 years old
-永 forever
-遠 far
-句 sentence
-包 bag; bun; to wrap
-哭 to cry
-帥 handsome
-睡 to sleep
-覺 sleep; to feel
-送 to give; deliver
-零 zero
-漂 pretty; to float
-肚 belly
-同 same; together
-意 meaning; idea
-食 food
-省 to save; thrifty
-嘴 mouth
-巴 (noun suffix)
-無 without; no
-聊 to chat
-救 to save; rescue
-命 life
-減 to reduce
-肥 fat
-所 place; so
-當 to serve as; when
-臭 smelly
-豆 bean
-腐 rotten; tofu
-珍 precious
-珠 pearl
-奶 milk
-茶 tea
-飲 to drink
-料 material
-餐 meal
-沙 sand
-拉 to pull
-炸 to deep-fry
-雞 chicken
-思 to think
-找 to look for
-店 shop
-靜 quiet
-司 to manage
-得 (links verb to result)
-賽 race; match
-累 tired
-圖 picture; map
-分 minute; to divide
-鐘 clock
-因 because
-為 for; because
-雨 rain
-落 to fall
-湯 soup
-貓 cat
-排 row; to line up
-隊 team; line
-蟑 (in "cockroach")
-螂 (in "cockroach")
-住 to live
-免 free of; exempt
-唱 to sing
-歌 song
-始 to begin
-跑 to run
-室 room
-呼 to breathe out
-像 like; to resemble
-雷 thunder
-隔 to separate
-壁 wall
-曬 to dry in the sun
-難 difficult
-話 words; speech
-士 person; scholar
-騙 to cheat; lie
-早 early; morning
-現 now; to appear
-暖 warm
-爐 stove; heater
-苦 bitter
-答 to answer
-案 case; plan
-身 body
-體 body
-鬧 noisy; alarm
-響 to ring; loud
-夢 dream
-飛 to fly
-最 most
-準 accurate; on time
-員 member; staff
-咖 (in "coffee")
-啡 (in "coffee")
-熟 familiar; ripe
-醜 ugly
-剛 just now
-演 to perform
-溜 to slide
-冰 ice
-指 finger; to point
-感 to feel
-寵 to pamper
-物 thing
-摸 to touch
-它 it
-已 already
-經 to pass through
-偷 to steal; secretly
-門 door
-又 again
-能 can; able
-拍 to pat; slap
-勢 gesture; power
-管 to manage
-姐 older sister; Miss
-眼 eye
-睛 eye
-厲 strict; fierce
-害 harm
-歪 crooked
-醉 drunk
-差 to differ; lack
-臉 face
-床 bed
-讓 to let
-阿 (prefix for family terms)
-嬤 grandma
-日 day; sun
-真 real; really
-咳 to cough
-嗽 cough
-短 short
-理 reason; logic
-由 from; cause
-媽 mom
-羞 shy
-敢 to dare
-待 to stay
-愛 love; to love
-笑 to laugh; smile
-花 flower; to spend
-掉 to drop; away
-自 self
-己 self
-九 nine
-泡 bubble; to soak
-切 all; to cut
-樂 happy
-寂 lonely
-寞 lonely
-游 to swim
-泳 swimming
-寫 to write
-旅 to travel
-弟 younger brother
-新 new
-學 to learn; study
-突 sudden
-然 so; like that
-怕 to fear
-神 god; magical
-奇 strange
-屜 drawer
-速 speed
-魔 magic; demon
-術 art; skill
-善 kind; good
-跳 to jump
-舞 dance
-臟 internal organ
-吊 to hang
-胃 stomach
-定 sure; fixed
-詢 to inquire
-悔 to regret
-杯 cup; glass
-職 job; duty
-業 business; trade
-貨 goods
-拿 to take; hold
-牌 sign; plate
-白 white
-髮 hair
-複 complex; again
-雜 mixed
-禮 gift; ceremony
-整 whole
-偉 great
-直 straight; keep on
-越 more and more; cross
-常 often; usual
-第 (ordinal prefix) -th
-推 to push; recommend
-薦 to recommend
-容 to hold; appearance
-穿 to wear; put on
-趣 interest; fun
-見 to see; meet
-空 empty; free time
-影 shadow; film
-六 six
-七 seven
-吧 (suggestion particle) let's
-如 if; like
-果 fruit; result
-係 to relate; connection
-廳 hall; room
-平 flat; ordinary
-喜 to like; happy
-歡 joyful
-願 to wish; be willing
-女 woman; female
-嗨 hi
-近 near; recent
-呢 (question particle) and you?
-玩 to play; have fun
-忙 busy
-順 smooth; along
-利 benefit; interest
-宿 to stay overnight
-舍 house; dorm
-消 to vanish; news
-別 other; don't
-客 guest; customer
-祝 to wish
-秋 autumn
-節 festival; holiday
-蛋 egg
-糕 cake
-康 healthy
-擔 to carry; worry
-努 to exert
-力 strength; effort
-油 oil; keep going!
-腦 brain
-連 to connect; even
-線 line; thread
-陽 sun; sunshine
-鏡 mirror; glasses
-顏 face; color
-聽 to listen; hear
-倍 times; -fold
-聰 clever
-煮 to cook; boil
-級 level; grade
-洗 to wash
-精 essence; refined
-廣 wide; broad
-爆 to burst; pop
-米 rice; meter
-練 to practise
-習 to practise; habit
-約 to make a date; about
-猜 to guess
-拳 fist
-傳 to pass; send
-訊 message
-喔 oh
-讀 to read
-部 part; section
-刪 to delete
-她 she; her
-才 only then; just
-研 to research
-究 to investigate
-反 reverse; upside down
-恐 to fear
-怖 terrible
-聲 sound; voice
-鞋 shoe
-漢 Han; man
-堡 fort; burger
-防 to prevent
-劑 dose; agent
-熬 to boil; stay up
-劇 drama; play
-型 type; style
-勇 brave
-欠 to owe
-群 group; crowd
-澡 bath
-決 to decide
-隨 to follow; any
-滿 full; satisfied
-廁 toilet
-蠟 wax
-燭 candle
-備 to prepare
-驚 to surprise
-壽 long life; birthday
-親 relative; dear
-戚 relative
-烤 to roast; grill
-煙 smoke
-擋 to block
-至 to reach; at least
-甩 to throw; dump
-離 to leave
-考 to take a test
-試 to try; exam
-失 to lose
-敗 to fail
-故 old; story
-笨 stupid; clumsy
-罵 to scold
-瘦 thin
-浪 wave; waste
-吹 to blow
-傘 umbrella
-腳 foot
-冒 to emit; risk
-色 color
-熱 hot
-著 (ongoing action)
-誠 sincere
-實 real; honest
-惜 to cherish
-技 skill
-虧 loss
-占 to occupy; take
-牙 tooth
-書 book
-校 school
-功 achievement; work
-課 class; lesson
-青 green; young
-汁 juice
-園 garden; park
-享 to enjoy; share
-具 tool
-跌 to fall; drop
-倒 to fall over
-座 seat; socket
-棒 great; stick
-該 should
-餵 to feed
-村 village
-褲 pants
-危 danger
-險 risky
-毒 poison
-輩 generation; lifetime
-噴 to spray; sneeze
-嚏 sneeze
-鍋 pot; wok
-薑 ginger
-肝 liver
-養 to raise; nourish
-相 each other
-信 to believe; letter
-瓜 melon
-法 law; method
-補 to mend; nourish
-婚 marriage
-陪 to accompany
-象 elephant; image
-抱 to hug; hold
-曾 great- (grand)
-孫 grandchild
-藍 blue
-孩 child
-牠 it (animal)
-龍 dragon
-爸 dad
-半 half
-兒 son; child
-談 to talk
-判 to judge
-顆 (measure: small round things)
-糖 sugar; candy
-淇 (in "ice cream")
-淋 to pour; (in "ice cream")
-死 to die; extremely
-規 rule
-訂 to set; book
-知 to know
-樹 tree
-賣 to sell
-背 back
-聖 holy; saint
-誕 birth
-講 to speak; tell
-怪 strange; monster
-終 end; finally
-於 at; in
-派 to send; party
-借 to borrow; lend
-千 thousand
-之 of
-貸 to loan
-繳 to pay (a bill)
-支 (measure: phones, stocks)
-投 to throw; invest
-股 share; stock
-票 ticket
-券 ticket; voucher
-漲 to rise
-風 wind
-基 base
-特 special
-價 price
-化 to change
-詐 to cheat
-陌 strange; unfamiliar
-賺 to earn
-易 easy; trade
-情 feeling
-念 to think of; remember
-夠 enough
-繼 to continue
-本 root; principal
-擁 to embrace
-四 four
-戀 love
-秒 second (time)
-摩 to rub
-椅 chair
-進 to enter
-光 light; all gone
-綠 green
-賠 to lose money
-籃 basket
-姨 aunt
-球 ball
-圈 circle
-醒 awake
-希 to hope
-望 to hope; look
-喉 throat
-嚨 throat
-流 to flow
-鼻 nose
-暈 dizzy
-昨 yesterday
-割 to cut
-科 department; subject
-預 in advance
-齒 tooth
-舒 comfortable
-啊 ah
-需 to need
-血 blood
-診 to examine
-斷 to break; decide
-處 to handle; place
-箋 note; slip
-昏 to faint; dusk
-吸 to breathe in
-困 difficult; sleepy
-撞 to hit; crash
-症 illness; symptom
-狀 condition; shape
-剩 to be left over
-塞 to block; stuffed
-總 always; total
-音 sound
-播 to broadcast
-主 main; host
-持 to hold
-世 world; life
-界 boundary; world
-搶 to grab
-婦 woman
-黑 black
-懂 to understand
-配 to go with; match
-條 (measure: long things)
-改 to change
-煩 annoyed; annoying
-討 to ask for; (in "hate")
-厭 to dislike
-位 seat; place
-濕 wet; humid
-務 affair; service
-傻 silly; dumbfounded
-靠 to lean on; damn (slang)
-鑰 key
-匙 key; spoon
-糟 bad; messy
-鬼 ghost
-屁 fart; nonsense
-啦 (casual particle)
-痴 foolish
-耶 (emphatic particle)
-閉 to close
-滾 to roll; get lost
-誰 who
-髒 dirty
-貌 appearance; manner
-深 deep
-歉 apology
-旁 side; next to
-穩 stable
-靈 spirit
-魂 soul
-簡 simple
-颱 typhoon
-櫃 cabinet; wardrobe
-惑 confused
-夏 summer
-煎 to fry
-蚊 mosquito
-詩 poem
-輪 wheel; turn
-戳 to poke
-耳 ear
-毛 hair; fur
-巾 towel; cloth
-柔 soft; gentle
-哎 oh (sigh)
-呀 ah; oh
-應 to answer; should
-宇 universe
-宙 universe
-院 courtyard; institution
-薯 potato
-根 root; (measure: sticks)
-而 and; but
-充 to fill; add
-夭 to die young
-訝 surprised
+你 you | id=kamu | vi=bạn
+好 good; well | id=baik; bagus | vi=tốt; khỏe
+我 I; me | id=saya; aku | vi=tôi
+叫 to call; be named | id=memanggil; bernama | vi=gọi; tên là
+是 to be; yes | id=adalah; ya | vi=là; vâng
+菲 (used in "Philippines") | id=(dalam "Filipina") | vi=(trong "Philippines")
+律 law; rule | id=hukum; aturan | vi=luật; quy tắc
+賓 guest | id=tamu | vi=khách
+人 person | id=orang | vi=người
+很 very | id=sangat | vi=rất
+高 tall; high | id=tinggi | vi=cao
+興 joy; interest | id=gembira; minat | vi=vui; hứng thú
+認 to recognize | id=mengenali | vi=nhận biết
+識 to know | id=mengetahui | vi=biết
+哪 which | id=yang mana | vi=nào
+國 country | id=negara | vi=nước; quốc gia
+在 at; in; -ing | id=di; sedang | vi=ở; đang
+工 work | id=kerja | vi=công việc
+廠 factory | id=pabrik | vi=nhà máy
+作 to do; work | id=melakukan; bekerja | vi=làm
+來 to come | id=datang | vi=đến
+臺 Taiwan; platform | id=Taiwan; panggung | vi=Đài Loan; bục
+灣 bay | id=teluk | vi=vịnh
+兩 two | id=dua | vi=hai
+年 year | id=tahun | vi=năm
+了 (completed action) | id=(tindakan selesai) | vi=(hành động đã xong)
+會 can; will; meeting | id=bisa; akan; rapat | vi=biết; sẽ; cuộc họp
+說 to say; speak | id=berkata; berbicara | vi=nói
+中 middle; China | id=tengah; Tiongkok | vi=giữa; Trung Quốc
+文 writing; language | id=tulisan; bahasa | vi=chữ viết; ngôn ngữ
+嗎 (yes/no question) | id=(pertanyaan ya/tidak) | vi=(câu hỏi có/không)
+的 (possessive) 's | id=(kepemilikan) -nya | vi=(sở hữu) của
+不 not; no | id=tidak | vi=không
+太 too; very | id=terlalu; sangat | vi=quá; rất
+請 please; to invite | id=silakan; mengundang | vi=xin mời; mời
+慢 slow | id=lambat | vi=chậm
+一 one | id=satu | vi=một
+點 dot; o'clock; a bit | id=titik; pukul; sedikit | vi=chấm; giờ; một chút
+這 this | id=ini | vi=này
+個 (general measure word) | id=(kata bantu bilangan umum) | vi=(lượng từ chung)
+多 many; much | id=banyak | vi=nhiều
+少 few; little | id=sedikit | vi=ít
+錢 money | id=uang | vi=tiền
+貴 expensive | id=mahal | vi=đắt
+可 can; may | id=bisa; boleh | vi=có thể
+以 by; with | id=dengan | vi=bằng; lấy
+便 convenient | id=praktis | vi=tiện
+宜 suitable | id=cocok | vi=thích hợp
+要 to want; need | id=mau; perlu | vi=muốn; cần
+買 to buy | id=membeli | vi=mua
+瓶 bottle | id=botol | vi=chai
+水 water | id=air | vi=nước
+問 to ask | id=bertanya | vi=hỏi
+超 to exceed; super | id=melebihi; super | vi=vượt; siêu
+市 market; city | id=pasar; kota | vi=chợ; thành phố
+裡 inside | id=di dalam | vi=bên trong
+刷 to brush; swipe | id=menyikat; menggesek | vi=chải; quẹt
+卡 card | id=kartu | vi=thẻ
+袋 bag | id=kantong | vi=túi
+子 (noun suffix); child | id=(akhiran kata benda); anak | vi=(hậu tố danh từ); con
+件 (measure: clothes, matters) | id=(bilangan: baju, urusan) | vi=(lượng từ: quần áo, sự việc)
+衣 clothes | id=pakaian | vi=áo
+服 clothes; to serve | id=pakaian; melayani | vi=quần áo; phục vụ
+有 to have; there is | id=punya; ada | vi=có
+大 big | id=besar | vi=lớn
+給 to give | id=memberi | vi=cho
+收 to receive | id=menerima | vi=nhận
+據 evidence; according to | id=bukti; menurut | vi=chứng cứ; theo
+餓 hungry | id=lapar | vi=đói
+碗 bowl | id=mangkuk | vi=bát; tô
+牛 cow; ox | id=sapi | vi=bò
+肉 meat | id=daging | vi=thịt
+麵 noodles | id=mi | vi=mì
+辣 spicy | id=pedas | vi=cay
+謝 to thank | id=berterima kasih | vi=cảm ơn
+道 road; way; (measure: dishes) | id=jalan; cara; (bilangan: hidangan) | vi=đường; đạo; (lượng từ: món ăn)
+菜 dish; vegetable | id=masakan; sayur | vi=món ăn; rau
+吃 to eat | id=makan | vi=ăn
+內 inside | id=dalam | vi=trong
+用 to use | id=memakai | vi=dùng
+還 still; also; to return | id=masih; juga; mengembalikan | vi=vẫn; còn; trả lại
+外 outside | id=luar | vi=ngoài
+帶 to bring; take | id=membawa | vi=mang
+單 single; list; bill | id=tunggal; daftar; tagihan | vi=đơn; danh sách; hóa đơn
+豬 pig | id=babi | vi=heo; lợn
+老 old | id=tua | vi=già
+闆 boss | id=bos | vi=chủ
+結 to tie; settle | id=mengikat; menyelesaikan | vi=buộc; kết thúc
+帳 account; bill | id=rekening; tagihan | vi=tài khoản; hóa đơn
+坐 to sit; ride | id=duduk; naik | vi=ngồi; đi (xe)
+捷 quick | id=cepat | vi=nhanh
+運 to transport; luck | id=mengangkut; nasib | vi=vận chuyển; vận may
+上 up; on; go to | id=atas; naik; pergi ke | vi=trên; lên; đi (làm, học)
+班 shift; class | id=sif; kelas | vi=ca; lớp
+公 public | id=umum | vi=công cộng
+車 car; vehicle | id=mobil; kendaraan | vi=xe
+站 station; to stand | id=stasiun; berdiri | vi=trạm; đứng
+到 to arrive; to | id=tiba; ke | vi=đến; tới
+火 fire | id=api | vi=lửa
+前 front; before | id=depan; sebelum | vi=trước
+面 face; side | id=wajah; sisi | vi=mặt; phía
+停 to stop; park | id=berhenti; parkir | vi=dừng; đậu xe
+迷 lost; fan | id=tersesat; penggemar | vi=lạc; người hâm mộ
+路 road | id=jalan | vi=đường
+騎 to ride | id=mengendarai | vi=cưỡi; đi (xe máy)
+機 machine | id=mesin | vi=máy
+戴 to wear (hat, gloves) | id=memakai (topi, sarung tangan) | vi=đội; đeo
+安 safe; calm | id=aman; tenang | vi=an toàn; yên
+全 whole; all | id=seluruh; semua | vi=toàn bộ
+帽 hat | id=topi | vi=mũ
+從 from | id=dari | vi=từ
+走 to walk; leave | id=berjalan; pergi | vi=đi bộ; rời đi
+過 to pass; cross | id=melewati; menyeberang | vi=qua; vượt
+去 to go | id=pergi | vi=đi
+久 long time | id=lama | vi=lâu
+悠 leisurely | id=santai | vi=thong thả
+遊 to travel; tour | id=berwisata | vi=du lịch; chơi
+沒 not have; not | id=tidak punya; tidak | vi=không có; chưa
+想 to want; think | id=ingin; berpikir | vi=muốn; nghĩ
+租 to rent | id=menyewa | vi=thuê
+房 house; room | id=rumah; kamar | vi=nhà; phòng
+月 month; moon | id=bulan | vi=tháng; mặt trăng
+押 to pledge | id=menjaminkan | vi=thế chấp; đặt cọc
+金 gold; money | id=emas; uang | vi=vàng; tiền
+間 room; between | id=ruang; di antara | vi=phòng; giữa
+乾 dry | id=kering | vi=khô
+淨 clean | id=bersih | vi=sạch
+冷 cold | id=dingin | vi=lạnh
+氣 air; gas | id=udara; gas | vi=không khí; khí
+壞 bad; broken | id=jelek; rusak | vi=xấu; hỏng
+垃 (in "garbage") | id=(dalam "sampah") | vi=(trong "rác")
+圾 (in "garbage") | id=(dalam "sampah") | vi=(trong "rác")
+幾 how many; which | id=berapa; yang mana | vi=mấy; bao nhiêu
+晚 evening; late | id=malam; terlambat | vi=buổi tối; muộn
+吵 noisy | id=berisik | vi=ồn ào
+電 electricity | id=listrik | vi=điện
+費 fee; cost | id=biaya | vi=phí
+另 another | id=lain | vi=khác
+付 to pay | id=membayar | vi=trả (tiền)
+頭 head | id=kepala | vi=đầu
+痛 pain; ache | id=sakit; nyeri | vi=đau
+發 to send out; issue | id=mengirim; mengeluarkan | vi=phát; gửi
+燒 to burn; fever | id=membakar; demam | vi=đốt; sốt
+掛 to hang; register | id=menggantung; mendaftar | vi=treo; đăng ký
+號 number; date | id=nomor; tanggal | vi=số; ngày
+藥 medicine | id=obat | vi=thuốc
+天 day; sky | id=hari; langit | vi=ngày; trời
+三 three | id=tiga | vi=ba
+次 time (occurrence) | id=kali | vi=lần
+飯 rice; meal | id=nasi; makanan | vi=cơm; bữa ăn
+後 after; behind | id=sesudah; belakang | vi=sau
+健 healthy | id=sehat | vi=khỏe
+保 to protect; insure | id=melindungi; asuransi | vi=bảo vệ; bảo hiểm
+對 correct; to; toward | id=benar; kepada; terhadap | vi=đúng; với; đối với
+海 sea | id=laut | vi=biển
+鮮 fresh; seafood | id=segar; makanan laut | vi=tươi; hải sản
+敏 quick; sensitive | id=cepat; sensitif | vi=nhanh; nhạy
+喝 to drink | id=minum | vi=uống
+休 to rest | id=beristirahat | vi=nghỉ
+息 breath; rest | id=napas; istirahat | vi=hơi thở; nghỉ
+八 eight | id=delapan | vi=tám
+五 five | id=lima | vi=năm (số 5)
+下 down; below; next | id=bawah; turun; berikutnya | vi=dưới; xuống; sau
+打 to hit; make (a call) | id=memukul; menelepon | vi=đánh; gọi (điện)
+今 now; today | id=sekarang; hari ini | vi=nay; hôm nay
+遲 late | id=terlambat | vi=muộn; trễ
+起 to rise; start | id=bangun; mulai | vi=dậy; bắt đầu
+忘 to forget | id=lupa | vi=quên
+記 to remember; record | id=ingat; mencatat | vi=nhớ; ghi
+們 (plural suffix) | id=(akhiran jamak) | vi=(hậu tố số nhiều)
+午 noon | id=siang | vi=trưa
+小 small | id=kecil | vi=nhỏ
+時 time; hour | id=waktu; jam | vi=thời gian; giờ
+夜 night | id=malam | vi=đêm
+換 to change; exchange | id=mengganti; menukar | vi=đổi
+候 to wait; time | id=menunggu; waktu | vi=chờ; lúc
+交 to hand over | id=menyerahkan | vi=giao; nộp
+接 to receive; connect | id=menerima; menyambung | vi=nhận; nối
+清 clear | id=jelas | vi=rõ
+楚 clear; neat | id=jelas; rapi | vi=rõ ràng
+心 heart; mind | id=hati; pikiran | vi=tim; lòng
+地 ground; floor | id=tanah; lantai | vi=đất; sàn
+滑 slippery | id=licin | vi=trơn
+抽 to draw; smoke | id=menarik; merokok | vi=rút; hút
+菸 tobacco; cigarette | id=tembakau; rokok | vi=thuốc lá
+手 hand | id=tangan | vi=tay
+套 cover; glove | id=sarung; sarung tangan | vi=bao; găng
+器 device; tool | id=alat; perkakas | vi=dụng cụ; thiết bị
+動 to move | id=bergerak | vi=động; di chuyển
+碰 to touch; bump | id=menyentuh; menabrak | vi=chạm; va
+受 to receive; suffer | id=menerima; menderita | vi=nhận; chịu
+傷 wound; hurt | id=luka; terluka | vi=vết thương; bị thương
+馬 horse; right away | id=kuda; segera | vi=ngựa; ngay
+告 to tell | id=memberi tahu | vi=báo
+訴 to tell | id=memberi tahu | vi=kể; nói cho
+組 group; team | id=kelompok; tim | vi=tổ; nhóm
+長 long; to grow; chief | id=panjang; tumbuh; ketua | vi=dài; lớn lên; trưởng
+緊 tight; urgent | id=ketat; mendesak | vi=chặt; khẩn
+急 urgent | id=mendesak | vi=gấp
+出 to go out | id=keluar | vi=ra
+口 mouth; opening | id=mulut; pintu | vi=miệng; cửa
+那 that | id=itu | vi=kia; đó
+搬 to move; carry | id=memindahkan; mengangkat | vi=chuyển; khiêng
+重 heavy; important | id=berat; penting | vi=nặng; quan trọng
+東 east | id=timur | vi=đông
+西 west; thing | id=barat; barang | vi=tây; đồ vật
+先 first | id=dulu; pertama | vi=trước
+按 to press | id=menekan | vi=bấm; ấn
+鈕 button | id=tombol | vi=nút
+紅 red | id=merah | vi=đỏ
+燈 light; lamp | id=lampu | vi=đèn
+亮 bright; to light up | id=terang; menyala | vi=sáng
+就 then; right away | id=lalu; langsung | vi=thì; liền
+怎 how | id=bagaimana | vi=sao; thế nào
+麼 (in "what", "how") | id=(dalam "apa", "bagaimana") | vi=(trong "gì", "thế nào")
+辦 to do; handle | id=mengurus | vi=làm; giải quyết
+教 to teach | id=mengajar | vi=dạy
+完 to finish | id=selesai | vi=xong
+關 to close; turn off | id=menutup; mematikan | vi=đóng; tắt
+源 source | id=sumber | vi=nguồn
+台 (measure: machines) | id=(bilangan: mesin) | vi=(lượng từ: máy)
+每 every; each | id=setiap | vi=mỗi
+潔 clean | id=bersih | vi=sạch
+溫 warm | id=hangat | vi=ấm
+度 degree | id=derajat | vi=độ
+題 question; topic | id=soal; topik | vi=câu hỏi; đề
+師 teacher; master | id=guru; ahli | vi=thầy; thợ cả
+傅 tutor; master | id=guru; ahli | vi=thầy; sư phụ
+產 to produce | id=menghasilkan | vi=sản xuất
+品 product; goods | id=produk; barang | vi=sản phẩm; hàng
+檢 to inspect | id=memeriksa | vi=kiểm
+查 to check | id=mengecek | vi=tra; kiểm tra
+些 some | id=beberapa | vi=một số
+良 good | id=baik | vi=tốt
+尺 ruler; foot (length) | id=penggaris; kaki (ukuran) | vi=thước; thước (đo)
+寸 inch | id=inci | vi=tấc; inch
+放 to put; release | id=menaruh; melepas | vi=đặt; thả
+左 left | id=kiri | vi=trái
+邊 side | id=sisi | vi=bên
+右 right | id=kanan | vi=phải
+箱 box; case | id=kotak; kardus | vi=thùng; hộp
+都 all; both | id=semua | vi=đều
+貼 to stick; paste | id=menempel | vi=dán
+標 mark; label | id=tanda; label | vi=dấu; nhãn
+籤 label; tag | id=label | vi=nhãn
+做 to do; make | id=membuat; melakukan | vi=làm
+百 hundred | id=ratus | vi=trăm
+數 number; to count | id=angka; menghitung | vi=số; đếm
+量 amount; quantity | id=jumlah | vi=lượng
+算 to calculate | id=menghitung | vi=tính
+明 bright; tomorrow | id=terang; besok | vi=sáng; ngày mai
+假 leave; holiday | id=cuti; libur | vi=nghỉ; kỳ nghỉ
+生 to be born; life | id=lahir; hidup | vi=sinh; sống
+病 illness | id=penyakit | vi=bệnh
+填 to fill in | id=mengisi | vi=điền
+家 home; family | id=rumah; keluarga | vi=nhà; gia đình
+事 matter; thing | id=urusan; hal | vi=việc; chuyện
+回 to return | id=kembali | vi=về; trở lại
+星 star | id=bintang | vi=sao
+期 period; week | id=periode; minggu | vi=kỳ; tuần
+幫 to help | id=membantu | vi=giúp
+跟 with; and; to follow | id=dengan; dan; mengikuti | vi=với; và; theo
+醫 doctor; medicine | id=dokter; pengobatan | vi=bác sĩ; y
+加 to add | id=menambah | vi=thêm
+十 ten | id=sepuluh | vi=mười
+薪 salary | id=gaji | vi=lương
+匯 to remit | id=mengirim uang | vi=chuyển tiền
+銀 silver | id=perak | vi=bạc
+行 bank; row | id=bank; baris | vi=ngân hàng; hàng
+看 to look; see | id=melihat | vi=nhìn; xem
+資 money; resources | id=uang; sumber daya | vi=vốn; tư liệu
+週 week | id=minggu | vi=tuần
+末 end | id=akhir | vi=cuối
+比 to compare; than | id=membandingkan; daripada | vi=so; hơn
+較 relatively | id=relatif | vi=tương đối
+款 money; payment | id=uang; pembayaran | vi=khoản tiền
+寄 to send; mail | id=mengirim | vi=gửi
+續 to continue | id=melanjutkan | vi=tiếp tục
+方 side; square | id=sisi; persegi | vi=phía; vuông
+名 name | id=nama | vi=tên
+字 character; word | id=karakter; kata | vi=chữ
+什 (in "what") | id=(dalam "apa") | vi=(trong "gì")
+護 to protect | id=melindungi | vi=bảo vệ
+照 photo; to shine | id=foto; menyinari | vi=ảnh; chiếu
+和 and; with | id=dan; dengan | vi=và; với
+居 to live; reside | id=tinggal | vi=ở; cư trú
+留 to stay; keep | id=tinggal; menyimpan | vi=ở lại; giữ
+證 certificate; card | id=sertifikat; kartu | vi=chứng nhận; thẻ
+把 (moves object before verb) | id=(memindahkan objek ke depan kata kerja) | vi=(đưa tân ngữ lên trước động từ)
+美 beautiful; America | id=cantik; Amerika | vi=đẹp; Mỹ
+成 to become | id=menjadi | vi=thành
+幣 currency; coin | id=mata uang; koin | vi=tiền tệ; đồng xu
+萬 ten thousand | id=sepuluh ribu | vi=mười nghìn; vạn
+塊 piece; dollar | id=potong; dolar | vi=miếng; đồng (tiền)
+場 field; place | id=lapangan; tempat | vi=bãi; nơi
+也 also | id=juga | vi=cũng
+鈔 banknote | id=uang kertas | vi=tiền giấy
+率 rate | id=tingkat; kurs | vi=tỷ lệ
+樣 kind; appearance | id=jenis; rupa | vi=kiểu; dáng
+元 dollar; yuan | id=dolar; yuan | vi=đồng; tệ
+二 two | id=dua | vi=hai
+變 to change | id=berubah | vi=thay đổi
+等 to wait; etc. | id=menunggu; dll. | vi=chờ; v.v.
+再 again; then | id=lagi; lalu | vi=lại; rồi
+插 to insert | id=memasukkan | vi=cắm
+入 to enter | id=masuk | vi=vào
+片 slice; piece | id=irisan; lembar | vi=miếng; tấm
+輸 to enter; lose | id=memasukkan; kalah | vi=nhập; thua
+密 secret; dense | id=rahasia; rapat | vi=bí mật; dày đặc
+碼 code; number | id=kode; nomor | vi=mã; số
+領 to receive; withdraw | id=menerima; menarik (uang) | vi=nhận; rút (tiền)
+選 to choose | id=memilih | vi=chọn
+擇 to choose | id=memilih | vi=chọn lựa
+額 amount; forehead | id=jumlah; dahi | vi=số tiền; trán
+取 to take | id=mengambil | vi=lấy
+印 to print | id=mencetak | vi=in
+細 thin; detailed | id=tipis; rinci | vi=mỏng; chi tiết
+表 form; table | id=formulir; tabel | vi=biểu mẫu; bảng
+錯 wrong | id=salah | vi=sai
+被 (passive marker) | id=(penanda pasif) | vi=(bị, được — dạng bị động)
+鎖 lock; to lock | id=kunci; mengunci | vi=khóa
+跨 to cross | id=melintasi | vi=vượt qua
+開 to open; drive | id=membuka; menyetir | vi=mở; lái
+戶 household; account | id=rumah tangga; rekening | vi=hộ; tài khoản
+張 (measure: flat things) | id=(bilangan: benda pipih) | vi=(lượng từ: vật phẳng)
+格 grid; form | id=kotak; formulir | vi=ô; mẫu
+簽 to sign | id=menandatangani | vi=ký
+存 to save; deposit | id=menyimpan; menabung | vi=gửi; tiết kiệm
+摺 to fold | id=melipat | vi=gấp
+提 to lift; withdraw | id=mengangkat; menarik (uang) | vi=xách; rút (tiền)
+申 to apply | id=mengajukan | vi=xin; đăng ký
+網 net; internet | id=jaring; internet | vi=lưới; mạng
+餘 remaining | id=sisa | vi=còn lại
+轉 to turn; transfer | id=memutar; mentransfer | vi=quay; chuyển
+朋 friend | id=teman | vi=bạn
+友 friend | id=teman | vi=bạn
+喂 hey; hello (phone) | id=hei; halo (telepon) | vi=này; alô
+只 only | id=hanya | vi=chỉ
+快 fast | id=cepat | vi=nhanh
+他 he; him | id=dia (laki-laki) | vi=anh ấy; nó
+飽 full (after eating) | id=kenyang | vi=no
+狗 dog | id=anjing | vi=chó
+更 even more | id=lebih lagi | vi=càng; hơn nữa
+胖 fat | id=gemuk | vi=mập; béo
+斤 (unit of weight) | id=(satuan berat) | vi=cân (đơn vị)
+歲 years old | id=tahun (umur) | vi=tuổi
+永 forever | id=selamanya | vi=mãi mãi
+遠 far | id=jauh | vi=xa
+句 sentence | id=kalimat | vi=câu
+包 bag; bun; to wrap | id=tas; bakpao; membungkus | vi=túi; bánh bao; gói
+哭 to cry | id=menangis | vi=khóc
+帥 handsome | id=ganteng | vi=đẹp trai
+睡 to sleep | id=tidur | vi=ngủ
+覺 sleep; to feel | id=tidur; merasa | vi=giấc ngủ; cảm thấy
+送 to give; deliver | id=memberi; mengantar | vi=tặng; đưa
+零 zero | id=nol | vi=số không
+漂 pretty; to float | id=cantik; mengapung | vi=đẹp; trôi
+肚 belly | id=perut | vi=bụng
+同 same; together | id=sama; bersama | vi=giống; cùng
+意 meaning; idea | id=arti; gagasan | vi=ý nghĩa; ý
+食 food | id=makanan | vi=thức ăn
+省 to save; thrifty | id=menghemat; hemat | vi=tiết kiệm
+嘴 mouth | id=mulut | vi=miệng
+巴 (noun suffix) | id=(akhiran kata benda) | vi=(hậu tố danh từ)
+無 without; no | id=tanpa; tidak ada | vi=không có
+聊 to chat | id=mengobrol | vi=trò chuyện
+救 to save; rescue | id=menolong | vi=cứu
+命 life | id=nyawa | vi=mạng sống
+減 to reduce | id=mengurangi | vi=giảm
+肥 fat | id=gemuk; lemak | vi=béo; mỡ
+所 place; so | id=tempat; jadi | vi=nơi; nên
+當 to serve as; when | id=menjadi; ketika | vi=làm; khi
+臭 smelly | id=bau | vi=thối
+豆 bean | id=kacang | vi=đậu
+腐 rotten; tofu | id=busuk; tahu | vi=thối; đậu phụ
+珍 precious | id=berharga | vi=quý
+珠 pearl | id=mutiara | vi=ngọc trai
+奶 milk | id=susu | vi=sữa
+茶 tea | id=teh | vi=trà
+飲 to drink | id=minum | vi=uống
+料 material | id=bahan | vi=nguyên liệu
+餐 meal | id=makanan | vi=bữa ăn
+沙 sand | id=pasir | vi=cát
+拉 to pull | id=menarik | vi=kéo
+炸 to deep-fry | id=menggoreng | vi=chiên
+雞 chicken | id=ayam | vi=gà
+思 to think | id=berpikir | vi=suy nghĩ
+找 to look for | id=mencari | vi=tìm
+店 shop | id=toko | vi=cửa hàng
+靜 quiet | id=tenang | vi=yên tĩnh
+司 to manage | id=mengatur | vi=quản lý
+得 (links verb to result) | id=(menghubungkan kata kerja dan hasil) | vi=(nối động từ với kết quả)
+賽 race; match | id=lomba; pertandingan | vi=cuộc đua; trận đấu
+累 tired | id=capek | vi=mệt
+圖 picture; map | id=gambar; peta | vi=hình; bản đồ
+分 minute; to divide | id=menit; membagi | vi=phút; chia
+鐘 clock | id=jam | vi=đồng hồ
+因 because | id=karena | vi=vì
+為 for; because | id=untuk; karena | vi=vì; cho
+雨 rain | id=hujan | vi=mưa
+落 to fall | id=jatuh | vi=rơi
+湯 soup | id=sup | vi=canh; súp
+貓 cat | id=kucing | vi=mèo
+排 row; to line up | id=baris; mengantre | vi=hàng; xếp hàng
+隊 team; line | id=tim; antrean | vi=đội; hàng
+蟑 (in "cockroach") | id=(dalam "kecoak") | vi=(trong "con gián")
+螂 (in "cockroach") | id=(dalam "kecoak") | vi=(trong "con gián")
+住 to live | id=tinggal | vi=ở
+免 free of; exempt | id=bebas dari | vi=miễn
+唱 to sing | id=menyanyi | vi=hát
+歌 song | id=lagu | vi=bài hát
+始 to begin | id=mulai | vi=bắt đầu
+跑 to run | id=berlari | vi=chạy
+室 room | id=ruangan | vi=phòng
+呼 to breathe out | id=mengembuskan napas | vi=thở ra
+像 like; to resemble | id=seperti; mirip | vi=giống
+雷 thunder | id=petir | vi=sấm
+隔 to separate | id=memisahkan | vi=ngăn cách
+壁 wall | id=dinding | vi=tường
+曬 to dry in the sun | id=menjemur | vi=phơi
+難 difficult | id=sulit | vi=khó
+話 words; speech | id=kata-kata; ucapan | vi=lời nói
+士 person; scholar | id=orang; cendekiawan | vi=người; sĩ
+騙 to cheat; lie | id=menipu; berbohong | vi=lừa
+早 early; morning | id=awal; pagi | vi=sớm; buổi sáng
+現 now; to appear | id=sekarang; muncul | vi=hiện tại; xuất hiện
+暖 warm | id=hangat | vi=ấm
+爐 stove; heater | id=tungku; pemanas | vi=lò; lò sưởi
+苦 bitter | id=pahit | vi=đắng
+答 to answer | id=menjawab | vi=trả lời
+案 case; plan | id=kasus; rencana | vi=vụ; phương án
+身 body | id=badan | vi=thân
+體 body | id=badan | vi=cơ thể
+鬧 noisy; alarm | id=ribut; alarm | vi=ồn; báo thức
+響 to ring; loud | id=berbunyi; keras | vi=reo; vang
+夢 dream | id=mimpi | vi=giấc mơ
+飛 to fly | id=terbang | vi=bay
+最 most | id=paling | vi=nhất
+準 accurate; on time | id=tepat; tepat waktu | vi=chính xác; đúng giờ
+員 member; staff | id=anggota; staf | vi=nhân viên
+咖 (in "coffee") | id=(dalam "kopi") | vi=(trong "cà phê")
+啡 (in "coffee") | id=(dalam "kopi") | vi=(trong "cà phê")
+熟 familiar; ripe | id=akrab; matang | vi=quen; chín
+醜 ugly | id=jelek | vi=xấu
+剛 just now | id=baru saja | vi=vừa mới
+演 to perform | id=tampil | vi=biểu diễn
+溜 to slide | id=meluncur | vi=trượt
+冰 ice | id=es | vi=đá; băng
+指 finger; to point | id=jari; menunjuk | vi=ngón tay; chỉ
+感 to feel | id=merasa | vi=cảm thấy
+寵 to pamper | id=memanjakan | vi=cưng chiều
+物 thing | id=benda | vi=vật
+摸 to touch | id=menyentuh; mengelus | vi=sờ; vuốt
+它 it | id=itu (benda) | vi=nó (đồ vật)
+已 already | id=sudah | vi=đã
+經 to pass through | id=melalui | vi=trải qua
+偷 to steal; secretly | id=mencuri; diam-diam | vi=ăn trộm; lén
+門 door | id=pintu | vi=cửa
+又 again | id=lagi | vi=lại
+能 can; able | id=bisa; mampu | vi=có thể
+拍 to pat; slap | id=menepuk; memotret | vi=vỗ; chụp
+勢 gesture; power | id=gerakan; kekuatan | vi=tư thế; thế lực
+管 to manage | id=mengurus | vi=quản
+姐 older sister; Miss | id=kakak perempuan; Nona | vi=chị; cô
+眼 eye | id=mata | vi=mắt
+睛 eye | id=mata | vi=mắt
+厲 strict; fierce | id=keras; galak | vi=nghiêm; dữ
+害 harm | id=bahaya | vi=hại
+歪 crooked | id=miring | vi=lệch
+醉 drunk | id=mabuk | vi=say
+差 to differ; lack | id=berbeda; kurang | vi=chênh; thiếu
+臉 face | id=wajah | vi=mặt
+床 bed | id=tempat tidur | vi=giường
+讓 to let | id=membiarkan | vi=để; cho
+阿 (prefix for family terms) | id=(awalan sebutan keluarga) | vi=(tiền tố gọi người thân)
+嬤 grandma | id=nenek | vi=bà
+日 day; sun | id=hari; matahari | vi=ngày; mặt trời
+真 real; really | id=nyata; sungguh | vi=thật
+咳 to cough | id=batuk | vi=ho
+嗽 cough | id=batuk | vi=ho
+短 short | id=pendek | vi=ngắn
+理 reason; logic | id=alasan; logika | vi=lý lẽ
+由 from; cause | id=dari; sebab | vi=từ; do
+媽 mom | id=ibu | vi=mẹ
+羞 shy | id=malu | vi=xấu hổ
+敢 to dare | id=berani | vi=dám
+待 to stay | id=tinggal | vi=ở lại
+愛 love; to love | id=cinta; mencintai | vi=yêu
+笑 to laugh; smile | id=tertawa; tersenyum | vi=cười
+花 flower; to spend | id=bunga; menghabiskan | vi=hoa; tiêu (tiền)
+掉 to drop; away | id=jatuh; hilang | vi=rơi; mất
+自 self | id=diri | vi=tự
+己 self | id=diri | vi=bản thân
+九 nine | id=sembilan | vi=chín
+泡 bubble; to soak | id=gelembung; merendam | vi=bọt; ngâm
+切 all; to cut | id=semua; memotong | vi=tất cả; cắt
+樂 happy | id=gembira | vi=vui
+寂 lonely | id=sepi | vi=cô quạnh
+寞 lonely | id=sepi | vi=cô đơn
+游 to swim | id=berenang | vi=bơi
+泳 swimming | id=renang | vi=bơi lội
+寫 to write | id=menulis | vi=viết
+旅 to travel | id=bepergian | vi=du lịch
+弟 younger brother | id=adik laki-laki | vi=em trai
+新 new | id=baru | vi=mới
+學 to learn; study | id=belajar | vi=học
+突 sudden | id=tiba-tiba | vi=đột ngột
+然 so; like that | id=begitu | vi=như vậy
+怕 to fear | id=takut | vi=sợ
+神 god; magical | id=dewa; ajaib | vi=thần; thần kỳ
+奇 strange | id=aneh | vi=kỳ lạ
+屜 drawer | id=laci | vi=ngăn kéo
+速 speed | id=kecepatan | vi=tốc độ
+魔 magic; demon | id=sihir; iblis | vi=ma thuật; ma
+術 art; skill | id=seni; keahlian | vi=thuật; kỹ năng
+善 kind; good | id=baik hati | vi=thiện; tốt
+跳 to jump | id=melompat | vi=nhảy
+舞 dance | id=tarian | vi=múa
+臟 internal organ | id=organ dalam | vi=nội tạng
+吊 to hang | id=menggantung | vi=treo
+胃 stomach | id=lambung | vi=dạ dày
+定 sure; fixed | id=pasti; tetap | vi=chắc chắn; cố định
+詢 to inquire | id=menanyakan | vi=hỏi
+悔 to regret | id=menyesal | vi=hối hận
+杯 cup; glass | id=cangkir; gelas | vi=cốc; ly
+職 job; duty | id=jabatan; tugas | vi=chức vụ
+業 business; trade | id=usaha; profesi | vi=nghề; nghiệp
+貨 goods | id=barang | vi=hàng hóa
+拿 to take; hold | id=mengambil; memegang | vi=cầm; lấy
+牌 sign; plate | id=papan; pelat | vi=bảng; biển
+白 white | id=putih | vi=trắng
+髮 hair | id=rambut | vi=tóc
+複 complex; again | id=rumit; ulang | vi=phức; lặp lại
+雜 mixed | id=campur | vi=tạp; lẫn lộn
+禮 gift; ceremony | id=hadiah; upacara | vi=quà; lễ
+整 whole | id=seluruh | vi=cả; toàn bộ
+偉 great | id=agung | vi=vĩ đại
+直 straight; keep on | id=lurus; terus | vi=thẳng; cứ
+越 more and more; cross | id=makin; melintasi | vi=càng; vượt
+常 often; usual | id=sering; biasa | vi=thường
+第 (ordinal prefix) -th | id=(awalan urutan) ke- | vi=thứ (số thứ tự)
+推 to push; recommend | id=mendorong; merekomendasikan | vi=đẩy; giới thiệu
+薦 to recommend | id=merekomendasikan | vi=tiến cử
+容 to hold; appearance | id=memuat; rupa | vi=chứa; dung mạo
+穿 to wear; put on | id=memakai (baju) | vi=mặc
+趣 interest; fun | id=minat; seru | vi=thú vị
+見 to see; meet | id=melihat; bertemu | vi=thấy; gặp
+空 empty; free time | id=kosong; waktu luang | vi=trống; rảnh
+影 shadow; film | id=bayangan; film | vi=bóng; phim
+六 six | id=enam | vi=sáu
+七 seven | id=tujuh | vi=bảy
+吧 (suggestion particle) let's | id=(partikel ajakan) yuk | vi=(trợ từ đề nghị) nhé
+如 if; like | id=jika; seperti | vi=nếu; như
+果 fruit; result | id=buah; hasil | vi=quả; kết quả
+係 to relate; connection | id=berhubungan | vi=liên quan
+廳 hall; room | id=aula; ruang | vi=sảnh; phòng
+平 flat; ordinary | id=datar; biasa | vi=phẳng; bình thường
+喜 to like; happy | id=suka; gembira | vi=thích; vui
+歡 joyful | id=gembira | vi=vui mừng
+願 to wish; be willing | id=berharap; bersedia | vi=mong; bằng lòng
+女 woman; female | id=perempuan | vi=nữ
+嗨 hi | id=hai | vi=chào
+近 near; recent | id=dekat; baru-baru ini | vi=gần; gần đây
+呢 (question particle) and you? | id=(partikel tanya) kalau kamu? | vi=(trợ từ hỏi) còn bạn?
+玩 to play; have fun | id=bermain | vi=chơi
+忙 busy | id=sibuk | vi=bận
+順 smooth; along | id=lancar; mengikuti | vi=thuận; suôn sẻ
+利 benefit; interest | id=manfaat; bunga | vi=lợi; lãi
+宿 to stay overnight | id=menginap | vi=ở trọ
+舍 house; dorm | id=rumah; asrama | vi=nhà; ký túc xá
+消 to vanish; news | id=hilang; kabar | vi=tiêu tan; tin tức
+別 other; don't | id=lain; jangan | vi=khác; đừng
+客 guest; customer | id=tamu; pelanggan | vi=khách
+祝 to wish | id=mendoakan; mengucapkan | vi=chúc
+秋 autumn | id=musim gugur | vi=mùa thu
+節 festival; holiday | id=festival; hari raya | vi=lễ; tết
+蛋 egg | id=telur | vi=trứng
+糕 cake | id=kue | vi=bánh
+康 healthy | id=sehat | vi=khỏe mạnh
+擔 to carry; worry | id=memikul; khawatir | vi=gánh; lo
+努 to exert | id=berusaha | vi=gắng
+力 strength; effort | id=tenaga; usaha | vi=sức; lực
+油 oil; keep going! | id=minyak; semangat! | vi=dầu; cố lên!
+腦 brain | id=otak | vi=não
+連 to connect; even | id=menyambung; bahkan | vi=nối; ngay cả
+線 line; thread | id=garis; benang | vi=đường; sợi chỉ
+陽 sun; sunshine | id=matahari | vi=mặt trời
+鏡 mirror; glasses | id=cermin; kacamata | vi=gương; kính
+顏 face; color | id=wajah; warna | vi=mặt; màu
+聽 to listen; hear | id=mendengar | vi=nghe
+倍 times; -fold | id=kali lipat | vi=lần; gấp
+聰 clever | id=pintar | vi=thông minh
+煮 to cook; boil | id=memasak; merebus | vi=nấu; luộc
+級 level; grade | id=tingkat; kelas | vi=cấp; hạng
+洗 to wash | id=mencuci | vi=rửa; giặt
+精 essence; refined | id=sari; halus | vi=tinh; tinh chất
+廣 wide; broad | id=luas | vi=rộng
+爆 to burst; pop | id=meledak | vi=nổ
+米 rice; meter | id=beras; meter | vi=gạo; mét
+練 to practise | id=berlatih | vi=luyện
+習 to practise; habit | id=berlatih; kebiasaan | vi=tập; thói quen
+約 to make a date; about | id=membuat janji; kira-kira | vi=hẹn; khoảng
+猜 to guess | id=menebak | vi=đoán
+拳 fist | id=kepalan | vi=nắm đấm
+傳 to pass; send | id=mengoper; mengirim | vi=truyền; gửi
+訊 message | id=pesan | vi=tin nhắn
+喔 oh | id=oh | vi=ồ
+讀 to read | id=membaca | vi=đọc
+部 part; section | id=bagian | vi=phần; bộ
+刪 to delete | id=menghapus | vi=xóa
+她 she; her | id=dia (perempuan) | vi=cô ấy
+才 only then; just | id=baru (saja); barulah | vi=mới; vừa
+研 to research | id=meneliti | vi=nghiên cứu
+究 to investigate | id=menyelidiki | vi=tìm hiểu
+反 reverse; upside down | id=terbalik | vi=ngược
+恐 to fear | id=takut | vi=sợ
+怖 terrible | id=mengerikan | vi=khủng khiếp
+聲 sound; voice | id=suara | vi=tiếng; âm thanh
+鞋 shoe | id=sepatu | vi=giày
+漢 Han; man | id=Han; pria | vi=Hán; người đàn ông
+堡 fort; burger | id=benteng; burger | vi=pháo đài; bánh mì kẹp
+防 to prevent | id=mencegah | vi=phòng
+劑 dose; agent | id=dosis; zat | vi=liều; chất
+熬 to boil; stay up | id=merebus; begadang | vi=ninh; thức khuya
+劇 drama; play | id=drama | vi=kịch; phim bộ
+型 type; style | id=tipe; gaya | vi=kiểu; dạng
+勇 brave | id=berani | vi=dũng cảm
+欠 to owe | id=berutang | vi=nợ
+群 group; crowd | id=kelompok; kerumunan | vi=nhóm; đám đông
+澡 bath | id=mandi | vi=tắm
+決 to decide | id=memutuskan | vi=quyết định
+隨 to follow; any | id=mengikuti; sembarang | vi=theo; tùy
+滿 full; satisfied | id=penuh; puas | vi=đầy; hài lòng
+廁 toilet | id=toilet | vi=nhà vệ sinh
+蠟 wax | id=lilin (bahan) | vi=sáp
+燭 candle | id=lilin | vi=nến
+備 to prepare | id=menyiapkan | vi=chuẩn bị
+驚 to surprise | id=terkejut | vi=ngạc nhiên
+壽 long life; birthday | id=umur panjang; ulang tahun | vi=thọ; sinh nhật
+親 relative; dear | id=kerabat; tersayang | vi=người thân; thân
+戚 relative | id=kerabat | vi=họ hàng
+烤 to roast; grill | id=memanggang | vi=nướng
+煙 smoke | id=asap | vi=khói
+擋 to block | id=menghalangi | vi=chắn
+至 to reach; at least | id=sampai; setidaknya | vi=đến; ít nhất
+甩 to throw; dump | id=melempar; memutuskan (pacar) | vi=quăng; đá (người yêu)
+離 to leave | id=meninggalkan | vi=rời
+考 to take a test | id=ujian | vi=thi
+試 to try; exam | id=mencoba; ujian | vi=thử; kỳ thi
+失 to lose | id=kehilangan | vi=mất
+敗 to fail | id=gagal | vi=thất bại
+故 old; story | id=lama; cerita | vi=cũ; câu chuyện
+笨 stupid; clumsy | id=bodoh; kikuk | vi=ngốc; vụng
+罵 to scold | id=memarahi; memaki | vi=mắng; chửi
+瘦 thin | id=kurus | vi=gầy
+浪 wave; waste | id=ombak; mubazir | vi=sóng; lãng phí
+吹 to blow | id=meniup | vi=thổi
+傘 umbrella | id=payung | vi=ô; dù
+腳 foot | id=kaki | vi=chân
+冒 to emit; risk | id=mengeluarkan; mengambil risiko | vi=bốc lên; liều
+色 color | id=warna | vi=màu
+熱 hot | id=panas | vi=nóng
+著 (ongoing action) | id=(tindakan berlangsung) | vi=(hành động đang diễn ra)
+誠 sincere | id=tulus | vi=thành thật
+實 real; honest | id=nyata; jujur | vi=thật; thật thà
+惜 to cherish | id=menghargai | vi=trân trọng
+技 skill | id=keahlian | vi=kỹ năng
+虧 loss | id=rugi | vi=lỗ; thiệt
+占 to occupy; take | id=menempati; mengambil | vi=chiếm
+牙 tooth | id=gigi | vi=răng
+書 book | id=buku | vi=sách
+校 school | id=sekolah | vi=trường
+功 achievement; work | id=prestasi; pekerjaan | vi=công; bài
+課 class; lesson | id=pelajaran; kelas | vi=bài học; tiết học
+青 green; young | id=hijau; muda | vi=xanh; trẻ
+汁 juice | id=jus | vi=nước ép
+園 garden; park | id=taman | vi=vườn; công viên
+享 to enjoy; share | id=menikmati; berbagi | vi=hưởng; chia sẻ
+具 tool | id=alat | vi=dụng cụ
+跌 to fall; drop | id=jatuh; turun | vi=ngã; giảm
+倒 to fall over | id=roboh; jatuh | vi=đổ; ngã
+座 seat; socket | id=tempat duduk; stopkontak | vi=chỗ ngồi; ổ cắm
+棒 great; stick | id=hebat; tongkat | vi=giỏi; cây gậy
+該 should | id=seharusnya | vi=nên
+餵 to feed | id=memberi makan | vi=cho ăn
+村 village | id=desa | vi=làng
+褲 pants | id=celana | vi=quần
+危 danger | id=bahaya | vi=nguy
+險 risky | id=berisiko | vi=hiểm
+毒 poison | id=racun | vi=độc
+輩 generation; lifetime | id=generasi; seumur hidup | vi=thế hệ; đời
+噴 to spray; sneeze | id=menyemprot; bersin | vi=phun; hắt hơi
+嚏 sneeze | id=bersin | vi=hắt xì
+鍋 pot; wok | id=panci; wajan | vi=nồi; chảo
+薑 ginger | id=jahe | vi=gừng
+肝 liver | id=hati (organ) | vi=gan
+養 to raise; nourish | id=memelihara; menyehatkan | vi=nuôi; bồi bổ
+相 each other | id=saling | vi=nhau; lẫn nhau
+信 to believe; letter | id=percaya; surat | vi=tin; thư
+瓜 melon | id=melon | vi=dưa
+法 law; method | id=hukum; cara | vi=luật; cách
+補 to mend; nourish | id=menambal; menyehatkan | vi=vá; bổ
+婚 marriage | id=pernikahan | vi=hôn nhân
+陪 to accompany | id=menemani | vi=đi cùng
+象 elephant; image | id=gajah; gambaran | vi=voi; hình ảnh
+抱 to hug; hold | id=memeluk; menggendong | vi=ôm; bế
+曾 great- (grand) | id=buyut | vi=cố; chắt
+孫 grandchild | id=cucu | vi=cháu
+藍 blue | id=biru | vi=xanh lam
+孩 child | id=anak | vi=trẻ con
+牠 it (animal) | id=ia (hewan) | vi=nó (con vật)
+龍 dragon | id=naga | vi=rồng
+爸 dad | id=ayah | vi=bố
+半 half | id=setengah | vi=nửa
+兒 son; child | id=anak laki-laki; anak | vi=con trai; con
+談 to talk | id=berbicara | vi=nói chuyện
+判 to judge | id=menilai | vi=phán; xét
+顆 (measure: small round things) | id=(bilangan: benda kecil bulat) | vi=(lượng từ: vật nhỏ tròn)
+糖 sugar; candy | id=gula; permen | vi=đường; kẹo
+淇 (in "ice cream") | id=(dalam "es krim") | vi=(trong "kem")
+淋 to pour; (in "ice cream") | id=menyiram; (dalam "es krim") | vi=tưới; (trong "kem")
+死 to die; extremely | id=mati; sangat | vi=chết; cực kỳ
+規 rule | id=aturan | vi=quy tắc
+訂 to set; book | id=menetapkan; memesan | vi=đặt; định
+知 to know | id=tahu | vi=biết
+樹 tree | id=pohon | vi=cây
+賣 to sell | id=menjual | vi=bán
+背 back | id=punggung | vi=lưng
+聖 holy; saint | id=suci; santo | vi=thánh
+誕 birth | id=kelahiran | vi=sinh ra
+講 to speak; tell | id=berbicara; bercerita | vi=nói; kể
+怪 strange; monster | id=aneh; monster | vi=lạ; quái vật
+終 end; finally | id=akhir; akhirnya | vi=kết thúc; cuối cùng
+於 at; in | id=di; pada | vi=ở; tại
+派 to send; party | id=mengutus; pesta | vi=phái; tiệc
+借 to borrow; lend | id=meminjam; meminjamkan | vi=mượn; cho mượn
+千 thousand | id=ribu | vi=nghìn
+之 of | id=dari; milik | vi=của
+貸 to loan | id=pinjaman | vi=vay
+繳 to pay (a bill) | id=membayar (tagihan) | vi=đóng (tiền)
+支 (measure: phones, stocks) | id=(bilangan: HP, saham) | vi=(lượng từ: điện thoại, cổ phiếu)
+投 to throw; invest | id=melempar; berinvestasi | vi=ném; đầu tư
+股 share; stock | id=saham | vi=cổ phần
+票 ticket | id=tiket | vi=vé
+券 ticket; voucher | id=tiket; voucher | vi=vé; phiếu
+漲 to rise | id=naik | vi=tăng
+風 wind | id=angin | vi=gió
+基 base | id=dasar | vi=nền
+特 special | id=khusus | vi=đặc biệt
+價 price | id=harga | vi=giá
+化 to change | id=berubah | vi=hóa; thay đổi
+詐 to cheat | id=menipu | vi=lừa gạt
+陌 strange; unfamiliar | id=asing | vi=lạ
+賺 to earn | id=mendapat (uang) | vi=kiếm (tiền)
+易 easy; trade | id=mudah; dagang | vi=dễ; giao dịch
+情 feeling | id=perasaan | vi=tình cảm
+念 to think of; remember | id=mengingat | vi=nhớ
+夠 enough | id=cukup | vi=đủ
+繼 to continue | id=melanjutkan | vi=tiếp
+本 root; principal | id=akar; modal | vi=gốc; vốn
+擁 to embrace | id=memeluk | vi=ôm
+四 four | id=empat | vi=bốn
+戀 love | id=cinta | vi=yêu đương
+秒 second (time) | id=detik | vi=giây
+摩 to rub | id=menggosok | vi=xoa
+椅 chair | id=kursi | vi=ghế
+進 to enter | id=masuk | vi=vào; tiến
+光 light; all gone | id=cahaya; habis | vi=ánh sáng; hết sạch
+綠 green | id=hijau | vi=xanh lá
+賠 to lose money | id=rugi (uang) | vi=lỗ (tiền)
+籃 basket | id=keranjang | vi=giỏ
+姨 aunt | id=bibi | vi=dì
+球 ball | id=bola | vi=quả bóng
+圈 circle | id=lingkaran | vi=vòng
+醒 awake | id=bangun; sadar | vi=tỉnh; thức
+希 to hope | id=berharap | vi=hy vọng
+望 to hope; look | id=berharap; memandang | vi=mong; nhìn
+喉 throat | id=tenggorokan | vi=họng
+嚨 throat | id=tenggorokan | vi=cổ họng
+流 to flow | id=mengalir | vi=chảy
+鼻 nose | id=hidung | vi=mũi
+暈 dizzy | id=pusing | vi=chóng mặt
+昨 yesterday | id=kemarin | vi=hôm qua
+割 to cut | id=memotong | vi=cắt
+科 department; subject | id=poli; mata pelajaran | vi=khoa; môn
+預 in advance | id=di muka | vi=trước
+齒 tooth | id=gigi | vi=răng
+舒 comfortable | id=nyaman | vi=thoải mái
+啊 ah | id=ah | vi=a
+需 to need | id=membutuhkan | vi=cần
+血 blood | id=darah | vi=máu
+診 to examine | id=memeriksa | vi=khám
+斷 to break; decide | id=memutus; memutuskan | vi=đứt; quyết đoán
+處 to handle; place | id=menangani; tempat | vi=xử lý; nơi
+箋 note; slip | id=catatan; lembar | vi=giấy; phiếu
+昏 to faint; dusk | id=pingsan; senja | vi=ngất; hoàng hôn
+吸 to breathe in | id=menghirup | vi=hít
+困 difficult; sleepy | id=sulit; mengantuk | vi=khó; buồn ngủ
+撞 to hit; crash | id=menabrak | vi=đâm; va
+症 illness; symptom | id=penyakit; gejala | vi=chứng bệnh
+狀 condition; shape | id=keadaan; bentuk | vi=tình trạng; hình dạng
+剩 to be left over | id=tersisa | vi=còn lại
+塞 to block; stuffed | id=menyumbat; tersumbat | vi=tắc; nghẹt
+總 always; total | id=selalu; total | vi=luôn; tổng
+音 sound | id=suara; bunyi | vi=âm thanh
+播 to broadcast | id=menyiarkan | vi=phát sóng
+主 main; host | id=utama; tuan rumah | vi=chủ; chính
+持 to hold | id=memegang | vi=cầm; giữ
+世 world; life | id=dunia; hidup | vi=đời; thế giới
+界 boundary; world | id=batas; dunia | vi=giới; thế giới
+搶 to grab | id=merebut | vi=giành
+婦 woman | id=wanita | vi=phụ nữ
+黑 black | id=hitam | vi=đen
+懂 to understand | id=mengerti | vi=hiểu
+配 to go with; match | id=mencocokkan; menemani | vi=phối; ăn kèm
+條 (measure: long things) | id=(bilangan: benda panjang) | vi=(lượng từ: vật dài)
+改 to change | id=mengubah | vi=sửa; đổi
+煩 annoyed; annoying | id=kesal; menyebalkan | vi=phiền
+討 to ask for; (in "hate") | id=meminta; (dalam "benci") | vi=đòi; (trong "ghét")
+厭 to dislike | id=tidak suka | vi=chán ghét
+位 seat; place | id=tempat duduk; tempat | vi=chỗ; vị trí
+濕 wet; humid | id=basah; lembap | vi=ướt; ẩm
+務 affair; service | id=urusan; layanan | vi=việc; dịch vụ
+傻 silly; dumbfounded | id=konyol; melongo | vi=ngốc; ngớ người
+靠 to lean on; damn (slang) | id=bersandar; sial (slang) | vi=dựa; chết tiệt (tiếng lóng)
+鑰 key | id=kunci | vi=chìa
+匙 key; spoon | id=kunci; sendok | vi=khóa; thìa
+糟 bad; messy | id=buruk; berantakan | vi=tệ; rối
+鬼 ghost | id=hantu | vi=ma
+屁 fart; nonsense | id=kentut; omong kosong | vi=rắm; vớ vẩn
+啦 (casual particle) | id=(partikel santai) | vi=(trợ từ thân mật)
+痴 foolish | id=bodoh | vi=ngốc
+耶 (emphatic particle) | id=(partikel penegas) | vi=(trợ từ nhấn mạnh)
+閉 to close | id=menutup | vi=đóng; nhắm
+滾 to roll; get lost | id=berguling; pergi sana | vi=lăn; cút
+誰 who | id=siapa | vi=ai
+髒 dirty | id=kotor | vi=bẩn
+貌 appearance; manner | id=rupa; sikap | vi=dung mạo; thái độ
+深 deep | id=dalam | vi=sâu
+歉 apology | id=permintaan maaf | vi=xin lỗi
+旁 side; next to | id=samping | vi=bên cạnh
+穩 stable | id=stabil | vi=ổn định
+靈 spirit | id=roh; jiwa | vi=linh; tâm hồn
+魂 soul | id=jiwa | vi=hồn
+簡 simple | id=sederhana | vi=đơn giản
+颱 typhoon | id=topan | vi=bão
+櫃 cabinet; wardrobe | id=lemari | vi=tủ
+惑 confused | id=bingung | vi=bối rối
+夏 summer | id=musim panas | vi=mùa hè
+煎 to fry | id=menggoreng | vi=rán; chiên
+蚊 mosquito | id=nyamuk | vi=muỗi
+詩 poem | id=puisi | vi=thơ
+輪 wheel; turn | id=roda; giliran | vi=bánh xe; lượt
+戳 to poke | id=menusuk | vi=chọc
+耳 ear | id=telinga | vi=tai
+毛 hair; fur | id=bulu; rambut | vi=lông; tóc
+巾 towel; cloth | id=handuk; kain | vi=khăn
+柔 soft; gentle | id=lembut | vi=mềm mại
+哎 oh (sigh) | id=aduh (desah) | vi=ôi
+呀 ah; oh | id=ah; oh | vi=à; ơ
+應 to answer; should | id=menjawab; seharusnya | vi=đáp; nên
+宇 universe | id=alam semesta | vi=vũ trụ
+宙 universe | id=alam semesta | vi=vũ trụ
+院 courtyard; institution | id=halaman; lembaga | vi=sân; viện
+薯 potato | id=kentang | vi=khoai
+根 root; (measure: sticks) | id=akar; (bilangan: batang) | vi=rễ; (lượng từ: que, cọng)
+而 and; but | id=dan; tetapi | vi=mà; và
+充 to fill; add | id=mengisi; menambah | vi=nạp; bổ sung
+夭 to die young | id=mati muda | vi=chết yểu
+訝 surprised | id=terkejut | vi=kinh ngạc
+步 step | id=langkah | vi=bước
+棄 to abandon; throw away | id=meninggalkan; membuang | vi=bỏ; vứt
+堅 firm; strong | id=teguh; kuat | vi=vững; kiên
+但 but | id=tetapi | vi=nhưng
+犯 to commit (an error) | id=melakukan (kesalahan) | vi=phạm
+誤 mistake; error | id=kesalahan | vi=lỗi; sai
+強 strong | id=kuat | vi=mạnh
+值 to be worth; value | id=bernilai; nilai | vi=đáng; giá trị
+活 to live; alive | id=hidup | vi=sống
+辛 hard; bitter | id=berat; pahit | vi=vất vả; cay đắng
+驗 to check; test | id=memeriksa; menguji | vi=kiểm nghiệm
+幕 screen; curtain | id=layar; tirai | vi=màn hình; màn
+語 language; words | id=bahasa; kata-kata | vi=ngôn ngữ; lời
+言 speech; words | id=ucapan; kata-kata | vi=lời nói
+棉 cotton | id=kapas | vi=bông
+目 eye; item | id=mata; butir | vi=mắt; mục
+計 to count; plan | id=menghitung; rencana | vi=tính; kế
+畫 to draw; picture; plan | id=menggambar; gambar; rencana | vi=vẽ; tranh; kế hoạch
+拚 to go all out | id=berusaha mati-matian | vi=liều; dốc sức
+懶 lazy | id=malas | vi=lười
+商 business; trade | id=bisnis; dagang | vi=buôn bán
+肌 muscle | id=otot | vi=cơ
+爬 to climb; crawl | id=memanjat; merangkak | vi=leo; bò
+樓 floor; building | id=lantai; gedung | vi=tầng; tòa nhà
+梯 stairs; ladder | id=tangga | vi=cầu thang; thang
+英 hero; England | id=pahlawan; Inggris | vi=anh hùng; Anh
+雄 male; heroic | id=jantan; gagah | vi=hùng; nam
+獎 prize; reward | id=hadiah | vi=giải thưởng
+勵 to encourage | id=menyemangati | vi=khích lệ
+汗 sweat | id=keringat | vi=mồ hôi
+鹹 salty | id=asin | vi=mặn
+腰 waist; lower back | id=pinggang | vi=eo; thắt lưng
+族 group; tribe | id=kelompok; suku | vi=nhóm; tộc
+調 tone; tune | id=nada; irama | vi=giọng; điệu
+餃 dumpling | id=pangsit | vi=sủi cảo
+筆 pen; stroke | id=pena; goresan | vi=bút; nét
+耐 to endure | id=tahan | vi=chịu đựng
+魚 fish | id=ikan | vi=cá
+蝦 shrimp | id=udang | vi=tôm
+剝 to peel | id=mengupas | vi=bóc; lột
+殼 shell | id=kulit; cangkang | vi=vỏ
+盒 box | id=kotak | vi=hộp
+麗 beautiful | id=indah | vi=đẹp
+番 foreign; (in "tomato") | id=asing; (dalam "tomat") | vi=ngoại; (trong "cà chua")
+茄 eggplant; (in "tomato") | id=terung; (dalam "tomat") | vi=cà
+洋 ocean; foreign | id=samudra; asing | vi=đại dương; tây
+蔥 green onion | id=daun bawang | vi=hành lá
+炒 to stir-fry | id=menumis | vi=xào
+蒜 garlic | id=bawang putih | vi=tỏi
+蘿 (in "radish, carrot") | id=(dalam "lobak, wortel") | vi=(trong "củ cải, cà rốt")
+蔔 (in "radish, carrot") | id=(dalam "lobak, wortel") | vi=(trong "củ cải, cà rốt")
+芒 (in "mango") | id=(dalam "mangga") | vi=(trong "xoài")
+甜 sweet | id=manis | vi=ngọt
+串 bunch; string | id=rangkaian; tusuk | vi=chuỗi; xâu
+香 fragrant | id=harum | vi=thơm
+蕉 banana | id=pisang | vi=chuối
+蘋 (in "apple") | id=(dalam "apel") | vi=(trong "táo")
+鳳 phoenix; (in "pineapple") | id=burung hong; (dalam "nanas") | vi=phượng; (trong "dứa")
+梨 pear | id=pir | vi=lê
+芭 (in "guava") | id=(dalam "jambu biji") | vi=(trong "ổi")
+梅 plum | id=prem | vi=mận; mơ
+粉 powder | id=bubuk | vi=bột
+葡 (in "grape") | id=(dalam "anggur") | vi=(trong "nho")
+萄 (in "grape") | id=(dalam "anggur") | vi=(trong "nho")
+餅 cake; biscuit | id=kue; biskuit | vi=bánh
+巧 clever; (in "chocolate") | id=pandai; (dalam "cokelat") | vi=khéo; (trong "sô-cô-la")
+克 gram; (in "chocolate") | id=gram; (dalam "cokelat") | vi=gam; (trong "sô-cô-la")
+凍 to freeze | id=membekukan | vi=đông lạnh
+酥 crispy pastry | id=kue renyah | vi=bánh giòn
+伴 companion | id=teman | vi=bạn đồng hành
+秤 scale; to weigh | id=timbangan; menimbang | vi=cái cân; cân
+統 to unite; system | id=menyatukan; sistem | vi=thống nhất; hệ thống
+素 vegetarian; plain | id=vegetarian; polos | vi=chay; mộc
+滷 to braise in soy sauce | id=semur kecap | vi=kho; om
+微 slight; tiny | id=sedikit; kecil | vi=hơi; nhỏ
+穆 solemn; (in "Muslim") | id=khidmat; (dalam "Muslim") | vi=trang nghiêm; (trong "Hồi giáo")
+斯 (used in foreign names) | id=(dipakai untuk nama asing) | vi=(dùng trong tên nước ngoài)
+林 forest | id=hutan | vi=rừng
+附 near; attached | id=dekat; terlampir | vi=gần; kèm theo
+蔬 vegetable | id=sayuran | vi=rau
+草 grass | id=rumput | vi=cỏ
+份 portion; share | id=porsi; bagian | vi=phần
+味 taste; smell | id=rasa; bau | vi=vị; mùi
+腿 leg; thigh | id=kaki; paha | vi=đùi; chân
+刺 thorn; fish bone | id=duri | vi=gai; xương cá
+男 man; male | id=laki-laki | vi=nam
+雙 pair; double | id=pasang; ganda | vi=đôi
+腸 intestine; sausage | id=usus; sosis | vi=ruột; xúc xích
+種 kind; type; to plant | id=jenis; menanam | vi=loại; trồng
+醬 sauce | id=saus | vi=nước sốt; tương
+藏 to hide | id=menyembunyikan | vi=giấu
+冬 winter | id=musim dingin | vi=mùa đông
+眠 to sleep | id=tidur | vi=ngủ
+椰 coconut; (in "broccoli") | id=kelapa; (dalam "brokoli") | vi=dừa; (trong "bông cải")
+季 season | id=musim | vi=mùa
+榴 (in "durian") | id=(dalam "durian") | vi=(trong "sầu riêng")
+槤 (in "durian") | id=(dalam "durian") | vi=(trong "sầu riêng")
+削 to peel; pare | id=mengupas | vi=gọt
+核 core; pit | id=biji; inti | vi=hạt; lõi
+碎 broken; crumbs | id=remuk; remah | vi=vụn
+芋 taro; (in "potato chips") | id=talas; (dalam "keripik kentang") | vi=khoai môn; (trong "khoai tây chiên")
+哥 older brother | id=kakak laki-laki | vi=anh trai
+殺 to kill; (in "haggle") | id=membunuh; (dalam "menawar") | vi=giết; (trong "mặc cả")
+卦 gossip; trigram | id=gosip | vi=chuyện phiếm; quẻ
+山 mountain | id=gunung | vi=núi
+桌 table | id=meja | vi=bàn
+態 attitude; state | id=sikap; keadaan | vi=thái độ; trạng thái
+衡 balance | id=keseimbangan | vi=cân bằng
+搖 to shake | id=mengocok | vi=lắc
+解 to untie; understand | id=membuka; memahami | vi=cởi; hiểu
+肺 lung | id=paru-paru | vi=phổi
+正 straight; correct; regular | id=lurus; benar; biasa | vi=thẳng; đúng; bình thường

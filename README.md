@@ -1,4 +1,4 @@
-# 華語句子讀寫練習 Chinese Sentence Reader
+# 每日華語 Daily Dose of Mandarin
 
 這是一個靜態網頁工具，用主題句子教英語母語者讀寫中文。句子先依 TBCL 等級排序，同一級內再依動詞、名詞、形容詞排序。可以匯出 A4 直式 PDF 練習頁，有單字練習和抄寫句子兩種模式。
 
@@ -10,10 +10,32 @@
   - `kai.woff2`：網頁顯示用的全字庫正楷體子集
   - `kai.ttf`、`sans-r.ttf`、`sans-b.ttf`：PDF 匯出用的字型子集
 - `tools/`：用來重新產生 `data.json` 的腳本與原始資料
-  - `sentences.txt`：句庫。格式是「詞/詞性 詞 … | English」，`詞{拼音}` 可以強制指定讀音
-  - `gloss.txt`：每個字的英文解釋
+  - `sentences.txt`：句庫。格式是「詞/詞性 詞 … | English | id=印尼文 | vi=越南文」，後兩欄可省略。`詞{拼音}` 可以強制指定讀音
+  - `gloss.txt`：每個字的英文解釋，格式「字 English | id=印尼文 | vi=越南文」，後兩欄可省略
+  - 填了 id= 或 vi= 之後重跑 process.py，匯出頁的「Translation line」選單就會開放該語言，第二語言印在英文的上一行
+  - `subtopics.txt`：子題名稱的印尼文、越南文，格式「子題 | 印尼文 | 越南文」。新增子題時這裡也要補，不然 process.py 會印出 MISSING SUBTOPIC TRANSLATION
+- 網站語言（右上角選單：English / Bahasa Indonesia / Tiếng Việt / 中文）
+  - 介面文字都在 `site/index.html` 的 `I18N` 表裡（en / id / vi / zh 四組）
+  - 選印尼文或越南文時，整個網站的介面、卡片翻譯、子題名稱和 PDF 標籤都換成該語言；某句還沒有 id= / vi= 翻譯時自動顯示英文
+  - 只有 PDF 匯出是雙語：該語言印在英文的上一行（有翻譯才會自動開啟）
+  - PDF 上的 QR code 會帶 `?l=id` 或 `?l=vi`，第一次掃碼的人直接看到該語言
+  - 目前 990 句和 982 個字義都已有印尼文、越南文（AI 翻譯，尚未人工校對）
+- 每日激勵（Daily motivation）：不管使用者選了哪些興趣，滑卡大約 5% 會是激勵句；選了這個興趣則更多
   - `lex.py`：把 TBCL 詞表和漢字表轉成 `lex.json`
   - `process.py`：比對句庫，輸出 `data.json`
+
+## 配圖
+
+- 暫用配圖：`site/images/placeholders.json`，所有句子的向量圖放在同一個檔案（由 `tools/gen_images.py` 產生）。
+- 正式配圖：把 `句子ID.webp`（或 .jpg / .png / .svg）放進 `site/images/`，再在 `site/images/index.json` 加上 `"句子ID": "webp"`。有正式圖的句子會自動蓋過暫用圖。
+
+## 讀音與 QR code
+
+- 每句都有固定的 ID（`data.json` 裡的 `id`），由句子內容產生，新增其他句子不會改變既有的 ID。
+- 練習頁上的 QR code 連到 `網址/#say-ID`，打開後會念出那一句。
+- 播放順序：先找 `site/audio/ID.mp3`，沒有才用瀏覽器內建的 AI 語音。
+- 要加音檔（AI 生成或真人錄音）：把 `ID.mp3` 放進 `site/audio/`，再把 ID 加進 `site/audio/index.json`（JSON 陣列，例如 `["5qoi6k","mdd1bc"]`）。QR code 不用重印。
+- 匯出頁可以設定 QR code 指向的網址；部署在 Cloudflare 上時預設就是網站本身的網址。
 
 ## 部署到 Cloudflare Pages
 

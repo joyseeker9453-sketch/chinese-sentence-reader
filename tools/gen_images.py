@@ -2,13 +2,20 @@
 import json, os, random
 
 D = json.load(open('data.json', encoding='utf-8'))
-OUT = '../site/images'  # run inside tools/ after process.py
+OUT = '../site/images'
 os.makedirs(OUT, exist_ok=True)
 
 K = '#1b1a19'  # outline ink
 def g(body): return body  # icons are drawn in a 100x100 box
 
 ICONS = {
+ 'fish': g(f'<path d="M14 50c14-20 44-24 62 0-18 24-48 20-62 0z" fill="#5bb4f0" stroke="{K}" stroke-width="3" stroke-linejoin="round"/><path d="M76 50l14-14v28z" fill="#5bb4f0" stroke="{K}" stroke-width="3" stroke-linejoin="round"/><circle cx="30" cy="46" r="4" fill="{K}"/>'),
+ 'fruit': g(f'<circle cx="50" cy="56" r="28" fill="#e53935" stroke="{K}" stroke-width="3"/><path d="M50 30c0-8 4-14 10-16" stroke="{K}" stroke-width="3" fill="none"/><path d="M52 24c8-8 20-6 22 0-8 6-16 6-22 0z" fill="#7bc67e" stroke="{K}" stroke-width="3"/>'),
+ 'cookie': g(f'<circle cx="50" cy="50" r="32" fill="#d9a066" stroke="{K}" stroke-width="3"/><circle cx="38" cy="40" r="5" fill="#5a3a22"/><circle cx="60" cy="36" r="4" fill="#5a3a22"/><circle cx="58" cy="60" r="5" fill="#5a3a22"/><circle cx="38" cy="62" r="4" fill="#5a3a22"/>'),
+ 'veg': g(f'<path d="M50 88L30 38h40z" fill="#f28c28" stroke="{K}" stroke-width="3" stroke-linejoin="round"/><path d="M50 38c-6-12-14-18-22-18M50 38c0-12 0-20 0-26M50 38c6-12 14-18 22-18" stroke="#4caf7d" stroke-width="5" fill="none" stroke-linecap="round"/>'),
+ 'star': g(f'<path d="M50 12l11 24 26 3-19 18 5 26-23-13-23 13 5-26-19-18 26-3z" fill="#f5c542" stroke="{K}" stroke-width="3" stroke-linejoin="round"/>'),
+ 'mountain': g(f'<path d="M6 84l30-48 16 22 12-16 30 42z" fill="#8fb98a" stroke="{K}" stroke-width="3" stroke-linejoin="round"/><path d="M36 36l8 13-8-4-8 4z" fill="#fff" stroke="{K}" stroke-width="2"/><path d="M64 42V14l16 7-16 7" fill="#e4572e" stroke="{K}" stroke-width="3" stroke-linejoin="round"/>'),
+ 'book': g(f'<path d="M50 28c-10-8-24-10-38-8v56c14-2 28 0 38 8 10-8 24-10 38-8V20c-14-2-28 0-38 8z" fill="#fff" stroke="{K}" stroke-width="3" stroke-linejoin="round"/><path d="M50 28v56" stroke="{K}" stroke-width="3"/><path d="M22 36h18M22 46h18M60 36h18M60 46h18" stroke="#5b8def" stroke-width="3"/>'),
  'bill': g(f'<rect x="10" y="28" width="80" height="44" rx="6" fill="#7bc67e" stroke="{K}" stroke-width="3"/><circle cx="50" cy="50" r="12" fill="#bfe6c0" stroke="{K}" stroke-width="3"/><text x="50" y="56" font-size="16" text-anchor="middle" font-family="Arial" font-weight="700" fill="{K}">$</text>'),
  'coin': g(f'<circle cx="50" cy="50" r="30" fill="#f5c542" stroke="{K}" stroke-width="3"/><circle cx="50" cy="50" r="21" fill="none" stroke="{K}" stroke-width="2"/><text x="50" y="58" font-size="22" text-anchor="middle" font-family="Arial" font-weight="700" fill="{K}">$</text>'),
  'wallet': g(f'<rect x="14" y="30" width="72" height="48" rx="8" fill="#b9775a" stroke="{K}" stroke-width="3"/><rect x="58" y="44" width="28" height="18" rx="5" fill="#d99a7c" stroke="{K}" stroke-width="3"/><circle cx="68" cy="53" r="3" fill="{K}"/><path d="M22 30l40-12 6 12" fill="#7bc67e" stroke="{K}" stroke-width="3"/>'),
@@ -78,7 +85,7 @@ ICONS = {
  'sofa': g(f'<rect x="14" y="40" width="72" height="30" rx="8" fill="#9c6ade" stroke="{K}" stroke-width="3"/><rect x="8" y="48" width="14" height="28" rx="5" fill="#9c6ade" stroke="{K}" stroke-width="3"/><rect x="78" y="48" width="14" height="28" rx="5" fill="#9c6ade" stroke="{K}" stroke-width="3"/><path d="M20 76v8M80 76v8" stroke="{K}" stroke-width="4"/>'),
 }
 
-KEYS = [  # (substring in sentence tokens, icon) — checked against each word
+KEYS = [('海鮮','fish'), ('魚','fish'), ('蝦','fish'), ('水果','fruit'), ('蘋果','fruit'), ('香蕉','fruit'), ('芒果','fruit'), ('西瓜','fruit'), ('鳳梨','fruit'), ('葡萄','fruit'), ('芭樂','fruit'), ('榴槤','fruit'), ('餅乾','cookie'), ('蛋糕','cookie'), ('點心','cookie'), ('巧克力','cookie'), ('零食','cookie'), ('麵包','cookie'), ('洋芋片','cookie'), ('青菜','veg'), ('蔬菜','veg'), ('高麗菜','veg'), ('紅蘿蔔','veg'), ('洋蔥','veg'), ('番茄','veg'), ('空心菜','veg'), ('花椰菜','veg'), ('苦瓜','veg'), ('蔥','veg'), ('糖','boba'), ('冰塊','boba'), ('少冰','boba'), ('綠茶','boba'), ('奶茶','boba'), ('手搖飲','boba'), ('雞肉','chicken'), ('雞腿','chicken'), ('豬肉','pig'), ('夢想','star'), ('目標','mountain'), ('堅持','mountain'), ('一步','mountain'), ('樓梯','mountain'), ('字幕','book'), ('聲調','book'), ('筆畫','book'), ('語言','book'), ('中文老師','book'), ('健身房','thumbs'), ('運動','thumbs'), ('棉被','bed'), ('床','bed'), ('起床','alarm'), ('薪水','bill'), ('早安','sun'),   # (substring in sentence tokens, icon) — checked against each word
  ('髒話','warn'), ('罵','cry'), ('煩','cry'), ('討厭','cry'), ('塞車','bus'), ('颱風','rain'), ('蚊子','roach'), ('外送','scooter'), ('排隊','person'), ('薯條','dish'), ('耳機','phone'), ('網路','phone'), ('毛巾','shirt'), ('鑰匙','house'), ('機車','scooter'),
  ('比特幣','coin'), ('加密貨幣','coin'), ('狗狗幣','coin'), ('幣','coin'), ('股票','chart'), ('股市','chart'), ('投資','chart'), ('基金','chart'), ('利息','chart'), ('利率','chart'), ('複利','chart'),
  ('分期','calendar'), ('借','bill'), ('欠','bill'), ('還','bill'), ('貸款','bank'), ('詐騙','warn'), ('騙人','warn'), ('紅包','bill'),
@@ -101,12 +108,12 @@ KEYS = [  # (substring in sentence tokens, icon) — checked against each word
  ('喜歡','heart'), ('愛','heart'), ('你好','chat'), ('說','chat'), ('問','chat'), ('中文','chat'), ('高興','smile'), ('笑','smile'), ('開心','smile'), ('快樂','smile'), ('哭','cry'), ('難過','cry'), ('水','water'),
  ('沙發','sofa'), ('老闆','boss'), ('組長','boss'), ('同事','person'), ('朋友','person'), ('室友','person'), ('媽媽','person'), ('弟弟','person'), ('人','person'), ('好吃','thumbs'), ('吃','dish'),
 ]
-SUBDEF = {'匯款':'plane','換錢':'swap','匯率':'chart','ATM 操作':'atm','銀行開戶':'bank','存款與提款':'piggy','打招呼與自我介紹':'chat','買東西':'bag','吃飯點餐':'dish','交通':'bus','租房子與住家':'house',
+SUBDEF = {'肉類和海鮮':'fish','蔬菜':'veg','水果':'fruit','點心餅乾':'cookie','市場買菜':'bag','點餐':'menu','點飲料':'boba','不吃什麼':'warn','肉食主義':'chicken','青菜的敵人':'veg','水果控':'fruit','零食是我的朋友':'cookie','市場阿姨':'bag','點餐困難症':'menu','手搖飲人生':'boba','早安打氣':'sun','努力與堅持':'mountain','跌倒再站起來':'mountain','相信自己':'star','工作加油':'thumbs','學中文加油':'book','早上起不來':'alarm','明天再努力':'bed','運動三分鐘':'thumbs','雞湯喝太多':'dish','為了薪水':'bill','中文好難':'book','匯款':'plane','換錢':'swap','匯率':'chart','ATM 操作':'atm','銀行開戶':'bank','存款與提款':'piggy','打招呼與自我介紹':'chat','買東西':'bag','吃飯點餐':'dish','交通':'bus','租房子與住家':'house',
  '看醫生':'doctor','上下班與打卡':'clock','工作安全':'helmet','機器操作':'gear','品質檢查':'magnify','請假':'calendar','薪水與加班':'bill',
  '借錢與還錢':'bill','利息':'chart','分期付款':'calendar','投資與股票':'chart','加密貨幣':'coin','常見症狀':'thermo','掛號與健保卡':'card','看診':'doctor','藥局拿藥':'pill','急診':'doctor'}
 CATBG = {'日常生活':('#ffe9a8','#fff6d8'), '工廠':('#cfe3f2','#eef6fc'), '金融':('#cdeedd','#ecfaf2'),
- '醫療':('#d9ecf7','#f1f8fd'), '搭訕約會':('#ffd6dc','#fff0f2'), '朋友問候':('#e3dcf7','#f4f1fd'), '阿嬤語錄':('#f7e0c8','#fdf3e8'), '跟小孩說話':('#d8f0c8','#eefae6'), '抱怨':('#e6e1d8','#f5f2ec'), '實用髒話':('#ffd9c2','#fff0e6')}
-FUNDEF = {'日常生活':'smile','工廠':'factory','金融':'coin','醫療':'doctor','搭訕約會':'heart','朋友問候':'chat','阿嬤語錄':'dish','跟小孩說話':'smile','抱怨':'cry','實用髒話':'warn'}
+ '醫療':('#d9ecf7','#f1f8fd'), '搭訕約會':('#ffd6dc','#fff0f2'), '朋友問候':('#e3dcf7','#f4f1fd'), '阿嬤語錄':('#f7e0c8','#fdf3e8'), '跟小孩說話':('#d8f0c8','#eefae6'), '抱怨':('#e6e1d8','#f5f2ec'), '實用髒話':('#ffd9c2','#fff0e6'), '每日激勵':('#fff1b8','#fffadf'), '食物':('#ffe0c7','#fff3e8')}
+FUNDEF = {'日常生活':'smile','工廠':'factory','金融':'coin','醫療':'doctor','搭訕約會':'heart','朋友問候':'chat','阿嬤語錄':'dish','跟小孩說話':'smile','抱怨':'cry','實用髒話':'warn','每日激勵':'star','食物':'dish'}
 
 def icons_for(s):
     words = [t[0] for t in s['t'] if len(t) > 1 or t[0] == 'ATM']

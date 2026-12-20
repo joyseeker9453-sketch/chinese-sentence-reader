@@ -1,11 +1,11 @@
+import os
 """Turn sentences.txt + TBCL lexicon + CNS11643 properties into data.json for the page."""
 import json, re, sys, unicodedata, collections
 from pypinyin import pinyin as pyp, Style
 
 LEX = json.load(open('lex.json'))
 WORDS, CHARS = LEX['words'], LEX['chars']
-import os
-CNS = os.environ.get('CNS_DIR', 'cnsdata/').rstrip('/') + '/'
+CNS = '/home/claude/cnsdata/'
 
 # ---- CNS11643: unicode map, readings, strokes ----------------------------
 cns2u = {}
@@ -41,8 +41,10 @@ def bare(s):
 SYL = {bare(p) for p in zy2py.values()} | {'r'}
 TONE = set('āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ')
 
-def split_py(py, n):
-    """Split a word's pinyin into exactly n syllables (keeps tone marks)."""
+def split_py(py, n, w=None):
+    """Split a word's pinyin into exactly n syllables (keeps tone marks).
+    With the word given, prefer pieces that match each character's own CNS readings
+    (so 蛋糕 dàngāo -> dàn gāo, not dàng āo)."""
     s = re.sub(r"[\s'’\-]", '', py)
     nf = unicodedata.normalize('NFC', s)
     L = len(nf)
@@ -53,7 +55,11 @@ def split_py(py, n):
             return [] if k == 0 else None
         if k == 0:
             return None
-        for j in range(min(L, i + 6), i, -1):
+        js = list(range(min(L, i + 6), i, -1))
+        if w and len(w) == n:
+            own = {bare(r) for r in readings.get(w[n - k], [])}
+            js.sort(key=lambda j: bare(nf[i:j]) not in own)   # stable: matches first, longest first
+        for j in js:
             piece = nf[i:j]
             if bare(piece) in SYL and sum(ch in TONE for ch in piece) <= 1:
                 rest = go(j, k - 1)
@@ -74,7 +80,7 @@ def word_info(w):
     """level / per-char pinyin for one Han word."""
     if w in WORDS:
         e = WORDS[w]
-        syl = split_py(e['py'], len(w))
+        syl = split_py(e['py'], len(w), w)
         if syl is None:
             flags.append(('split', w, e['py']))
             syl = [p[0] for p in pyp(w, style=Style.TONE)]
@@ -90,7 +96,7 @@ def word_info(w):
         for j in range(len(w), i, -1):
             sub = w[i:j]
             if j - i > 1 and sub in WORDS:
-                s2 = split_py(WORDS[sub]['py'], len(sub))
+                s2 = split_py(WORDS[sub]['py'], len(sub), sub)
                 if s2:
                     syl += s2; i = j; break
         else:
@@ -163,7 +169,7 @@ def parse(path):
             if HAN.search(w):
                 info = word_info(w)
                 if ov:
-                    info = {**info, 'py': split_py(ov, len(w)), 'ov': True}
+                    info = {**info, 'py': split_py(ov, len(w), w), 'ov': True}
                     assert info['py'], (w, ov)
                 info['py'] = list(info['py'])
                 toks.append({'w': w, 'pos': pos, **info})
@@ -237,4 +243,14 @@ for s_ in S:
     if s_['tr']: rec['x'] = s_['tr']
     out_s.append(rec)
 out_c = {c: [' / '.join(u['py']), u['lv'], u['sc'], u['seq'], u['en']] + ([GX[c]] if c in GX else []) for c, u in used.items()}
-json.dump({'S': out_s, 'C': out_c}, open('data.json', 'w'), ensure_ascii=False, separators=(',', ':'))
+# Subtopic names in other site languages (subtopics.txt: 子題 | id | vi)
+ST = {}
+if os.path.exists('subtopics.txt'):
+    for line in open('subtopics.txt', encoding='utf-8'):
+        line = line.strip()
+        if not line or line.startswith('#'): continue
+        z, *rest = [x.strip() for x in line.split('|')]
+        ST[z] = {k: v for k, v in zip(('id', 'vi'), rest) if v}
+miss = sorted({r['s'] for r in out_s} - set(ST))
+if miss: print('MISSING SUBTOPIC TRANSLATION:', ' '.join(miss))
+json.dump({'S': out_s, 'C': out_c, 'ST': ST}, open('data.json', 'w'), ensure_ascii=False, separators=(',', ':'))

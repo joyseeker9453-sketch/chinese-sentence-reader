@@ -35,8 +35,10 @@ header p{margin:8px 0 0;max-width:60ch;font-size:17px;opacity:.92}
 header .wrap{position:relative}
 .hr{display:flex;flex-direction:column;align-items:flex-end;gap:14px}
 .lang{display:inline-flex;gap:2px;font-size:14px;position:absolute;top:10px;right:20px}
-.lang button{border:0;background:transparent;padding:8px 10px;min-height:40px;font-weight:700;opacity:.7;border-bottom:2px solid transparent}
-.lang button[aria-pressed=true]{opacity:1;border-bottom-color:currentColor}
+.lang{display:inline-flex;align-items:center;gap:6px;border:1.5px solid currentColor;border-radius:999px;padding:0 6px 0 10px;min-height:40px}
+.lang select{border:0;background:transparent;color:inherit;font:inherit;font-weight:700;padding:8px 2px;min-height:38px;cursor:pointer}
+.lang select option{color:#141414}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .tabs{display:flex;gap:6px;flex-wrap:wrap;padding-bottom:14px}
 header nav.tabs.wrap{padding-top:0;justify-content:flex-start;align-items:center}
 @media(max-width:600px){header .wrap{padding-top:48px;gap:12px}header h1{font-size:28px}.h1zh{font-size:18px}}
@@ -184,10 +186,9 @@ header .wrap{padding-top:56px}
       <p id="sub"></p>
     </div>
     <div class="hr">
-      <div class="lang" role="group" aria-label="Language 語言">
-        <button id="lEn" aria-pressed="true" lang="en">English</button>
-        <button id="lZh" aria-pressed="false" lang="zh-Hant">中文</button>
-      </div>
+      <label class="lang"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span class="vh">Language</span>
+        <select id="langSel" aria-label="Language / Bahasa / Ngôn ngữ / 語言"><option value="en" lang="en">English</option><option value="id" lang="id">Bahasa Indonesia</option><option value="vi" lang="vi">Tiếng Việt</option><option value="zh" lang="zh-Hant">中文</option></select>
+      </label>
       <div class="seg" role="group" id="vGroup" aria-label="Version">
         <button id="vStd" aria-pressed="true" data-t="vStd">Standard</button>
         <button id="vFun" aria-pressed="false" data-t="vFun">Super fun</button>
@@ -199,7 +200,7 @@ header .wrap{padding-top:56px}
     <button data-go="topics" data-tab="topics" data-t="tabTopics">Topics</button>
     <button data-go="typing" data-tab="typing" data-t="tabType">Typing practice</button>
     <button data-go="export" data-tab="export" data-t="tabPdf">PDF worksheets</button>
-    <button data-go="vault" data-tab="vault" id="navSaved">Vault</button>
+    <button data-go="saved" data-tab="vault" id="navSaved">Saved</button>
     <button data-go="progress" data-tab="progress" data-t="tabProg">Progress</button>
   </nav>
 </header>
@@ -216,6 +217,8 @@ header .wrap{padding-top:56px}
     <button class="tile" data-go="kids"><b data-t="tKids">Talking to kids</b><span class="zh">跟小孩說話</span><small data-t="tKidsD">Mornings, mealtimes, playing safely, bedtime</small></button>
     <button class="tile" data-go="complaining"><b data-t="tComplain">Complaining</b><span class="zh">抱怨</span><small data-t="tComplainD">Work, weather, traffic and everyday annoyances</small></button>
     <button class="tile" data-go="swearing"><b data-t="tSwear">Swear words</b><span class="zh">實用髒話</span><small data-t="tSwearD">What people really say — and when not to say it</small></button>
+    <button class="tile" data-go="food"><b data-t="tFood">Food</b><span class="zh">食物</span><small data-t="tFoodD">Meat, vegetables, fruit, snacks, the market, ordering food and drinks</small></button>
+    <button class="tile" data-go="motivation"><b data-t="tMotiv">Daily motivation</b><span class="zh">每日激勵</span><small data-t="tMotivD">Morning pep talks, not giving up, believing in yourself, work and study</small></button>
   </div>
 </section>
 
@@ -292,10 +295,10 @@ header .wrap{padding-top:56px}
   </div>
 </div>
 
-<section id="savedView" class="view hide" aria-label="Vault">
+<section id="savedView" class="view hide" aria-label="Saved">
   <div class="wrap">
     <div class="lhead">
-      <h2 data-t="vaultTitle">Your vault</h2>
+      <h2 data-t="vaultTitle">Saved sentences</h2>
       <button class="ghost" id="savedExport" data-t="vaultExport">Make a worksheet from this list</button>
     </div>
     <div class="seg2" role="group" aria-label="List" style="max-width:520px">
@@ -580,7 +583,7 @@ footer p{margin:4px 0;max-width:110ch}
 {
 const $ = id => document.getElementById(id);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const CATS = [['日常生活','Daily life'],['工廠','Factory'],['金融','Finance'],['醫療','Health & medical'],['搭訕約會','Flirting & dating'],['朋友問候','Friends'],['阿嬤語錄','Things Grandma says'],['跟小孩說話','Talking to kids'],['抱怨','Complaining'],['實用髒話','Swear words']];
+const CATS = [['日常生活','Daily life'],['工廠','Factory'],['金融','Finance'],['醫療','Health & medical'],['搭訕約會','Flirting & dating'],['朋友問候','Friends'],['阿嬤語錄','Things Grandma says'],['跟小孩說話','Talking to kids'],['抱怨','Complaining'],['實用髒話','Swear words'],['每日激勵','Daily motivation'],['食物','Food']];
 const LEVELS = ['1','1*','2','2*','3','3*','4','4*','5','6','7','表外'];
 const LVN = l => l === '表外' ? 8 : parseInt(l) + (l.includes('*') ? .5 : 0);
 const LVNAME = l => l === '表外' ? T('beyond') : (LVN(l) < 4 ? T('lvBasic') : LVN(l) < 6 ? T('lvInter') : T('lvAdv')) + (st.lang === 'zh' ? ' 第' + l + '級' : '');
@@ -606,8 +609,8 @@ const I18N = {
   pos:{V:'verb', N:'noun', A:'adjective', '其他':'other', PN:'proper noun'},
   intQ:'What do you want to use Chinese for? Pick up to 3.', intGo:'Continue', intSkip:'Skip — surprise me', intEdit:'Edit', intClear:'Clear my interests',
   funT:'Make it funny', funD:'Every sentence becomes a joke', yourTopics:'Your topics:', allTopics:'All topics',
-  intNames:{daily:['Daily life','生活'], factory:['Work in a factory','工廠'], money:['Money & banking','金融'], health:['Health & doctors','醫療'], dating:['Dating & flirting','約會'], friends:['Making friends','朋友'], family:['Family','家人'], local:['Talk like a local','道地說法']},
-  tabProg:'Progress', vaultTitle:'Your vault', vaultExport:'Make a worksheet from this list', vLikedD:'Sentences you loved', vSavedD:'Sentences to practise',
+  intNames:{daily:['Daily life','生活'], factory:['Work in a factory','工廠'], money:['Money & banking','金融'], health:['Health & doctors','醫療'], dating:['Dating & flirting','約會'], friends:['Making friends','朋友'], family:['Family','家人'], local:['Talk like a local','道地說法'], motivation:['Daily motivation','激勵']},
+  tabProg:'Progress', vaultTitle:'Saved sentences', vaultExport:'Make a worksheet from this list', vLikedD:'Sentences you loved', vSavedD:'Sentences to practise',
   vLikedN:n => `Liked (${n})`, vSavedN:n => `Saved (${n})`, likedEmpty:'Nothing liked yet. Tap the heart on a card to keep it here.',
   progTitle:'Your progress', pDays:'Last 14 days', pGot:'Understood', pAgain:'See again', pTopics:'By topic', pLevels:'By level', pType:'Typing practice', pBadges:'Milestones',
   pNote:'Your progress is saved in this browser on this device.',
@@ -623,7 +626,7 @@ const I18N = {
   tStat:(c, n, k) => `This session: ${c} of ${n} correct · streak ${k}`,
   share:'Share', shareTitle:'Share this card', close:'Close', shDl:'Save image (for Instagram)', shCopy:'Copy text and link',
   shCopied:'Copied. Paste it anywhere.', shSaved:'Image saved. Post it on Instagram from your photos.', shIg:'Instagram has no web share link — save the image, then post it from your photos.', shLink:'This sentence is too long for a picture, so only the link is shared.', tabTopics:'Topics', tabPdf:'PDF worksheets', backCards:'← Swipe cards',
-  navSaved:n => `Vault (${n})`, levelLbl:'My level', lvQ:'What’s your level? You can change it any time.',
+  navSaved:n => `Saved (${n})`, levelLbl:'My level', lvQ:'What’s your level? You can change it any time.',
   bands:[['Starter','Levels 1–2'],['Elementary','Level 3'],['Intermediate','Level 4'],['Advanced','Level 5 and up']],
   again:'Again', got:'Got it', like:'Like', save:'Save', tapReveal:'Read it, then tap to reveal',
   swHelp:'Read it first, then tap the card to see pinyin and English. Swipe right if you understood, left to see it again. Keyboard: ← again, → got it, space to flip.',
@@ -637,6 +640,8 @@ const I18N = {
   tFriends:'Friends', tFriendsD:'Saying hi, catching up, making plans, birthdays, cheering someone up',
   tGrandma:'Things Grandma says', tGrandmaD:'Have you eaten? Wear more clothes! Go to bed early!',
   tKids:'Talking to kids', tKidsD:'Mornings, mealtimes, playing safely, bedtime',
+  tMotiv:'Daily motivation', tMotivD:'Morning pep talks, not giving up, believing in yourself, work and study',
+  tFood:'Food', tFoodD:'Meat, vegetables, fruit, snacks, the market, ordering food and drinks',
   tComplain:'Complaining', tComplainD:'Work, weather, traffic and everyday annoyances', tSwear:'Swear words', tSwearD:'What people really say — and when not to say it',
   back:'← All topics', choose:'Choose what you want to practise:', shuffle:'Shuffle again', toExport:'Make a worksheet', randTitle:'Random',
   listen:'Listen (Chinese only)', speed:'Voice speed', sp1:'Normal', sp2:'Slow', sp3:'Very slow',
@@ -666,7 +671,175 @@ const I18N = {
   scan:'Scan to listen', tap:'Tap to listen', slowBtn:'Slow', notFound:'Sentence not found.',
   pyRow:'Pinyin above every practice cell', h_pyRow:'Prints the pinyin above each practice square, so learners see how to say every character while they write it, not only in the model sentence.',
   wsLang:'Translation line', wl_en:'English only', wl_id:'Bahasa Indonesia + English', wl_vi:'Tiếng Việt + English', soon:' (coming soon)',
+  cats:{'日常生活':'Daily life','工廠':'Factory','金融':'Finance','醫療':'Health & medical','搭訕約會':'Flirting & dating','朋友問候':'Friends','阿嬤語錄':'Things Grandma says','跟小孩說話':'Talking to kids','抱怨':'Complaining','實用髒話':'Swear words', '每日激勵':'Daily motivation', '食物':'Food'},
+  lvWord:'Level', wsStrokes:n => `${n} strokes`, wsName:'Name', wsDate:'Date', wsBeyond:'Beyond TBCL', wsTitleDef:'Chinese Writing Practice', langName:'English',
   h_wsLang:'English is always printed. If you add a second language, it prints on the line directly above the English line, for sentences and for character meanings. The English line stays where it is.'},
+ id:{vStd:'Standar', vFun:'Super lucu', topic:'Topik', subtopic:'Subtopik', level:'Level', selAll:'Pilih semua yang tampil', selNone:'Hapus pilihan',
+  expTitle:'Ekspor lembar latihan', mode:'Mode', mChar:'Latihan karakter', mCharD:'Setiap karakter sekali, contoh di kotak pertama',
+  mSent:'Menyalin kalimat', mSentD:'Kalimat di atas, pinyin di bawah setiap karakter', grid:'Kotak', gTian:'Kotak Tian 田字格 (silang)',
+  gMi:'Kotak Mi 米字格 (silang + diagonal)', gPlain:'Kotak polos', trace:'Kotak untuk menjiplak', rows:'Baris per karakter', row1:'1 baris', row2:'2 baris',
+  showSeq:'Jumlah & urutan goresan', showEn:'Terjemahan bahasa Inggris', traceRow:'Jiplak salinan pertama', copies:'Salinan per kalimat',
+  header:'Kepala halaman', showTopic:'Topik di kanan atas', showName:'Baris nama & tanggal di halaman 1', pdf:'Unduh PDF A4', preview:'Pratinjau halaman',
+  dl:'Unduh HTML', copy:'Salin HTML', print:'Cetak',
+  foot1:'Level: daftar kosakata TBCL (Taiwan Benchmarks for the Chinese Language) revisi 2026 dan daftar karakter, National Academy for Educational Research. Label kelas kata dan arti ditulis untuk alat ini. Kata yang tidak ada di daftar TBCL mengikuti level karakter tersulitnya; "Di luar daftar" menandai karakter di luar daftar karakter TBCL.',
+  foot2:'Font TW-Kai dan data goresan: basis data karakter lengkap CNS11643, National Development Council, dirilis dengan Open Government Data License v1.0,',
+  foot3:'Font Latin PDF: Source Sans 3 (Adobe, SIL Open Font License 1.1).',
+  title:'Daily Dose of Mandarin', titleFun:'Daily Dose of Mandarin: Super Lucu',
+  sub:'Belajar membaca bahasa Mandarin lewat kalimat nyata yang bisa dipakai setiap hari.',
+  subFun:'Topiknya sama, tapi setiap kalimat adalah lelucon. Pilih topik, tertawa, lalu tulis.',
+  pickTopic:'Pilih topik dulu', beyond:'Di luar daftar', lvBasic:'Dasar', lvInter:'Menengah', lvAdv:'Mahir',
+  nSent:n => n + ' kalimat', target:'Kata target', select:'Pilih',
+  pos:{V:'kata kerja', N:'kata benda', A:'kata sifat', '其他':'lainnya', PN:'nama diri'},
+  intQ:'Mau pakai bahasa Mandarin untuk apa? Pilih maksimal 3.', intGo:'Lanjut', intSkip:'Lewati — kasih kejutan', intEdit:'Ubah', intClear:'Hapus minat saya',
+  funT:'Bikin lucu', funD:'Setiap kalimat jadi lelucon', yourTopics:'Topik kamu:', allTopics:'Semua topik',
+  intNames:{daily:['Kehidupan sehari-hari','生活'], factory:['Kerja di pabrik','工廠'], money:['Uang & bank','金融'], health:['Kesehatan & dokter','醫療'], dating:['Kencan & rayuan','約會'], friends:['Berteman','朋友'], family:['Keluarga','家人'], local:['Bicara seperti orang lokal','道地說法'], motivation:['Motivasi harian','激勵']},
+  tabProg:'Kemajuan', vaultTitle:'Kalimat tersimpan', vaultExport:'Buat lembar latihan dari daftar ini', vLikedD:'Kalimat yang kamu suka', vSavedD:'Kalimat untuk dilatih',
+  vLikedN:n => `Disukai (${n})`, vSavedN:n => `Disimpan (${n})`, likedEmpty:'Belum ada yang disukai. Ketuk ikon hati di kartu untuk menyimpannya di sini.',
+  progTitle:'Kemajuan kamu', pDays:'14 hari terakhir', pGot:'Paham', pAgain:'Lihat lagi', pTopics:'Per topik', pLevels:'Per level', pType:'Latihan mengetik', pBadges:'Pencapaian',
+  pNote:'Kemajuanmu disimpan di browser pada perangkat ini.',
+  pSeenOf:(t) => `dari ${t} kalimat sudah dilihat`, sSeen:'kalimat dilihat', sKnown:'dipahami', sStreak:'hari berturut-turut', sBest:'rekor terpanjang', sToday:'kartu hari ini', sLiked:'disukai',
+  tBegAcc:'Akurasi pemula', tIntAcc:'Akurasi menengah', tDone:n => `${n} soal`,
+  badgeSeen:n => `${n} kalimat`, badgeStreak:n => `${n} hari berturut-turut`,
+  swHead:'Kartu hari ini', tabSwipe:'Geser kartu', tabType:'Latihan mengetik',
+  typeTitle:'Latihan mengetik', tBeg:'Pemula', tBegD:'Pilih pinyin yang benar', tInt:'Menengah', tIntD:'Ketik pinyin sendiri',
+  tTone:'Cek nada (ketik 1–4 atau tanda nada; 5 atau kosong untuk nada netral)',
+  tPick:'Mana pinyin untuk karakter yang disorot?', tTypeQ:'Ketik pinyin untuk seluruh kalimat', tPh:'mis. wo3 yao4 huan4 qian2',
+  tCheck:'Cek', tNext:'Berikutnya', tReveal:'Lihat jawaban', tGood:'Benar!', tBad:'Belum tepat — jawabannya disorot.',
+  tLegend:'Hijau: benar. Kuning: huruf benar, nada salah. Merah: huruf salah.',
+  tStat:(c, n, k) => `Sesi ini: ${c} dari ${n} benar · beruntun ${k}`,
+  share:'Bagikan', shareTitle:'Bagikan kartu ini', close:'Tutup', shDl:'Simpan gambar (untuk Instagram)', shCopy:'Salin teks dan tautan',
+  shCopied:'Tersalin. Tempel di mana saja.', shSaved:'Gambar tersimpan. Unggah ke Instagram dari galeri foto.', shIg:'Instagram tidak punya tautan berbagi di web — simpan gambarnya, lalu unggah dari galeri foto.', shLink:'Kalimat ini terlalu panjang untuk gambar, jadi hanya tautannya yang dibagikan.', tabTopics:'Topik', tabPdf:'Lembar latihan PDF', backCards:'← Geser kartu',
+  navSaved:n => `Tersimpan (${n})`, levelLbl:'Level saya', lvQ:'Level kamu apa? Bisa diubah kapan saja.',
+  bands:[['Pemula','Level 1–2'],['Dasar','Level 3'],['Menengah','Level 4'],['Mahir','Level 5 ke atas']],
+  again:'Lagi', got:'Paham', like:'Suka', save:'Simpan', tapReveal:'Baca dulu, lalu ketuk untuk melihat',
+  swHelp:'Baca dulu, lalu ketuk kartu untuk melihat pinyin dan artinya. Geser ke kanan kalau paham, ke kiri untuk melihatnya lagi. Keyboard: ← lagi, → paham, spasi untuk membalik.',
+  stat:(n, g) => `Sesi ini: ${n} kartu · ${g} dipahami`,
+  savedTitle:'Kalimat tersimpan', savedEmpty:'Belum ada yang disimpan. Ketuk Simpan di kartu untuk menyimpannya di sini.', savedExport:'Buat lembar latihan dari yang disimpan', remove:'Hapus',
+  stampL:'LAGI', stampR:'PAHAM',
+  navExport:'Ekspor lembar latihan', tRand:'Acak', tRandD:'Geser kartu yang dipilih sesuai levelmu', tDaily:'Kehidupan sehari-hari', tDailyD:'Salam, belanja, makanan, transportasi, tempat tinggal, dokter',
+  tFactory:'Pabrik', tFactoryD:'Absen, keselamatan, mesin, kualitas, cuti, gaji', tFinance:'Keuangan', tFinanceD:'Kirim uang, tukar uang, ATM, pinjaman, bunga, saham, kripto',
+  tMedical:'Kesehatan & medis', tMedicalD:'Gejala, pendaftaran, kartu NHI, dokter, apotek, gawat darurat',
+  tFlirt:'Rayuan & kencan', tFlirtD:'Memulai obrolan, memuji, mengajak kencan, berkirim pesan',
+  tFriends:'Teman', tFriendsD:'Menyapa, bertukar kabar, bikin rencana, ulang tahun, menghibur teman',
+  tGrandma:'Kata-kata nenek', tGrandmaD:'Sudah makan? Pakai baju lebih tebal! Tidur yang cepat!',
+  tKids:'Bicara dengan anak', tKidsD:'Pagi hari, waktu makan, bermain dengan aman, waktu tidur',
+  tMotiv:'Motivasi harian', tMotivD:'Semangat pagi, pantang menyerah, percaya diri, kerja dan belajar',
+  tFood:'Makanan', tFoodD:'Daging, sayur, buah, camilan, pasar, memesan makanan dan minuman',
+  tComplain:'Mengeluh', tComplainD:'Kerja, cuaca, lalu lintas, dan kekesalan sehari-hari', tSwear:'Kata kasar', tSwearD:'Yang benar-benar diucapkan orang — dan kapan tidak boleh diucapkan',
+  back:'← Semua topik', choose:'Pilih yang ingin kamu latih:', shuffle:'Acak lagi', toExport:'Buat lembar latihan', randTitle:'Acak',
+  listen:'Dengarkan (hanya bahasa Mandarin)', speed:'Kecepatan suara', sp1:'Normal', sp2:'Pelan', sp3:'Sangat pelan',
+  noVoice:'Perangkatmu belum punya suara bahasa Mandarin, jadi kalimat mungkin tidak bisa dibacakan. Tambahkan suara Mandarin (Taiwan) di pengaturan suara sistem.',
+  noTTS:'Browser ini tidak bisa membacakan teks.',
+  none:'Tidak ada kalimat yang cocok dengan filter ini.', pickSub:'Pilih subtopik di atas untuk melihat kalimatnya.', nothing:'Pilih subtopik dulu, lalu ekspor.', loading:'Memuat kalimat…', loadFail:'Kalimat gagal dimuat. Muat ulang halaman.',
+  countSel:(n, t) => `${n} dipilih (${t} tampil)`, countAll:t => `Tidak ada yang dicentang: semua ${t} kalimat yang tampil akan diekspor`,
+  autoTopic:'Otomatis: ', pvTitle:(n, m) => `Pratinjau · ${n} halaman A4 tegak (${m})`,
+  making:'Membuat PDF…', makingN:(i, n) => `Membuat PDF… halaman ${i} dari ${n}`, saved:(f, n) => `Terunduh ${f} (A4 tegak, ${n} halaman).`,
+  noDl:'Tampilan ini tidak bisa menyimpan file. Buka halaman ini di claude.ai lalu coba lagi.', declined:'Unduhan dibatalkan.',
+  busy:'Ada permintaan unduhan yang sedang menunggu. Jawab dulu yang itu.', fail:'PDF gagal dibuat: ',
+  htmlSaved:'Terunduh. Buka file di browser lalu tekan “Cetak / Simpan sebagai PDF”.', htmlFail:'Unduhan tidak berfungsi di sini. Pakai “Salin HTML”.',
+  copied:'Tersalin. Tempel ke editor teks, simpan sebagai .html, lalu buka di browser untuk mencetak.', copyFail:'Gagal menyalin. Buka halaman ini di browser lalu coba lagi.',
+  barPages:n => `${n} halaman · A4 tegak`, barPrint:'Cetak / Simpan sebagai PDF', infoAria:'Fungsinya apa?', selected:'dipilih',
+  h_mode:'Latihan karakter menampilkan setiap karakter dari kalimatmu satu kali, tanpa pengulangan. Menyalin kalimat menulis setiap kalimat lengkap dengan pinyin, lalu baris latihan.',
+  h_grid:'Garis bantu di dalam setiap kotak. Membantu meletakkan goresan dan menjaga karakter tetap seimbang.',
+  h_trace:n => `Berapa karakter abu-abu untuk dijiplak setelah contoh hitam. Sekarang: ${n}. Sisa baris dibiarkan kosong untuk menulis bebas.`,
+  h_rows:n => n === 2 ? 'Setiap karakter mendapat satu baris kosong tambahan untuk latihan. Karakter per halaman jadi lebih sedikit.' : 'Setiap karakter mendapat satu baris. Karakter per halaman lebih banyak.',
+  h_showSeq:'Menampilkan jumlah goresan dan jenis setiap goresan secara berurutan (一 mendatar, 丨 tegak, 丿 miring kiri, 丶 titik, 乛 belokan).',
+  h_showEn:'Mencetak arti kalimat dalam bahasa Inggris di bawah pinyin.',
+  h_traceRow:'Salinan latihan pertama menampilkan kalimat berwarna abu-abu supaya dijiplak dulu sebelum menulis sendiri.',
+  h_copies:n => `Berapa kali setiap kalimat ditulis. Sekarang: ${n}.`,
+  h_header:'Yang dicetak di bagian atas dan bawah setiap halaman. Nomor halaman selalu di kanan bawah.',
+  h_level:'Level TBCL: angka lebih kecil berarti lebih mudah. Level kalimat mengikuti kata tersulitnya, jadi pelajar tidak akan bertemu kata di atas levelnya. "Di luar daftar" berarti karakter di luar daftar karakter TBCL.',
+  ex_char:'Latihan karakter', ex_sent:'Menyalin kalimat', ex_1:'1 baris', ex_2:'2 baris', ex_on:'Nyala', ex_off:'Mati',
+  qrOn:'Kode QR untuk mendengarkan setiap kalimat', h_qrOn:'Mencetak kode QR kecil di samping setiap kalimat. Pindai dengan ponsel untuk membuka kalimat itu dan mendengarkannya dalam bahasa Mandarin. Kotak di bawah adalah alamat situs tujuan kode QR; kosongkan untuk memakai alamat bawaan.',
+  scan:'Pindai untuk mendengar', tap:'Ketuk untuk mendengar', slowBtn:'Pelan', notFound:'Kalimat tidak ditemukan.',
+  pyRow:'Pinyin di atas setiap kotak latihan', h_pyRow:'Mencetak pinyin di atas setiap kotak latihan, jadi pelajar tahu cara mengucapkan setiap karakter saat menulisnya, bukan hanya di kalimat contoh.',
+  wsLang:'Baris terjemahan', wl_en:'Hanya bahasa Inggris', wl_id:'Bahasa Indonesia + Inggris', wl_vi:'Bahasa Vietnam + Inggris', soon:' (segera hadir)',
+  h_wsLang:'Bahasa Inggris selalu dicetak. Kalau kamu menambah bahasa kedua, bahasa itu dicetak tepat di atas baris bahasa Inggris, untuk kalimat maupun arti karakter. Baris bahasa Inggris tetap di tempatnya.',
+  cats:{'日常生活':'Kehidupan sehari-hari','工廠':'Pabrik','金融':'Keuangan','醫療':'Kesehatan & medis','搭訕約會':'Rayuan & kencan','朋友問候':'Teman','阿嬤語錄':'Kata-kata nenek','跟小孩說話':'Bicara dengan anak','抱怨':'Mengeluh','實用髒話':'Kata kasar', '每日激勵':'Motivasi harian', '食物':'Makanan'},
+  lvWord:'Level', wsStrokes:n => `${n} goresan`, wsName:'Nama', wsDate:'Tanggal', wsBeyond:'Di luar TBCL', wsTitleDef:'Latihan Menulis Mandarin', langName:'Bahasa Indonesia'},
+ vi:{vStd:'Tiêu chuẩn', vFun:'Siêu vui', topic:'Chủ đề', subtopic:'Chủ đề con', level:'Cấp độ', selAll:'Chọn tất cả đang hiển thị', selNone:'Bỏ chọn',
+  expTitle:'Xuất phiếu luyện tập', mode:'Chế độ', mChar:'Luyện chữ', mCharD:'Mỗi chữ một lần, chữ mẫu ở ô đầu tiên',
+  mSent:'Chép câu', mSentD:'Câu ở trên, pinyin dưới mỗi chữ', grid:'Ô kẻ', gTian:'Ô điền 田字格 (chữ thập)',
+  gMi:'Ô mễ 米字格 (chữ thập + đường chéo)', gPlain:'Ô trơn', trace:'Ô tô chữ', rows:'Số hàng mỗi chữ', row1:'1 hàng', row2:'2 hàng',
+  showSeq:'Số nét & thứ tự nét', showEn:'Bản dịch tiếng Anh', traceRow:'Tô theo bản chép đầu tiên', copies:'Số lần chép mỗi câu',
+  header:'Đầu trang', showTopic:'Chủ đề ở góc trên bên phải', showName:'Dòng họ tên & ngày ở trang 1', pdf:'Tải PDF A4', preview:'Xem trước các trang',
+  dl:'Tải HTML', copy:'Sao chép HTML', print:'In',
+  foot1:'Cấp độ: danh sách từ vựng TBCL (Taiwan Benchmarks for the Chinese Language) bản sửa đổi 2026 và danh sách chữ, National Academy for Educational Research. Nhãn từ loại và nghĩa được viết cho công cụ này. Từ không có trong danh sách TBCL lấy cấp độ của chữ khó nhất; "Ngoài danh sách" đánh dấu chữ nằm ngoài danh sách chữ TBCL.',
+  foot2:'Phông TW-Kai và dữ liệu nét: cơ sở dữ liệu chữ đầy đủ CNS11643, National Development Council, phát hành theo Open Government Data License v1.0,',
+  foot3:'Phông Latin của PDF: Source Sans 3 (Adobe, SIL Open Font License 1.1).',
+  title:'Daily Dose of Mandarin', titleFun:'Daily Dose of Mandarin: Siêu Vui',
+  sub:'Học đọc tiếng Trung qua những câu thật mà bạn dùng được mỗi ngày.',
+  subFun:'Cùng chủ đề, nhưng câu nào cũng là chuyện cười. Chọn chủ đề, cười, rồi viết ra.',
+  pickTopic:'Hãy chọn chủ đề trước', beyond:'Ngoài danh sách', lvBasic:'Cơ bản', lvInter:'Trung cấp', lvAdv:'Nâng cao',
+  nSent:n => n + ' câu', target:'Từ trọng tâm', select:'Chọn',
+  pos:{V:'động từ', N:'danh từ', A:'tính từ', '其他':'khác', PN:'danh từ riêng'},
+  intQ:'Bạn muốn dùng tiếng Trung để làm gì? Chọn tối đa 3.', intGo:'Tiếp tục', intSkip:'Bỏ qua — cho tôi bất ngờ', intEdit:'Sửa', intClear:'Xóa sở thích của tôi',
+  funT:'Làm cho vui', funD:'Câu nào cũng thành chuyện cười', yourTopics:'Chủ đề của bạn:', allTopics:'Tất cả chủ đề',
+  intNames:{daily:['Cuộc sống hằng ngày','生活'], factory:['Làm việc ở nhà máy','工廠'], money:['Tiền & ngân hàng','金融'], health:['Sức khỏe & bác sĩ','醫療'], dating:['Hẹn hò & tán tỉnh','約會'], friends:['Kết bạn','朋友'], family:['Gia đình','家人'], local:['Nói như người bản xứ','道地說法'], motivation:['Động lực mỗi ngày','激勵']},
+  tabProg:'Tiến độ', vaultTitle:'Câu đã lưu', vaultExport:'Tạo phiếu luyện tập từ danh sách này', vLikedD:'Những câu bạn thích', vSavedD:'Những câu cần luyện',
+  vLikedN:n => `Đã thích (${n})`, vSavedN:n => `Đã lưu (${n})`, likedEmpty:'Chưa thích câu nào. Chạm vào trái tim trên thẻ để giữ câu đó ở đây.',
+  progTitle:'Tiến độ của bạn', pDays:'14 ngày qua', pGot:'Đã hiểu', pAgain:'Xem lại', pTopics:'Theo chủ đề', pLevels:'Theo cấp độ', pType:'Luyện gõ', pBadges:'Cột mốc',
+  pNote:'Tiến độ được lưu trong trình duyệt trên thiết bị này.',
+  pSeenOf:(t) => `trên ${t} câu đã xem`, sSeen:'câu đã xem', sKnown:'đã hiểu', sStreak:'ngày liên tiếp', sBest:'chuỗi dài nhất', sToday:'thẻ hôm nay', sLiked:'đã thích',
+  tBegAcc:'Độ chính xác sơ cấp', tIntAcc:'Độ chính xác trung cấp', tDone:n => `${n} câu hỏi`,
+  badgeSeen:n => `${n} câu`, badgeStreak:n => `${n} ngày liên tiếp`,
+  swHead:'Thẻ hôm nay', tabSwipe:'Lướt thẻ', tabType:'Luyện gõ',
+  typeTitle:'Luyện gõ', tBeg:'Sơ cấp', tBegD:'Chọn pinyin đúng', tInt:'Trung cấp', tIntD:'Tự gõ pinyin',
+  tTone:'Kiểm tra thanh điệu (gõ 1–4 hoặc dấu thanh; 5 hoặc bỏ trống cho thanh nhẹ)',
+  tPick:'Pinyin của chữ được tô sáng là gì?', tTypeQ:'Gõ pinyin cho cả câu', tPh:'vd. wo3 yao4 huan4 qian2',
+  tCheck:'Kiểm tra', tNext:'Tiếp', tReveal:'Xem đáp án', tGood:'Đúng rồi!', tBad:'Chưa đúng — đáp án đã được tô sáng.',
+  tLegend:'Xanh lá: đúng. Vàng: đúng chữ, sai thanh. Đỏ: sai chữ.',
+  tStat:(c, n, k) => `Lượt này: đúng ${c}/${n} · chuỗi ${k}`,
+  share:'Chia sẻ', shareTitle:'Chia sẻ thẻ này', close:'Đóng', shDl:'Lưu ảnh (cho Instagram)', shCopy:'Sao chép chữ và liên kết',
+  shCopied:'Đã sao chép. Dán vào bất cứ đâu.', shSaved:'Đã lưu ảnh. Đăng lên Instagram từ thư viện ảnh.', shIg:'Instagram không có liên kết chia sẻ trên web — hãy lưu ảnh rồi đăng từ thư viện ảnh.', shLink:'Câu này quá dài để làm ảnh, nên chỉ chia sẻ liên kết.', tabTopics:'Chủ đề', tabPdf:'Phiếu luyện tập PDF', backCards:'← Lướt thẻ',
+  navSaved:n => `Đã lưu (${n})`, levelLbl:'Cấp độ của tôi', lvQ:'Trình độ của bạn thế nào? Bạn có thể đổi bất cứ lúc nào.',
+  bands:[['Mới bắt đầu','Cấp 1–2'],['Sơ cấp','Cấp 3'],['Trung cấp','Cấp 4'],['Nâng cao','Cấp 5 trở lên']],
+  again:'Lại', got:'Đã hiểu', like:'Thích', save:'Lưu', tapReveal:'Đọc trước, rồi chạm để xem',
+  swHelp:'Đọc trước, rồi chạm vào thẻ để xem pinyin và nghĩa. Lướt phải nếu đã hiểu, lướt trái để xem lại. Bàn phím: ← xem lại, → đã hiểu, phím cách để lật.',
+  stat:(n, g) => `Lượt này: ${n} thẻ · hiểu ${g}`,
+  savedTitle:'Câu đã lưu', savedEmpty:'Chưa lưu câu nào. Chạm Lưu trên thẻ để giữ câu đó ở đây.', savedExport:'Tạo phiếu luyện tập từ câu đã lưu', remove:'Xóa',
+  stampL:'XEM LẠI', stampR:'ĐÃ HIỂU',
+  navExport:'Xuất phiếu luyện tập', tRand:'Ngẫu nhiên', tRandD:'Lướt các thẻ chọn theo trình độ của bạn', tDaily:'Cuộc sống hằng ngày', tDailyD:'Chào hỏi, mua sắm, ăn uống, đi lại, nhà ở, đi khám bệnh',
+  tFactory:'Nhà máy', tFactoryD:'Chấm công, an toàn, máy móc, chất lượng, nghỉ phép, lương', tFinance:'Tài chính', tFinanceD:'Chuyển tiền, đổi tiền, ATM, vay, lãi suất, cổ phiếu, tiền mã hóa',
+  tMedical:'Sức khỏe & y tế', tMedicalD:'Triệu chứng, đăng ký khám, thẻ bảo hiểm y tế, bác sĩ, nhà thuốc, cấp cứu',
+  tFlirt:'Tán tỉnh & hẹn hò', tFlirtD:'Bắt chuyện, khen ngợi, rủ đi chơi, nhắn tin',
+  tFriends:'Bạn bè', tFriendsD:'Chào hỏi, hỏi thăm, hẹn gặp, sinh nhật, động viên bạn',
+  tGrandma:'Những câu bà hay nói', tGrandmaD:'Ăn cơm chưa? Mặc thêm áo vào! Đi ngủ sớm đi!',
+  tKids:'Nói chuyện với trẻ', tKidsD:'Buổi sáng, giờ ăn, chơi an toàn, giờ đi ngủ',
+  tMotiv:'Động lực mỗi ngày', tMotivD:'Tiếp năng lượng buổi sáng, không bỏ cuộc, tin vào bản thân, công việc và học tập',
+  tFood:'Ẩm thực', tFoodD:'Thịt, rau, trái cây, đồ ăn vặt, đi chợ, gọi món và đồ uống',
+  tComplain:'Than phiền', tComplainD:'Công việc, thời tiết, giao thông và những chuyện bực mình hằng ngày', tSwear:'Câu chửi thề', tSwearD:'Những gì người ta thật sự nói — và khi nào không nên nói',
+  back:'← Tất cả chủ đề', choose:'Chọn nội dung bạn muốn luyện:', shuffle:'Xáo lại', toExport:'Tạo phiếu luyện tập', randTitle:'Ngẫu nhiên',
+  listen:'Nghe (chỉ tiếng Trung)', speed:'Tốc độ giọng đọc', sp1:'Bình thường', sp2:'Chậm', sp3:'Rất chậm',
+  noVoice:'Thiết bị của bạn chưa có giọng đọc tiếng Trung, nên câu có thể không được đọc. Hãy thêm giọng tiếng Trung (Đài Loan) trong phần cài đặt giọng nói của hệ thống.',
+  noTTS:'Trình duyệt này không đọc được văn bản.',
+  none:'Không có câu nào khớp với bộ lọc này.', pickSub:'Chọn một chủ đề con ở trên để xem các câu.', nothing:'Hãy chọn chủ đề con trước, rồi xuất.', loading:'Đang tải câu…', loadFail:'Không tải được câu. Hãy tải lại trang.',
+  countSel:(n, t) => `Đã chọn ${n} (đang hiển thị ${t})`, countAll:t => `Chưa đánh dấu câu nào: sẽ xuất toàn bộ ${t} câu đang hiển thị`,
+  autoTopic:'Tự động: ', pvTitle:(n, m) => `Xem trước · ${n} trang A4 dọc (${m})`,
+  making:'Đang tạo PDF…', makingN:(i, n) => `Đang tạo PDF… trang ${i}/${n}`, saved:(f, n) => `Đã tải ${f} (A4 dọc, ${n} trang).`,
+  noDl:'Chế độ xem này không lưu được tệp. Hãy mở trang trên claude.ai rồi thử lại.', declined:'Đã hủy tải xuống.',
+  busy:'Đang có một yêu cầu tải xuống chờ bạn. Hãy trả lời yêu cầu đó trước.', fail:'Không tạo được PDF: ',
+  htmlSaved:'Đã tải. Mở tệp trong trình duyệt rồi nhấn “In / Lưu thành PDF”.', htmlFail:'Không tải xuống được ở đây. Hãy dùng “Sao chép HTML”.',
+  copied:'Đã sao chép. Dán vào trình soạn thảo văn bản, lưu thành .html, rồi mở trong trình duyệt để in.', copyFail:'Sao chép thất bại. Hãy mở trang này trong trình duyệt rồi thử lại.',
+  barPages:n => `${n} trang · A4 dọc`, barPrint:'In / Lưu thành PDF', infoAria:'Chức năng này làm gì?', selected:'đang chọn',
+  h_mode:'Luyện chữ liệt kê mỗi chữ trong các câu của bạn một lần, không lặp lại. Chép câu viết lại cả câu kèm pinyin, sau đó là các hàng luyện tập.',
+  h_grid:'Các đường hướng dẫn bên trong mỗi ô. Giúp người học đặt nét đúng chỗ và viết chữ cân đối.',
+  h_trace:n => `Số chữ màu xám để tô theo sau chữ mẫu màu đen. Hiện tại: ${n}. Phần còn lại của hàng để trống để tự viết.`,
+  h_rows:n => n === 2 ? 'Mỗi chữ có thêm một hàng trống để luyện. Mỗi trang chứa ít chữ hơn.' : 'Mỗi chữ có một hàng. Mỗi trang chứa nhiều chữ hơn.',
+  h_showSeq:'Hiển thị số nét của chữ và loại từng nét theo thứ tự (一 ngang, 丨 sổ, 丿 phẩy, 丶 chấm, 乛 gập).',
+  h_showEn:'In nghĩa tiếng Anh của câu bên dưới pinyin.',
+  h_traceRow:'Bản chép luyện tập đầu tiên hiển thị câu màu xám để người học tô theo trước khi tự viết.',
+  h_copies:n => `Số lần chép lại mỗi câu. Hiện tại: ${n}.`,
+  h_header:'Nội dung in ở đầu và cuối mỗi trang. Số trang luôn ở góc dưới bên phải.',
+  h_level:'Cấp độ TBCL: số càng nhỏ càng dễ. Cấp độ của câu lấy theo từ khó nhất, nên người học không gặp từ vượt quá trình độ. "Ngoài danh sách" là chữ nằm ngoài danh sách chữ TBCL.',
+  ex_char:'Luyện chữ', ex_sent:'Chép câu', ex_1:'1 hàng', ex_2:'2 hàng', ex_on:'Bật', ex_off:'Tắt',
+  qrOn:'Mã QR để nghe từng câu', h_qrOn:'In một mã QR nhỏ cạnh mỗi câu. Quét bằng điện thoại sẽ mở câu đó và đọc to bằng tiếng Trung. Ô bên dưới là địa chỉ trang web mà mã QR trỏ tới; để trống để dùng địa chỉ mặc định.',
+  scan:'Quét để nghe', tap:'Chạm để nghe', slowBtn:'Chậm', notFound:'Không tìm thấy câu.',
+  pyRow:'Pinyin trên mỗi ô luyện tập', h_pyRow:'In pinyin phía trên mỗi ô luyện tập, để người học biết cách đọc từng chữ khi đang viết, không chỉ ở câu mẫu.',
+  wsLang:'Dòng bản dịch', wl_en:'Chỉ tiếng Anh', wl_id:'Tiếng Indonesia + tiếng Anh', wl_vi:'Tiếng Việt + tiếng Anh', soon:' (sắp có)',
+  h_wsLang:'Tiếng Anh luôn được in. Nếu thêm ngôn ngữ thứ hai, ngôn ngữ đó được in ngay trên dòng tiếng Anh, cho cả câu và nghĩa của chữ. Dòng tiếng Anh vẫn giữ nguyên vị trí.',
+  cats:{'日常生活':'Cuộc sống hằng ngày','工廠':'Nhà máy','金融':'Tài chính','醫療':'Sức khỏe & y tế','搭訕約會':'Tán tỉnh & hẹn hò','朋友問候':'Bạn bè','阿嬤語錄':'Những câu bà hay nói','跟小孩說話':'Nói chuyện với trẻ','抱怨':'Than phiền','實用髒話':'Câu chửi thề', '每日激勵':'Động lực mỗi ngày', '食物':'Ẩm thực'},
+  lvWord:'Cấp', wsStrokes:n => `${n} nét`, wsName:'Họ tên', wsDate:'Ngày', wsBeyond:'Ngoài TBCL', wsTitleDef:'Luyện Viết Chữ Hán', langName:'Tiếng Việt'},
  zh:{vStd:'一般版', vFun:'爆笑版', topic:'主題', subtopic:'子題', level:'等級', selAll:'全選目前列表', selNone:'清除勾選',
   expTitle:'匯出練習頁', mode:'模式', mChar:'單字練習', mCharD:'每個字一次，不重複；範字在最左格',
   mSent:'抄寫句子', mSentD:'句子在上，拼音在每個字下面', grid:'格子', gTian:'田字格', gMi:'米字格', gPlain:'方格',
@@ -684,8 +857,8 @@ const I18N = {
   pos:{V:'動詞', N:'名詞', A:'形容詞', '其他':'其他', PN:'專有名詞'},
   intQ:'你想用中文做什麼？最多選 3 個。', intGo:'開始', intSkip:'略過，隨便來', intEdit:'修改', intClear:'清空我的興趣',
   funT:'搞笑模式', funD:'每一句都變成笑話', yourTopics:'你的主題：', allTopics:'全部主題',
-  intNames:{daily:['生活','Daily life'], factory:['工廠','Work in a factory'], money:['金融','Money & banking'], health:['醫療','Health & doctors'], dating:['搭訕約會','Dating & flirting'], friends:['交朋友','Making friends'], family:['家人','Family'], local:['道地說法','Talk like a local']},
-  tabProg:'學習紀錄', vaultTitle:'我的收藏庫', vaultExport:'把這個清單做成練習頁', vLikedD:'你喜歡的句子', vSavedD:'要練習的句子',
+  intNames:{daily:['生活','Daily life'], factory:['工廠','Work in a factory'], money:['金融','Money & banking'], health:['醫療','Health & doctors'], dating:['搭訕約會','Dating & flirting'], friends:['交朋友','Making friends'], family:['家人','Family'], local:['道地說法','Talk like a local'], motivation:['激勵','Daily motivation']},
+  tabProg:'學習紀錄', vaultTitle:'收藏的句子', vaultExport:'把這個清單做成練習頁', vLikedD:'你喜歡的句子', vSavedD:'要練習的句子',
   vLikedN:n => `喜歡（${n}）`, vSavedN:n => `收藏（${n}）`, likedEmpty:'還沒有喜歡的句子。在卡片上按愛心就會出現在這裡。',
   progTitle:'學習紀錄', pDays:'最近 14 天', pGot:'看懂', pAgain:'再一次', pTopics:'各主題', pLevels:'各程度', pType:'打字練習', pBadges:'里程碑',
   pNote:'學習紀錄存在這台裝置的瀏覽器裡。',
@@ -701,7 +874,7 @@ const I18N = {
   tStat:(c, n, k) => `這次：${n} 題答對 ${c} 題 · 連續答對 ${k}`,
   share:'分享', shareTitle:'分享這張卡', close:'關閉', shDl:'存圖片（給 IG 用）', shCopy:'複製文字和連結',
   shCopied:'已複製，可以貼到任何地方。', shSaved:'圖片已存好，到 IG 從相簿發文。', shIg:'IG 沒有網頁分享連結，請先存圖片，再從相簿發文。', shLink:'這句太長放不進圖片，只分享網址。', tabTopics:'主題學習', tabPdf:'PDF 練習單', backCards:'← 回滑卡',
-  navSaved:n => `收藏庫（${n}）`, levelLbl:'我的程度', lvQ:'你的程度是？之後隨時可以改。',
+  navSaved:n => `收藏（${n}）`, levelLbl:'我的程度', lvQ:'你的程度是？之後隨時可以改。',
   bands:[['入門','第 1–2 級'],['初級','第 3 級'],['中級','第 4 級'],['進階','第 5 級以上']],
   again:'再一次', got:'看懂了', like:'喜歡', save:'收藏', tapReveal:'先讀讀看，再點一下看答案',
   swHelp:'先自己讀，再點卡片看拼音和英文。看懂就往右滑，要再練就往左滑。鍵盤：← 再一次、→ 看懂了、空白鍵翻面。',
@@ -715,6 +888,8 @@ const I18N = {
   tFriends:'朋友問候', tFriendsD:'打招呼、關心近況、約朋友、生日節日、安慰鼓勵',
   tGrandma:'阿嬤語錄', tGrandmaD:'吃飽沒？多穿一點！早點睡！',
   tKids:'跟小孩說話', tKidsD:'起床上學、吃飯、玩耍安全、睡前',
+  tMotiv:'每日激勵', tMotivD:'早安打氣、努力堅持、相信自己、工作和學中文加油',
+  tFood:'食物', tFoodD:'肉類、蔬菜、水果、點心、市場買菜、點餐和點飲料',
   tComplain:'抱怨', tComplainD:'工作、天氣、交通、生活小事', tSwear:'實用髒話', tSwearD:'大家真正會說的話，以及什麼時候不能說',
   back:'← 回首頁', choose:'選一個你想練習的子題：', shuffle:'再抽一次', toExport:'做成練習頁', randTitle:'隨機',
   listen:'朗讀（只念中文）', speed:'朗讀速度', sp1:'正常', sp2:'慢', sp3:'很慢',
@@ -746,14 +921,23 @@ const I18N = {
   wsLang:'翻譯語言', wl_en:'只印英文', wl_id:'印尼文＋英文', wl_vi:'越南文＋英文', soon:'（尚未提供）',
   h_wsLang:'英文一定會印。加選第二語言時，它會印在英文的上一行，句子翻譯和字義都一樣；英文那行的位置不變。'}
 };
-const T = k => (I18N[st.lang] || I18N.en)[k];
+const T = k => { const d = I18N[st.lang]; return d && k in d ? d[k] : I18N.en[k]; };
+// TL = language of translations, subtopic/category names and worksheet labels: id / vi follow the site language, English and 中文 use English
+const TL = () => st.lang === 'id' || st.lang === 'vi' ? st.lang : 'en';
+const WT = k => { const d = I18N[TL()]; return k in d ? d[k] : I18N.en[k]; };
+const trS = s => (TL() !== 'en' && s.x && s.x[TL()]) || s.en;
+const catName = z => WT('cats')[z] || z;
+const subName = (z, e) => (TL() !== 'en' && D && D.ST && D.ST[z] && D.ST[z][TL()]) || e;
+const CL = () => CATS.map(([z]) => [z, catName(z)]);
+const LANGS = [['en','English','en'], ['id','Bahasa Indonesia','id'], ['vi','Tiếng Việt','vi'], ['zh','中文','zh-Hant']];
+const WS_DEFS = ['Chinese Writing Practice', 'Latihan Menulis Mandarin', 'Luyện Viết Chữ Hán'];
 const mc = (ch, ghost, sz = 24, grid = st.grid) => `<div class="mc" style="width:${sz}px;height:${sz}px"><svg><use href="#ws-${grid}"/></svg>${ch ? `<i class="${ghost ? 'g' : ''}" style="font-size:${Math.round(sz * .78)}px">${esc(ch)}</i>` : ''}</div>`;
 const EXS = [['我','wǒ'],['要','yào'],['換','huàn'],['錢','qián'],['。','']];
 function exUnits(){ return `<div class="mrow">${EXS.map(([c,p]) => `<div class="mu">${c}<small>${p || '&nbsp;'}</small></div>`).join('')}</div>`; }
 function exRow(ghost, n = 9){ let h = ''; for(let k = 0; k < n; k++){ const x = EXS[k]; h += mc(ghost && x ? x[0] : '', true, 22); } return `<div class="mrow">${h}</div>`; }
 function exCharRow(tr, n = 13, sz = 22){ let h = mc('錢', false, sz); for(let k = 1; k < n; k++) h += mc(k <= tr ? '錢' : '', true, sz); return `<div class="mrow">${h}</div>`; }
 function exTop(seq){ const d = D && D.C['錢'] || ['qián','1',16,'','money'];
-  return `<div class="mtop"><b>qián</b><span>${esc(d[4])}</span><span class="lvb">TBCL L${esc(d[1])}</span>${seq ? `<span class="sq">${d[2]} strokes · ${[...d[3]].map(x => SEQ[x] || '').join('')}</span>` : ''}</div>`; }
+  return `<div class="mtop"><b>qián</b><span>${esc(d[4])}</span><span class="lvb">TBCL L${esc(d[1])}</span>${seq ? `<span class="sq">${esc(WT('wsStrokes')(d[2]))} · ${[...d[3]].map(x => SEQ[x] || '').join('')}</span>` : ''}</div>`; }
 function helpHTML(k){
   const tr = Math.min(+st.trace, 12), cp = +st.copies, sel = ` <small>(${esc(T('selected'))})</small>`;
   let text = T('h_' + k); if(typeof text === 'function') text = text(k === 'trace' ? tr : k === 'rows' ? +st.rows : cp);
@@ -771,25 +955,26 @@ function helpHTML(k){
   if(k === 'copies'){ ill = exUnits(); for(let c = 0; c < cp; c++) ill += exRow(c === 0 && st.traceRow); }
   if(k === 'wsLang'){ const ex = {id:'Saya mau menukar uang.', vi:'Tôi muốn đổi tiền.'};
     ill = `${exUnits()}${st.wsLang ? `<i style="font-size:12px;color:#b8322a">${esc(ex[st.wsLang])}</i>` : `<i style="font-size:12px;color:#b8322a">Saya mau menukar uang. <small>(${esc(T('wl_id'))})</small></i>`}<i style="font-size:12px">I want to exchange money.</i>${exRow(st.traceRow)}`; }
-  if(k === 'header') ill = `<div class="mpage"><span class="t1">${esc(st.wsTitle)}</span>${st.showTopic ? `<span class="t2">${esc((st.topicText.trim() || autoTopic()).slice(0, 18))}</span>` : ''}${st.showName ? '<div class="nm"><span>Name</span><span>Date</span></div>' : ''}<div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><span class="pn">1 / 3</span></div>`;
+  if(k === 'header') ill = `<div class="mpage"><span class="t1">${esc(st.wsTitle)}</span>${st.showTopic ? `<span class="t2">${esc((st.topicText.trim() || autoTopic()).slice(0, 18))}</span>` : ''}${st.showName ? `<div class="nm"><span>${esc(WT('wsName'))}</span><span>${esc(WT('wsDate'))}</span></div>` : ''}<div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><span class="pn">1 / 3</span></div>`;
   return `<p>${esc(text)}</p>${ill ? `<div class="ill">${ill}</div>` : ''}`;
 }
 function refreshTips(){ for(const t of document.querySelectorAll('.tip:not(.hide)')) t.innerHTML = helpHTML(t.dataset.tip); }
 function applyLang(){
-  document.documentElement.lang = st.lang === 'zh' ? 'zh-Hant' : 'en';
+  document.documentElement.lang = (LANGS.find(l => l[0] === st.lang) || LANGS[0])[2];
   for(const el of document.querySelectorAll('[data-t]')){ const v = T(el.dataset.t); if(typeof v === 'string') el.textContent = v; }
   for(const b of document.querySelectorAll('.info')) b.setAttribute('aria-label', T('infoAria'));
   refreshTips();
-  $('lEn').setAttribute('aria-pressed', st.lang === 'en'); $('lZh').setAttribute('aria-pressed', st.lang === 'zh');
+  $('langSel').value = st.lang;
 }
 let D = null, fontB64 = null, dlNs = null;
+const hasTr = l => !!D && (D.S.some(s => s.x && s.x[l]) || Object.values(D.C).some(c => c[5] && c[5][l]));
 
 const WSL = [['', 'wl_en'], ['id', 'wl_id'], ['vi', 'wl_vi']];
-const ROUTES = {'daily-life':'日常生活', factory:'工廠', finance:'金融', medical:'醫療', flirting:'搭訕約會', friends:'朋友問候', grandma:'阿嬤語錄', kids:'跟小孩說話', complaining:'抱怨', swearing:'實用髒話'};
+const ROUTES = {'daily-life':'日常生活', factory:'工廠', finance:'金融', medical:'醫療', flirting:'搭訕約會', friends:'朋友問候', grandma:'阿嬤語錄', kids:'跟小孩說話', complaining:'抱怨', swearing:'實用髒話', motivation:'每日激勵', food:'食物'};
 const DEF_BASE = (/^https?:$/.test(location.protocol) && !window.claude && !/claude/.test(location.hostname)) ? location.origin + location.pathname : 'https://chinese-sentence-reader.pages.dev/';
 const BANDS = [[1, 2.5], [3, 3.5], [4, 4.5], [5, 9]];
-const INTS = {daily:['日常生活'], factory:['工廠'], money:['金融'], health:['醫療'], dating:['搭訕約會'], friends:['朋友問候'], family:['阿嬤語錄','跟小孩說話'], local:['抱怨','實用髒話']};
-const INT_ICONS = {"daily": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><path d=\"M14 48L50 16l36 32\" fill=\"#e4572e\" stroke=\"#1b1a19\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"22\" y=\"46\" width=\"56\" height=\"40\" fill=\"#fff3d6\" stroke=\"#1b1a19\" stroke-width=\"3\"/><rect x=\"42\" y=\"60\" width=\"16\" height=\"26\" fill=\"#b9775a\" stroke=\"#1b1a19\" stroke-width=\"3\"/></svg>", "factory": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><path d=\"M10 86V46l20 12V46l20 12V46l20 12V22h12v64z\" fill=\"#9fb8d6\" stroke=\"#1b1a19\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"18\" y=\"66\" width=\"10\" height=\"10\" fill=\"#fff59d\"/><rect x=\"38\" y=\"66\" width=\"10\" height=\"10\" fill=\"#fff59d\"/><rect x=\"58\" y=\"66\" width=\"10\" height=\"10\" fill=\"#fff59d\"/><path d=\"M76 16c4-6 10 0 14-6\" stroke=\"#999\" stroke-width=\"3\" fill=\"none\"/></svg>", "money": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><rect x=\"10\" y=\"28\" width=\"80\" height=\"44\" rx=\"6\" fill=\"#7bc67e\" stroke=\"#1b1a19\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"50\" r=\"12\" fill=\"#bfe6c0\" stroke=\"#1b1a19\" stroke-width=\"3\"/><text x=\"50\" y=\"56\" font-size=\"16\" text-anchor=\"middle\" font-family=\"Arial\" font-weight=\"700\" fill=\"#1b1a19\">$</text></svg>", "health": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><rect x=\"16\" y=\"16\" width=\"68\" height=\"68\" rx=\"14\" fill=\"#fff\" stroke=\"#1b1a19\" stroke-width=\"3\"/><path d=\"M50 30v40M30 50h40\" stroke=\"#e53935\" stroke-width=\"12\"/></svg>", "dating": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><path d=\"M50 84S14 62 14 36a18 18 0 0 1 36-6 18 18 0 0 1 36 6c0 26-36 48-36 48z\" fill=\"#e53935\" stroke=\"#1b1a19\" stroke-width=\"3\"/></svg>", "friends": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><path d=\"M14 22h72v44H44L26 82V66H14z\" fill=\"#fff\" stroke=\"#1b1a19\" stroke-width=\"3\" stroke-linejoin=\"round\"/><circle cx=\"34\" cy=\"44\" r=\"4\" fill=\"#1b1a19\"/><circle cx=\"50\" cy=\"44\" r=\"4\" fill=\"#1b1a19\"/><circle cx=\"66\" cy=\"44\" r=\"4\" fill=\"#1b1a19\"/></svg>", "family": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><circle cx=\"50\" cy=\"30\" r=\"14\" fill=\"#f3d9b1\" stroke=\"#1b1a19\" stroke-width=\"3\"/><path d=\"M22 88c0-20 12-32 28-32s28 12 28 32z\" fill=\"#6fa8dc\" stroke=\"#1b1a19\" stroke-width=\"3\"/></svg>", "local": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><circle cx=\"50\" cy=\"50\" r=\"34\" fill=\"#f5c542\" stroke=\"#1b1a19\" stroke-width=\"3\"/><path d=\"M32 42h12M56 42h12\" stroke=\"#1b1a19\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M36 48v16M64 48v16\" stroke=\"#5bb4f0\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M38 70c8-8 16-8 24 0\" stroke=\"#1b1a19\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/></svg>"};
+const INTS = {daily:['日常生活','食物'], factory:['工廠'], money:['金融'], health:['醫療'], dating:['搭訕約會'], friends:['朋友問候'], family:['阿嬤語錄','跟小孩說話'], local:['抱怨','實用髒話'], motivation:['每日激勵']};
+const INT_ICONS = {"daily": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><path d=\"M14 48L50 16l36 32\" fill=\"#e4572e\" stroke=\"#1b1a19\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"22\" y=\"46\" width=\"56\" height=\"40\" fill=\"#fff3d6\" stroke=\"#1b1a19\" stroke-width=\"3\"/><rect x=\"42\" y=\"60\" width=\"16\" height=\"26\" fill=\"#b9775a\" stroke=\"#1b1a19\" stroke-width=\"3\"/></svg>", "factory": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><path d=\"M10 86V46l20 12V46l20 12V46l20 12V22h12v64z\" fill=\"#9fb8d6\" stroke=\"#1b1a19\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"18\" y=\"66\" width=\"10\" height=\"10\" fill=\"#fff59d\"/><rect x=\"38\" y=\"66\" width=\"10\" height=\"10\" fill=\"#fff59d\"/><rect x=\"58\" y=\"66\" width=\"10\" height=\"10\" fill=\"#fff59d\"/><path d=\"M76 16c4-6 10 0 14-6\" stroke=\"#999\" stroke-width=\"3\" fill=\"none\"/></svg>", "money": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><rect x=\"10\" y=\"28\" width=\"80\" height=\"44\" rx=\"6\" fill=\"#7bc67e\" stroke=\"#1b1a19\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"50\" r=\"12\" fill=\"#bfe6c0\" stroke=\"#1b1a19\" stroke-width=\"3\"/><text x=\"50\" y=\"56\" font-size=\"16\" text-anchor=\"middle\" font-family=\"Arial\" font-weight=\"700\" fill=\"#1b1a19\">$</text></svg>", "health": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><rect x=\"16\" y=\"16\" width=\"68\" height=\"68\" rx=\"14\" fill=\"#fff\" stroke=\"#1b1a19\" stroke-width=\"3\"/><path d=\"M50 30v40M30 50h40\" stroke=\"#e53935\" stroke-width=\"12\"/></svg>", "dating": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><path d=\"M50 84S14 62 14 36a18 18 0 0 1 36-6 18 18 0 0 1 36 6c0 26-36 48-36 48z\" fill=\"#e53935\" stroke=\"#1b1a19\" stroke-width=\"3\"/></svg>", "friends": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><path d=\"M14 22h72v44H44L26 82V66H14z\" fill=\"#fff\" stroke=\"#1b1a19\" stroke-width=\"3\" stroke-linejoin=\"round\"/><circle cx=\"34\" cy=\"44\" r=\"4\" fill=\"#1b1a19\"/><circle cx=\"50\" cy=\"44\" r=\"4\" fill=\"#1b1a19\"/><circle cx=\"66\" cy=\"44\" r=\"4\" fill=\"#1b1a19\"/></svg>", "family": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><circle cx=\"50\" cy=\"30\" r=\"14\" fill=\"#f3d9b1\" stroke=\"#1b1a19\" stroke-width=\"3\"/><path d=\"M22 88c0-20 12-32 28-32s28 12 28 32z\" fill=\"#6fa8dc\" stroke=\"#1b1a19\" stroke-width=\"3\"/></svg>", "local": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><circle cx=\"50\" cy=\"50\" r=\"34\" fill=\"#f5c542\" stroke=\"#1b1a19\" stroke-width=\"3\"/><path d=\"M32 42h12M56 42h12\" stroke=\"#1b1a19\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M36 48v16M64 48v16\" stroke=\"#5bb4f0\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M38 70c8-8 16-8 24 0\" stroke=\"#1b1a19\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/></svg>", "motivation": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><circle cx=\"50\" cy=\"62\" r=\"20\" fill=\"#f5c542\" stroke=\"#1b1a19\" stroke-width=\"3\"/><path d=\"M50 22v12M22 62H10M90 62H78M28 40l-8-8M72 40l8-8\" stroke=\"#1b1a19\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M8 86h84\" stroke=\"#1b1a19\" stroke-width=\"4\" stroke-linecap=\"round\"/></svg>"};
 const catInt = c => Object.keys(INTS).find(k => INTS[k].includes(c));
 const st = {seen:{}, log:{}, tst:{beg:{n:0, c:0}, int:{n:0, c:0}}, vTab:'liked', interests:null, boost:{}, tMode:'beg', tTone:true, myLv:-1, liked:[], saved:[], known:{}, again:[], shown:0, qrOn:true, qrBase:'', pyRow:true, lang:'en', rate:'1', lsubs:{}, rand:[], wsLang:'', v:'std', cats:['日常生活'], subs:null, lvMin:'1', lvMax:'表外', sel:[], mode:'char',
   grid:'tian', trace:'4', rows:'1', showSeq:true, showEn:true, traceRow:true, copies:'2',
@@ -800,7 +985,7 @@ function restore(d){ if(d && typeof d === 'object') for(const k in st) if(k in d
 
 function subsOf(v, cats){
   const out = [];
-  for(const s of D.S) if(s.v === v && cats.includes(s.c) && !out.some(o => o[0] === s.s)) out.push([s.s, s.se, s.c]);
+  for(const s of D.S) if(s.v === v && cats.includes(s.c) && !out.some(o => o[0] === s.s)) out.push([s.s, subName(s.s, s.se), s.c]);
   return out;
 }
 function filtered(){
@@ -810,8 +995,8 @@ function filtered(){
 }
 
 function renderFilters(){
-  const en = st.lang === 'en';
-  $('cats').innerHTML = CATS.map(([z,e]) => `<button class="chip big" data-cat="${esc(z)}" aria-pressed="${st.cats.includes(z)}">${en ? `${esc(e)} <span class="zh">${esc(z)}</span>` : `<span class="zh">${esc(z)}</span> ${esc(e)}`}</button>`).join('');
+  const en = st.lang !== 'zh';
+  $('cats').innerHTML = CL().map(([z,e]) => `<button class="chip big" data-cat="${esc(z)}" aria-pressed="${st.cats.includes(z)}">${en ? `${esc(e)} <span class="zh">${esc(z)}</span>` : `<span class="zh">${esc(z)}</span> ${esc(e)}`}</button>`).join('');
   const subs = subsOf(st.v, st.cats);
   if(!st.subs) st.subs = subs.slice(0, 1).map(s => s[0]);
   $('subs').innerHTML = subs.map(([z,e]) => `<button class="chip" data-sub="${esc(z)}" aria-pressed="${st.subs.includes(z)}">${en ? `${esc(e)} <span class="zh">${esc(z)}</span>` : `<span class="zh">${esc(z)}</span> · ${esc(e)}`}</button>`).join('') || `<span class="empty">${esc(T('pickTopic'))}</span>`;
@@ -841,13 +1026,13 @@ function listHTML(L, check){
     if(s.lv !== cur){
       cur = s.lv;
       const n = L.filter(x => x.lv === cur).length;
-      html += `<div class="lvh"><b>${cur === '表外' ? esc(T('beyond')) : (st.lang === 'zh' ? '第 ' + esc(cur) + ' 級' : 'Level ' + esc(cur))}</b><span>${esc(LVNAME(cur))} · ${esc(T('nSent')(n))}</span></div>`;
+      html += `<div class="lvh"><b>${cur === '表外' ? esc(T('beyond')) : (st.lang === 'zh' ? '第 ' + esc(cur) + ' 級' : esc(T('lvWord')) + ' ' + esc(cur))}</b><span>${esc(LVNAME(cur))} · ${esc(T('nSent')(n))}</span></div>`;
     }
     const on = st.sel.includes(s.i);
     html += `<${check ? 'label' : 'div'} class="card">${check ? `<input type="checkbox" data-i="${s.i}"${on ? ' checked' : ''} aria-label="${esc(T('select'))}">` : ''}
       <div class="sent zh">${sentHTML(s)}<button class="say" data-say="${s.i}" aria-label="${esc(T('listen'))}" title="${esc(T('listen'))}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16 8.5a4.5 4.5 0 0 1 0 7M18.5 6a8 8 0 0 1 0 12" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg></button></div>
-      <div class="en">${esc(s.en)}</div>
-      <div class="meta"><span class="tag lv">${s.lv === '表外' ? esc(T('beyond')) : 'L' + esc(s.lv)}</span><span class="tag pos">${esc(T('target'))} <span class="zh">${esc(s.f)}</span> · ${esc(POSNAME(s.fp))}</span><span class="tag">${st.lang === 'en' ? esc(s.se) : `<span class="zh">${esc(s.s)}</span>`}</span></div>
+      <div class="en">${esc(trS(s))}</div>
+      <div class="meta"><span class="tag lv">${s.lv === '表外' ? esc(T('beyond')) : 'L' + esc(s.lv)}</span><span class="tag pos">${esc(T('target'))} <span class="zh">${esc(s.f)}</span> · ${esc(POSNAME(s.fp))}</span><span class="tag">${st.lang !== 'zh' ? esc(subName(s.s, s.se)) : `<span class="zh">${esc(s.s)}</span>`}</span></div>
     </${check ? 'label' : 'div'}>`;
   }
   return html;
@@ -867,13 +1052,13 @@ function updateCount(){
 }
 function autoTopic(){
   const L = exportSet(); const subs = [...new Set(L.map(s => s.s))]; const cats = [...new Set(L.map(s => s.c))];
-  const en = [...new Set(L.map(s => s.se))];
-  const ce = c => (CATS.find(x => x[0] === c) || ['',''])[1];
+  const en = [...new Set(L.map(s => subName(s.s, s.se)))];
+  const ce = catName;
   if(subs.length === 1) return `${ce(cats[0])} · ${en[0]}  ${subs[0]}`;
   return cats.map(c => ce(c) + ' ' + c).join(' / ');
 }
 function syncForm(){
-  const has = l => !l || D.S.some(s => s.x && s.x[l]) || Object.values(D.C).some(c => c[5] && c[5][l]);
+  const has = l => !l || hasTr(l);
   $('wsLang').innerHTML = WSL.map(([l, key]) => `<option value="${l}"${has(l) ? '' : ' disabled'}${st.wsLang === l ? ' selected' : ''}>${esc(T(key) + (has(l) ? '' : T('soon')))}</option>`).join('');
   if(!has(st.wsLang)) st.wsLang = '';
   for(const k of ['grid','trace','rows','copies','rate']) $(k).value = st[k];
@@ -919,7 +1104,7 @@ function units(s){
   }
   return u;
 }
-function qrURL(id){ const b = (st.qrBase.trim() || DEF_BASE).replace(/#.*$/, ''); return b + '#say-' + id; }
+function qrURL(id, l = st.wsLang){ const b = (st.qrBase.trim() || DEF_BASE).replace(/#.*$/, ''); return b + (l ? (b.includes('?') ? '&' : '?') + 'l=' + l : '') + '#say-' + id; }
 function qrMatrix(text){ const q = qrcode(0, 'M'); q.addData(text); q.make(); const n = q.getModuleCount(); const m = []; for(let r = 0; r < n; r++){ m.push([]); for(let c = 0; c < n; c++) m[r].push(q.isDark(r, c)); } return m; }
 function qrSVG(text, mm){ const m = qrMatrix(text), n = m.length; let d = '';
   for(let r = 0; r < n; r++) for(let c = 0; c < n; c++) if(m[r][c]) d += `M${c} ${r}h1v1h-1z`;
@@ -956,8 +1141,8 @@ function charHTML(b){
   for(let k = 1; k < CH.N; k++) row1 += cellH(CH.sz, k <= b.tr ? b.c : '', 'g', CH.fs);
   let row2 = '';
   if(b.rows === 2) for(let k = 0; k < CH.N; k++) row2 += cellH(CH.sz, '', '', CH.fs);
-  const seq = b.seqOn && b.seq ? `<span class="sq">${b.sc} strokes · <em>${[...b.seq].map(d => SEQ[d] || '').join('')}</em></span>` : '';
-  return `<div class="ws-cb" style="height:${b.h}mm">${b.l2 ? `<div class="ws-l2">${esc(b.l2)}</div>` : ''}<div class="ws-ch"><b>${esc(b.py)}</b><span>${esc(b.en)}</span><span class="lv">${b.lv === '表外' ? 'Beyond TBCL' : 'TBCL L' + esc(b.lv)}</span>${seq}</div>
+  const seq = b.seqOn && b.seq ? `<span class="sq">${esc(WT('wsStrokes')(b.sc))} · <em>${[...b.seq].map(d => SEQ[d] || '').join('')}</em></span>` : '';
+  return `<div class="ws-cb" style="height:${b.h}mm">${b.l2 ? `<div class="ws-l2">${esc(b.l2)}</div>` : ''}<div class="ws-ch"><b>${esc(b.py)}</b><span>${esc(b.en)}</span><span class="lv">${b.lv === '表外' ? esc(WT('wsBeyond')) : 'TBCL L' + esc(b.lv)}</span>${seq}</div>
     <div class="ws-row">${row1}</div>${row2 ? `<div class="ws-row">${row2}</div>` : ''}</div>`;
 }
 function sentHTMLws(b){
@@ -973,14 +1158,14 @@ function sentHTMLws(b){
     }
     if(cp < b.copies - 1) grid += '<div class="ws-gap"></div>';
   }
-  const qr = b.qr ? `<div class="ws-qr">${qrSVG(b.qr, 14)}<span>${esc(I18N.en.scan)}</span></div>` : '';
+  const qr = b.qr ? `<div class="ws-qr">${qrSVG(b.qr, 14)}<span>${esc(WT('scan'))}</span></div>` : '';
   const tw = b.qr ? `style="width:${b.mN * SE.sz}mm"` : '';
   return `<div class="ws-sb" style="height:${b.h}mm;margin:0;position:relative">${qr}<div style="min-height:${b.top}mm">${model}${b.l2 ? `<div class="ws-en l2" ${tw}>${esc(b.l2)}</div>` : ''}${b.en ? `<div class="ws-en" ${tw}>${esc(b.en)}</div>` : ''}</div>${grid}</div>`;
 }
 function buildPages(M = layout()){
   const total = M.pages.length;
   return M.pages.map((p, i) => `<div class="ws-page"><div class="ws-top"><span>${esc(M.title)}</span><span class="tp">${esc(M.topic)}</span></div>
-    ${i === 0 && M.name ? '<div class="ws-name"><span>Name</span><span>Date</span></div>' : ''}${p.map(b => b.k === 'c' ? charHTML(b) : sentHTMLws(b)).join('')}
+    ${i === 0 && M.name ? `<div class="ws-name"><span>${esc(WT('wsName'))}</span><span>${esc(WT('wsDate'))}</span></div>` : ''}${p.map(b => b.k === 'c' ? charHTML(b) : sentHTMLws(b)).join('')}
     <div class="ws-num">${i + 1} / ${total}</div></div>`);
 }
 
@@ -1031,10 +1216,10 @@ function pdfChar(doc, b, y, grid){
   const base = y + 5.4; let x = X0;
   x += pdfMixed(doc, b.py, x, base, 5, {bold:true}) + 3;
   x += pdfMixed(doc, b.en, x, base, 4.2, {color:[40, 40, 40], max: 72}) + 3;
-  const lv = b.lv === '表外' ? 'Beyond TBCL' : 'TBCL L' + b.lv;
+  const lv = b.lv === '表外' ? WT('wsBeyond') : 'TBCL L' + b.lv;
   const lw = pdfMixed(doc, lv, x + 1.2, base - 0.2, 3.4, {bold:true});
   doc.setDrawColor(20, 20, 20); doc.setLineWidth(0.25); doc.roundedRect(x, base - 3.4, lw + 2.4, 4.5, 0.8, 0.8, 'S');
-  if(b.seqOn && b.seq) pdfMixed(doc, `${b.sc} strokes · ${[...b.seq].map(d => SEQ[d] || '').join('')}`, XR, base, 3.6, {align:'right', color:[100, 100, 100], max: XR - x - lw - 8});
+  if(b.seqOn && b.seq) pdfMixed(doc, `${WT('wsStrokes')(b.sc)} · ${[...b.seq].map(d => SEQ[d] || '').join('')}`, XR, base, 3.6, {align:'right', color:[100, 100, 100], max: XR - x - lw - 8});
   const r1 = y + 7.5;
   for(let k = 0; k < CH.N; k++){
     const cx = X0 + k * CH.sz; pdfCell(doc, cx, r1, CH.sz, grid);
@@ -1046,7 +1231,7 @@ function pdfSent(doc, b, y, grid){
   if(b.qr){ const m = qrMatrix(b.qr), n = m.length, q = 14, px = q / n, qx = XR - 4 - q, qy = y;
     doc.setFillColor(0, 0, 0);
     for(let r = 0; r < n; r++) for(let c = 0; c < n; c++) if(m[r][c]) doc.rect(qx + c * px, qy + r * px, px + 0.01, px + 0.01, 'F');
-    doc.setFont('sans', 'normal'); doc.setFontSize(PT(2.6)); doc.setTextColor(85, 85, 85); doc.text(I18N.en.scan, qx + q / 2, qy + q + 2.6, {align:'center'}); }
+    doc.setFont('sans', 'normal'); doc.setFontSize(PT(2.6)); doc.setTextColor(85, 85, 85); doc.text(WT('scan'), qx + q / 2, qy + q + 2.6, {align:'center'}); }
   b.u.forEach((x, i) => {
     const line = Math.floor(i / b.mN), cx = X0 + (i % b.mN) * SE.sz + SE.sz / 2, top = y + line * 13.5;
     pdfGlyph(doc, x.c, cx, top + 4.3, 8.2, false, x.lat);
@@ -1092,8 +1277,8 @@ async function makePDF(onProgress){
     let y = Y0;
     if(i === 0 && M.name){
       doc.setDrawColor(136, 136, 136); doc.setLineWidth(0.25);
-      pdfMixed(doc, 'Name', X0, y + 3.6, 3.6); doc.line(X0, y + 5, 101, y + 5);
-      pdfMixed(doc, 'Date', 111, y + 3.6, 3.6); doc.line(111, y + 5, XR, y + 5);
+      pdfMixed(doc, WT('wsName'), X0, y + 3.6, 3.6); doc.line(X0, y + 5, 101, y + 5);
+      pdfMixed(doc, WT('wsDate'), 111, y + 3.6, 3.6); doc.line(111, y + 5, XR, y + 5);
       y += 9;
     }
     for(const b of M.pages[i]){ if(b.k === 'c') pdfChar(doc, b, y, M.grid); else pdfSent(doc, b, y, M.grid); y += b.h; }
@@ -1157,13 +1342,13 @@ function learnSet(){
   return D.S.map((s, i) => ({...s, i})).filter(s => s.v === st.v && s.c === cat && pick.includes(s.s)).sort(sortRule);
 }
 function renderLearn(){
-  const r = route(), en = st.lang === 'en';
+  const r = route(), en = st.lang !== 'zh';
   const L = learnSet();
   if(r === 'random'){
     $('lTitle').innerHTML = `${esc(T('randTitle'))}${en ? '<span class="zh">隨機</span>' : ''}`;
     $('lSubs').innerHTML = '';
   } else {
-    const cat = ROUTES[r], ce = (CATS.find(c => c[0] === cat) || ['', ''])[1];
+    const cat = ROUTES[r], ce = catName(cat);
     $('lTitle').innerHTML = en ? `${esc(ce)}<span class="zh">${esc(cat)}</span>` : `<span class="zh" style="margin:0;color:inherit;font-size:30px">${esc(cat)}</span>`;
     const pick = st.lsubs[st.v + cat], subs = subsOf(st.v, [cat]);
     const count = z => D.S.filter(x => x.v === st.v && x.c === cat && x.s === z).length;
@@ -1231,7 +1416,7 @@ function renderSay(id){
   const i = D.S.findIndex(s => s.id === id);
   if(i < 0){ $('sayBox').innerHTML = `<p class="empty">${esc(T('notFound'))}</p>`; return; }
   const s = D.S[i], spk = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16 8.5a4.5 4.5 0 0 1 0 7M18.5 6a8 8 0 0 1 0 12" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>';
-  $('sayBox').innerHTML = `<div class="sent zh">${sentHTML(s)}</div><div class="en">${esc(s.en)}</div>
+  $('sayBox').innerHTML = `<div class="sent zh">${sentHTML(s)}</div><div class="en">${esc(trS(s))}</div>
     <div class="bigplay"><button id="sayN">${spk}${esc(T('tap'))}</button><button class="alt" id="sayS">${spk}${esc(T('slowBtn'))}</button></div>`;
   $('sayN').onclick = e => playSentence(i, e.currentTarget, 1);
   $('sayS').onclick = e => playSentence(i, e.currentTarget, .6);
@@ -1255,16 +1440,23 @@ function pickCard(exclude){
   const due = st.again.filter(a => a.due <= st.shown && D.S[a.i] && D.S[a.i].v === st.v && !exclude.includes(a.i)).sort((a, b) => a.due - b.due)[0];
   if(due){ st.again = st.again.filter(a => a !== due); return due.i; }
   const cur = Math.max(0, st.myLv), r = Math.random();
+  // Daily motivation: about 5% of cards, whatever interests were picked (more if it is one of them)
+  const MOT = '每日激勵', mine0 = st.interests && st.interests.length ? st.interests : null, motMine = !!(mine0 && mine0.includes('motivation'));
+  if(Math.random() < .05){
+    const pool = D.S.map((s, i) => i).filter(i => D.S[i].v === st.v && D.S[i].c === MOT && !exclude.includes(i) && !sess.recent.includes(i));
+    const near = pool.filter(i => bandOf(D.S[i].n) <= cur + 1), from = near.length ? near : pool;
+    if(from.length){ const fresh = from.filter(i => !st.known[D.S[i].id]), f = fresh.length ? fresh : from; return f[Math.floor(Math.random() * f.length)]; }
+  }
   const order = r < .7 ? [cur, cur - 1, cur + 1] : r < .9 ? [cur - 1, cur, cur + 1] : [cur + 1, cur, cur - 1];
   for(const b of order){
     if(b < 0 || b >= BANDS.length) continue;
-    let cand = D.S.map((s, i) => i).filter(i => D.S[i].v === st.v && bandOf(D.S[i].n) === b && !exclude.includes(i) && !sess.recent.includes(i));
+    let cand = D.S.map((s, i) => i).filter(i => D.S[i].v === st.v && bandOf(D.S[i].n) === b && !exclude.includes(i) && !sess.recent.includes(i) && (motMine || D.S[i].c !== MOT));
     if(!cand.length) continue;
     const mine = st.interests && st.interests.length ? st.interests : null;
     if(mine){
       const inside = cand.filter(i => mine.includes(catInt(D.S[i].c))), outside = cand.filter(i => !mine.includes(catInt(D.S[i].c)));
-      cand = (Math.random() < .8 ? inside : outside).length ? (Math.random() < .8 ? inside : outside) : (inside.length ? inside : outside);
-      if(!cand.length) cand = inside.length ? inside : outside;
+      const pick = Math.random() < .8 ? inside : outside;
+      cand = pick.length ? pick : (inside.length ? inside : outside);
     }
     const w = cand.map(i => (st.known[D.S[i].id] ? .25 : 1) * (1 + Math.min(4, st.boost[catInt(D.S[i].c)] || 0) * .5)), tot = w.reduce((a, x) => a + x, 0);
     let x = Math.random() * tot;
@@ -1278,7 +1470,7 @@ const spkSVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 
 function cardHTML(i, back){
   const s = D.S[i], src = imgSrc(s.id), img = src ? `<div class="cimg"><img src="${esc(src)}" alt="" draggable="false"></div>` : '';
   return `<div class="c3${back ? ' back' : ''}" data-ci="${i}">
-    <div class="ctop"><span class="tag lv">${s.lv === '表外' ? esc(T('beyond')) : 'L' + esc(s.lv)}</span><span class="tag">${st.lang === 'en' ? esc(s.se) : `<span class="zh">${esc(s.s)}</span>`}</span></div>
+    <div class="ctop"><span class="tag lv">${s.lv === '表外' ? esc(T('beyond')) : 'L' + esc(s.lv)}</span><span class="tag">${st.lang !== 'zh' ? esc(subName(s.s, s.se)) : `<span class="zh">${esc(s.s)}</span>`}</span></div>
     ${img}
     <div class="cmain"><div class="cz zh">${esc(sayText(s))}</div><div class="hint">${esc(T('tapReveal'))}</div></div>
     <div class="stamp l">${esc(T('stampL'))}</div><div class="stamp r">${esc(T('stampR'))}</div></div>`;
@@ -1286,13 +1478,13 @@ function cardHTML(i, back){
 function reveal(card){
   if(card.dataset.rev) return; card.dataset.rev = '1';
   const i = +card.dataset.ci, s = D.S[i];
-  card.querySelector('.cmain').innerHTML = `<div class="sent zh">${sentHTML(s)}<button class="say" data-say="${i}" aria-label="${esc(T('listen'))}">${spkSVG}</button></div><div class="en">${esc(s.en)}</div>`;
+  card.querySelector('.cmain').innerHTML = `<div class="sent zh">${sentHTML(s)}<button class="say" data-say="${i}" aria-label="${esc(T('listen'))}">${spkSVG}</button></div><div class="en">${esc(trS(s))}</div>`;
   playSentence(i, card.querySelector('.say'), +st.rate);
 }
 function bump(s){ const k = catInt(s.c); if(st.interests && st.interests.length && !st.interests.includes(k)) st.boost[k] = (st.boost[k] || 0) + 1; }
 function renderInterests(){
   const names = T('intNames'), sel = st._draft || [];
-  $('intTiles').innerHTML = Object.keys(INTS).map(k => { const on = sel.includes(k); return `<button class="itile" data-int="${k}" aria-pressed="${on}"${!on && sel.length >= 3 ? ' disabled' : ''}>${INT_ICONS[k]}<b>${esc(names[k][0])}</b><span class="${st.lang === 'en' ? 'zh' : ''}">${esc(names[k][1])}</span></button>`; }).join('');
+  $('intTiles').innerHTML = Object.keys(INTS).map(k => { const on = sel.includes(k); return `<button class="itile" data-int="${k}" aria-pressed="${on}"${!on && sel.length >= 3 ? ' disabled' : ''}>${INT_ICONS[k]}<b>${esc(names[k][0])}</b><span class="${st.lang !== 'zh' ? 'zh' : ''}">${esc(names[k][1])}</span></button>`; }).join('');
   $('intGo').disabled = !sel.length;
   $('funSw').checked = st.v === 'fun';
 }
@@ -1335,7 +1527,7 @@ function bindDrag(card){
   card.addEventListener('pointerup', end); card.addEventListener('pointercancel', end);
 }
 function renderSwipe(){
-  const en = st.lang === 'en';
+  const en = st.lang !== 'zh';
   $('swTitle').innerHTML = `${esc(T('swHead'))}${en ? '<span class="zh">今日練習</span>' : ''}`;
   const bands = T('bands');
   $('myLv').innerHTML = bands.map(([n, d], k) => `<option value="${k}"${k === st.myLv ? ' selected' : ''}>${esc(n)} · ${esc(d)}</option>`).join('');
@@ -1352,7 +1544,7 @@ function renderSaved(){
   $('vLikedN').textContent = T('vLikedN')(st.liked.length); $('vSavedN').textContent = T('vSavedN')(st.saved.length);
   const L = st[key].map(id => D.S.findIndex(s => s.id === id)).filter(i => i >= 0);
   $('savedExport').classList.toggle('hide', !L.length);
-  $('savedList').innerHTML = L.length ? L.map(i => { const s = D.S[i]; return `<div class="srow"><div><div class="sent zh">${sentHTML(s)}<button class="say" data-say="${i}" aria-label="${esc(T('listen'))}">${spkSVG}</button></div><div class="en">${esc(s.en)}</div></div><button class="ghost" data-unsave="${esc(s.id)}">${esc(T('remove'))}</button></div>`; }).join('')
+  $('savedList').innerHTML = L.length ? L.map(i => { const s = D.S[i]; return `<div class="srow"><div><div class="sent zh">${sentHTML(s)}<button class="say" data-say="${i}" aria-label="${esc(T('listen'))}">${spkSVG}</button></div><div class="en">${esc(trS(s))}</div></div><button class="ghost" data-unsave="${esc(s.id)}">${esc(T('remove'))}</button></div>`; }).join('')
     : `<p class="empty">${esc(T(key === 'liked' ? 'likedEmpty' : 'savedEmpty'))}</p>`;
 }
 function navCounts(){ $('navSaved').textContent = T('navSaved')(new Set([...st.liked, ...st.saved]).size); }
@@ -1485,11 +1677,11 @@ function renderTyping(){
     const list = [...opts].sort(() => Math.random() - .5);
     let k = -1;
     const zh = s.t.map(t => t.length < 2 ? esc(t[0]) : [...t[0]].map(c => { if(/[\u3400-\u9fff]/.test(c)) k++; return k === tgt.k && /[\u3400-\u9fff]/.test(c) ? `<span class="tgt">${esc(c)}</span>` : esc(c); }).join('')).join('');
-    $('tBox').innerHTML = `<p class="legend">${esc(T('tPick'))}</p><div class="tq zh">${zh}</div><p class="ten">${esc(s.en)}</p>
+    $('tBox').innerHTML = `<p class="legend">${esc(T('tPick'))}</p><div class="tq zh">${zh}</div><p class="ten">${esc(trS(s))}</p>
       <div class="opts">${list.map(o => `<button class="opt" data-opt="${esc(o)}" data-right="${o === tgt.p ? 1 : 0}">${esc(o)}</button>`).join('')}</div>
       <div class="trow" id="tAfter"></div>`;
   } else {
-    $('tBox').innerHTML = `<p class="legend">${esc(T('tTypeQ'))}</p><div class="tq zh">${esc(sayText(s))}${speak}</div><p class="ten">${esc(s.en)}</p>
+    $('tBox').innerHTML = `<p class="legend">${esc(T('tTypeQ'))}</p><div class="tq zh">${esc(sayText(s))}${speak}</div><p class="ten">${esc(trS(s))}</p>
       <input class="tin" id="tIn" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${esc(T('tPh'))}" aria-label="${esc(T('tTypeQ'))}">
       <div class="trow"><button class="btn" id="tGo" style="flex:1">${esc(T('tCheck'))}</button><button class="ghost" id="tShow">${esc(T('tReveal'))}</button></div>
       <div id="tRes"></div>`;
@@ -1531,7 +1723,7 @@ async function shareCanvas(i){
   const toks = []; for(const t of s.t){ if(t.length < 2){ toks.push({c: t[0], p: ''}); continue; } const py = t[1].split(' '); [...t[0]].forEach((c, k) => toks.push({c, p: py[k] || ''})); }
   const cw = 86, perLine = Math.floor((W - 120) / cw), lines = Math.ceil(toks.length / perLine);
   g.font = '34px "Source Sans 3", Arial, sans-serif';
-  const enLines = Math.max(1, Math.ceil(g.measureText(s.en).width / (W - 140)));
+  const enLines = Math.max(1, Math.ceil(g.measureText(trS(s)).width / (W - 140)));
   const blockH = lines * 128 + 20 + enLines * 46, top = Math.round(W * 0.6), avail = H - 110 - top;
   let y = top + Math.max(110, (avail - blockH) / 2 + 100);
   g.textAlign = 'center'; g.textBaseline = 'alphabetic';
@@ -1546,7 +1738,7 @@ async function shareCanvas(i){
     y += 128;
   }
   g.fillStyle = '#333'; g.font = '34px "Source Sans 3", Arial, sans-serif';
-  const words = s.en.split(' '); let line = '', ly = y - 30;
+  const words = trS(s).split(' '); let line = '', ly = y - 30;
   for(const w of words){ if(g.measureText(line + w).width > W - 140){ g.fillText(line.trim(), W / 2, ly); ly += 46; line = ''; } line += w + ' '; }
   g.fillText(line.trim(), W / 2, ly);
   g.fillStyle = getComputedStyle(document.body).getPropertyValue('--bandInk').trim() || '#fff';
@@ -1555,11 +1747,11 @@ async function shareCanvas(i){
 }
 let shareCtx = null;
 async function openShare(i){
-  const s = D.S[i], url = qrURL(s.id);
+  const s = D.S[i], url = qrURL(s.id, TL() === 'en' ? '' : TL());
   const py = s.t.filter(t => t.length > 1).map(t => t[1]).join(' ');
-  const text = `${sayText(s)}\n${py}\n${s.en}\n— Daily Dose of Mandarin 每日華語`;
+  const text = `${sayText(s)}\n${py}\n${trS(s)}\n— Daily Dose of Mandarin 每日華語`;
   const nChars = s.t.reduce((n, t) => n + (t.length > 1 ? [...t[0]].length : 1), 0);
-  const tooLong = nChars > 33 || s.en.length > 140;   // won't fit the picture: share the link only
+  const tooLong = nChars > 33 || trS(s).length > 140;   // won't fit the picture: share the link only
   let blob = null, file = null;
   if(!tooLong){ blob = await shareCanvas(i); file = new File([blob], `daily-mandarin-${s.id}.png`, {type: 'image/png'}); }
   shareCtx = {blob, file, text: tooLong ? 'Daily Dose of Mandarin 每日華語' : text, url, s};
@@ -1679,7 +1871,15 @@ document.addEventListener('click', e => {
   if(open){ tip.innerHTML = helpHTML(k); tip.classList.remove('hide'); b.setAttribute('aria-expanded', 'true'); }
 });
 addEventListener('keydown', e => { if(e.key === 'Escape'){ $('shareModal').classList.add('hide'); for(const t of document.querySelectorAll('.tip')) t.classList.add('hide'); for(const x of document.querySelectorAll('.info')) x.setAttribute('aria-expanded', 'false'); } });
-for(const [id, l] of [['lEn','en'],['lZh','zh']]) $(id).onclick = () => { if(st.lang !== l){ st.lang = l; renderAll(); navCounts(); if(!$('learn').classList.contains('hide')) renderLearn(); if(!$('swipeView').classList.contains('hide')) renderSwipe(); if(!$('savedView').classList.contains('hide')) renderSaved(); if(!$('typeView').classList.contains('hide')) renderTyping(); if(!$('progView').classList.contains('hide')) renderProgress(); if(!$('pv').classList.contains('hide')) $('pvTitle').textContent = T('pvTitle')($('pages').children.length, T(st.mode === 'char' ? 'mChar' : 'mSent')); snap(); } };
+$('langSel').onchange = e => { const l = e.target.value; if(st.lang === l || !I18N[l]) return; setLang(l); };
+function setLang(l){
+  st.lang = l;
+  // worksheets: Indonesian / Vietnamese site prints that language above the English line (when translations exist); English site prints English only
+  if(l === 'id' || l === 'vi') st.wsLang = hasTr(l) ? l : ''; else if(l === 'en') st.wsLang = '';
+  if(WS_DEFS.includes(st.wsTitle)) st.wsTitle = WT('wsTitleDef');
+  if($('wsTitle')) $('wsTitle').value = st.wsTitle;
+  renderAll(); navCounts(); if(!$('learn').classList.contains('hide')) renderLearn(); if(!$('swipeView').classList.contains('hide')) renderSwipe(); if(!$('savedView').classList.contains('hide')) renderSaved(); if(!$('typeView').classList.contains('hide')) renderTyping(); if(!$('progView').classList.contains('hide')) renderProgress(); if(!$('pv').classList.contains('hide')) $('pvTitle').textContent = T('pvTitle')($('pages').children.length, T(st.mode === 'char' ? 'mChar' : 'mSent')); save(); snap();
+}
 $('pdf').onclick = async () => {
   if(!exportSet().length){ $('msg').textContent = T('nothing'); return; }
   const btn = $('pdf'); btn.disabled = true; $('msg').textContent = T('making');
@@ -1709,8 +1909,9 @@ addEventListener('claude:export', e => e.detail.setRows('#list', filtered().map(
 
 let snap = () => {};
 async function start(hot){
-  try{ restore(JSON.parse(localStorage.getItem(KEY) || 'null')); }catch(e){}
+  let had = false; try{ const d = JSON.parse(localStorage.getItem(KEY) || 'null'); had = !!d; restore(d); }catch(e){}
   restore(hot);
+  try{ const ql = new URLSearchParams(location.search).get('l'); if(ql && I18N[ql] && !had && !(hot && hot.lang)) st.lang = ql; }catch(e){}
   applyLang(); $('list').innerHTML = `<p class="empty">${esc(T('loading'))}</p>`;
   try{
     D = await (await fetch('data.json')).json();

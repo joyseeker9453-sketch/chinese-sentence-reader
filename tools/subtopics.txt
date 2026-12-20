@@ -1,0 +1,132 @@
+# 子題 | Bahasa Indonesia | Tiếng Việt
+# Subtopic names shown when the site language is Indonesian or Vietnamese.
+# English names live in sentences.txt (the "##" header lines).
+什麼時候不能說 | Kapan tidak boleh diucapkan | Khi nào không nên nói
+優雅地生氣 | Marah dengan sopan | Tức giận một cách lịch sự
+口頭禪 | Seruan sehari-hari | Câu cửa miệng
+機車的人 | Orang yang menyebalkan | Người khó chịu
+罵人的話 | Makian yang perlu dikenali | Những câu chửi cần biết
+髒話翻譯機 | Penerjemah kata kasar | Máy dịch câu chửi
+上下班與打卡 | Absen masuk & pulang | Chấm công vào & ra
+品管完美主義 | Si perfeksionis | Người cầu toàn
+品質檢查 | Pemeriksaan kualitas | Kiểm tra chất lượng
+安全第一帥第二 | Keselamatan nomor satu, ganteng nomor dua | An toàn trước, đẹp trai sau
+工作安全 | Keselamatan kerja | An toàn lao động
+打卡人生 | Hidup dari absen ke absen | Cuộc đời chấm công
+機器操作 | Mengoperasikan mesin | Vận hành máy móc
+機器有脾氣 | Mesin juga punya mood | Máy móc cũng có tính khí
+薪水去哪了 | Gajiku ke mana? | Lương đi đâu mất rồi?
+薪水與加班 | Gaji & lembur | Lương & tăng ca
+請假 | Minta izin cuti | Xin nghỉ phép
+請假的藝術 | Seni minta izin | Nghệ thuật xin nghỉ
+厭世上班族 | Pekerja kantoran yang sudah lelah | Dân văn phòng chán đời
+天氣與交通 | Cuaca & lalu lintas | Thời tiết & giao thông
+小事崩潰 | Stres karena hal kecil | Suy sụp vì chuyện nhỏ
+工作抱怨 | Mengeluh soal kerja | Than phiền về công việc
+生活小事 | Hal-hal kecil yang menjengkelkan | Chuyện bực mình hằng ngày
+臺灣天氣 | Cuaca Taiwan | Thời tiết Đài Loan
+傳訊息 | Kirim pesan | Nhắn tin
+已讀不回 | Cuma dibaca, tidak dibalas | Đã xem không trả lời
+爛梗開場白 | Gombalan garing | Câu mở đầu sến súa
+稱讚對方 | Memuji | Khen ngợi
+約對方出去 | Mengajak kencan | Rủ đi chơi
+約會中 | Saat kencan | Trong buổi hẹn hò
+約會大作戰 | Operasi ajak kencan | Chiến dịch rủ đi hẹn hò
+約會災難 | Kencan yang kacau | Buổi hẹn thảm họa
+誇過頭 | Pujian yang berlebihan | Khen quá lố
+開口搭訕 | Memulai obrolan | Bắt chuyện
+交通 | Bepergian | Đi lại
+吃貨日記 | Buku harian si doyan makan | Nhật ký người mê ăn
+吃飯點餐 | Makan di luar | Ăn uống & gọi món
+室友與蟑螂 | Teman kos & kecoak | Bạn cùng phòng & gián
+尷尬打招呼 | Sapaan yang canggung | Chào hỏi ngượng ngùng
+我的錢包在哭 | Dompetku menangis | Ví tiền của tôi đang khóc
+打招呼與自我介紹 | Salam & perkenalan | Chào hỏi & giới thiệu
+看醫生 | Ke dokter | Đi khám bệnh
+租房子與住家 | Tempat tinggal | Nhà ở
+買東西 | Belanja | Mua sắm
+迷路大師 | Jagoan nyasar | Chuyên gia lạc đường
+醫生我沒事吧 | Dok, saya tidak apa-apa, kan? | Bác sĩ ơi, tôi không sao chứ?
+好久不見 | Lama tidak bertemu | Lâu rồi không gặp
+安慰與鼓勵 | Menghibur & menyemangati | An ủi & động viên
+很爛的安慰 | Hiburan yang payah | An ủi dở tệ
+打招呼 | Menyapa | Chào hỏi
+生日與節日 | Ulang tahun & hari raya | Sinh nhật & ngày lễ
+生日驚喜 | Kejutan ulang tahun | Bất ngờ sinh nhật
+約朋友 | Bikin rencana | Hẹn bạn bè
+群組聊天 | Grup chat yang kacau | Nhóm chat hỗn loạn
+關心近況 | Menanyakan kabar | Hỏi thăm tình hình
+十萬個為什麼 | Seratus ribu pertanyaan "kenapa" | Mười vạn câu hỏi vì sao
+吃飯時間 | Waktu makan | Giờ ăn
+爸媽絕招 | Jurus orang tua | Chiêu của bố mẹ
+玩耍與安全 | Bermain & keselamatan | Vui chơi & an toàn
+睡前大戰 | Perang sebelum tidur | Cuộc chiến giờ đi ngủ
+睡前時間 | Waktu tidur | Giờ đi ngủ
+討價還價 | Tawar-menawar dengan anak | Mặc cả với trẻ con
+起床上學 | Pagi hari & sekolah | Buổi sáng & đi học
+常見症狀 | Gejala umum | Triệu chứng thường gặp
+急診 | Gawat darurat | Cấp cứu
+掛號大冒險 | Petualangan pendaftaran | Cuộc phiêu lưu đăng ký khám
+掛號與健保卡 | Pendaftaran & kartu NHI | Đăng ký khám & thẻ bảo hiểm y tế
+症狀大集合 | Pesta gejala | Tổng hợp triệu chứng
+看診 | Diperiksa dokter | Khám bệnh
+藥局拿藥 | Di apotek | Lấy thuốc ở nhà thuốc
+藥袋人生 | Hidup menurut kantong obat | Cuộc đời theo túi thuốc
+醫生說 | Kata dokter | Bác sĩ nói
+ATM 操作 | Menggunakan ATM | Sử dụng ATM
+ATM跟我有仇 | ATM benci aku | ATM thù tôi
+借錢大師 | Jagoan pinjam uang | Chuyên gia mượn tiền
+借錢與還錢 | Meminjam & mengembalikan uang | Vay & trả tiền
+分期人生 | Hidup serba cicilan | Cuộc đời trả góp
+分期付款 | Cicilan | Trả góp
+利息 | Bunga | Lãi suất
+利息的魔法 | Keajaiban bunga | Phép màu của lãi suất
+加密貨幣 | Mata uang kripto | Tiền mã hóa
+匯款 | Kirim uang | Chuyển tiền
+匯率 | Kurs | Tỷ giá
+匯率雲霄飛車 | Roller coaster kurs | Tàu lượn tỷ giá
+存款與提款 | Setor & tarik tunai | Gửi & rút tiền
+存錢挑戰 | Tantangan menabung | Thử thách tiết kiệm
+幣圈奇幻 | Fantasi dunia kripto | Thế giới tiền ảo kỳ ảo
+投資與股票 | Investasi & saham | Đầu tư & cổ phiếu
+換錢 | Tukar uang | Đổi tiền
+換錢大作戰 | Operasi tukar uang | Đại chiến đổi tiền
+股市心臟病 | Serangan jantung pasar saham | Đau tim vì chứng khoán
+銀行開戶 | Buka rekening bank | Mở tài khoản ngân hàng
+錢錢回家記 | Uang pulang kampung | Hành trình tiền về nhà
+開戶闖關 | Misi buka rekening | Thử thách mở tài khoản
+人生道理 | Nasihat hidup | Đạo lý cuộc sống
+吃飽沒 | Sudah makan? | Ăn cơm chưa?
+早點睡 | Tidur lebih awal | Ngủ sớm đi
+穿暖一點 | Pakai baju yang hangat | Mặc ấm vào
+阿嬤的催婚 | Kapan nikah? | Bao giờ lấy chồng/vợ?
+阿嬤的養生 | Tips sehat ala nenek | Bí quyết sống khỏe của bà
+阿嬤覺得你冷 | Nenek pikir kamu kedinginan | Bà nghĩ cháu đang lạnh
+阿嬤覺得你餓 | Nenek pikir kamu lapar | Bà nghĩ cháu đang đói
+早安打氣 | Semangat pagi | Tiếp năng lượng buổi sáng
+努力與堅持 | Kerja keras & pantang menyerah | Chăm chỉ & kiên trì
+跌倒再站起來 | Bangkit lagi | Ngã rồi lại đứng dậy
+相信自己 | Percaya pada diri sendiri | Tin vào bản thân
+工作加油 | Semangat kerja | Cố lên trong công việc
+學中文加油 | Semangat belajar Mandarin | Cố lên học tiếng Trung
+早上起不來 | Susah bangun pagi | Sáng không dậy nổi
+明天再努力 | Mulai besok saja | Mai rồi cố gắng
+運動三分鐘 | Olahraga tiga menit | Tập thể dục ba phút
+雞湯喝太多 | Kebanyakan kata-kata motivasi | Quá liều "súp gà tâm hồn"
+為了薪水 | Demi gaji | Vì đồng lương
+中文好難 | Bahasa Mandarin itu susah | Tiếng Trung khó quá
+肉類和海鮮 | Daging & makanan laut | Thịt & hải sản
+蔬菜 | Sayuran | Rau củ
+水果 | Buah | Trái cây
+點心餅乾 | Camilan & kue | Đồ ăn vặt & bánh kẹo
+市場買菜 | Belanja di pasar | Đi chợ
+點餐 | Memesan makanan | Gọi món
+點飲料 | Memesan minuman | Gọi đồ uống
+不吃什麼 | Pantangan makanan | Những món tôi không ăn
+肉食主義 | Pecinta daging | Hội mê thịt
+青菜的敵人 | Musuh sayuran | Kẻ thù của rau
+水果控 | Maniak buah | Cuồng trái cây
+零食是我的朋友 | Camilan adalah temanku | Đồ ăn vặt là bạn tôi
+市場阿姨 | Ibu-ibu pasar | Các cô ngoài chợ
+點餐困難症 | Bingung mau pesan apa | Hội chứng khó gọi món
+手搖飲人生 | Hidup bersama bubble tea | Cuộc đời trà sữa
