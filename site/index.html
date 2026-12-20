@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>華語句子讀寫練習</title>
+<meta name="claude:search" content="A Chinese reading and writing practice tool for English speakers, built around topic sentences for daily life, factory work and banking, sorted by TBCL level with verbs first, then nouns, then adjectives. Pick a standard or a super-fun joke version, tick sentences, and download A4 portrait PDF worksheets: character tracing grids with pinyin, English meaning and level, or sentence copying sheets with pinyin under each character. Like a printable Chinese handwriting workbook generator.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700;800&display=swap">
+<style>
+@font-face{font-family:TWKai;src:url(kai.woff2) format("woff2");font-display:swap}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141312);--ink:light-dark(#1b1a19,#efece6);--mute:light-dark(#62605c,#a7a39b);--line:light-dark(#e4e0d8,#33302c);--card:light-dark(#ffffff,#1d1b19);--band:#b8322a;--bandInk:#fff;--acc:light-dark(#b8322a,#ff7a6b);--accSoft:light-dark(#fbe9e6,#3a1f1c);--jade:light-dark(#0f6e5a,#5fd3b5)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+body[data-v=fun]{--band:#ffd23f;--bandInk:#1b1a19;--acc:light-dark(#d9480f,#ff9a5c);--accSoft:light-dark(#fff1c2,#3a2f12)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Source Sans 3",system-ui,"PingFang TC","Microsoft JhengHei",sans-serif;overflow-x:clip}
+.zh{font-family:TWKai,"DFKai-SB",BiauKai,"標楷體","Kaiti TC",serif}
+button,select,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body data-v="std">
+
+<style>
+header{background:var(--band);color:var(--bandInk);transition:background .3s}
+header .wrap{display:flex;flex-wrap:wrap;gap:18px 32px;align-items:flex-end;justify-content:space-between;padding-top:30px;padding-bottom:26px}
+header h1{margin:0;font-size:clamp(34px,6vw,52px);line-height:1.05;font-weight:400}
+header p{margin:8px 0 0;max-width:60ch;font-size:17px;opacity:.92}
+.seg{display:inline-flex;border:2px solid currentColor;border-radius:999px;padding:3px;gap:3px}
+.seg button{border:0;background:transparent;border-radius:999px;padding:9px 18px;min-height:44px;font-weight:700}
+.seg button[aria-pressed=true]{background:var(--bandInk);color:var(--band)}
+</style>
+<header>
+  <div class="wrap">
+    <div>
+      <h1 class="zh" id="title">華語句子讀寫練習</h1>
+      <p id="sub">Learn to read Chinese through real sentences. Sorted by TBCL level, then verbs, nouns and adjectives. Pick sentences, then export A4 worksheets.</p>
+    </div>
+    <div class="seg" role="group" aria-label="版本 Version">
+      <button id="vStd" aria-pressed="true">一般版 Standard</button>
+      <button id="vFun" aria-pressed="false">爆笑版 Super fun</button>
+    </div>
+  </div>
+</header>
+
+<style>
+.ctl{border-bottom:1px solid var(--line);padding:18px 0 14px;background:var(--bg)}
+.ctl .wrap{display:grid;gap:12px}
+.rowc{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.lab{font-size:13px;color:var(--mute);font-weight:700;margin-right:4px;min-width:5.5em}
+.chip{border:1.5px solid var(--line);background:var(--card);border-radius:999px;padding:7px 14px;min-height:40px;font-size:15px}
+.chip[aria-pressed=true]{border-color:var(--acc);background:var(--accSoft);color:var(--acc);font-weight:700}
+.chip.big{font-size:17px;padding:9px 18px;min-height:44px}
+select{border:1.5px solid var(--line);background:var(--card);border-radius:10px;padding:8px 10px;min-height:40px;font-size:16px}
+.ghost{border:1.5px solid var(--line);background:transparent;border-radius:10px;padding:7px 12px;min-height:40px;font-size:14px}
+</style>
+<section class="ctl" aria-label="篩選 Filters">
+  <div class="wrap">
+    <div class="rowc"><span class="lab">主題 Topic</span><span id="cats" class="rowc"></span></div>
+    <div class="rowc"><span class="lab">子題 Subtopic</span><span id="subs" class="rowc"></span></div>
+    <div class="rowc">
+      <span class="lab">等級 Level</span>
+      <select id="lvMin" aria-label="最低等級"></select><span>—</span><select id="lvMax" aria-label="最高等級"></select>
+      <button class="ghost" id="selAll">全選目前列表 Select all</button>
+      <button class="ghost" id="selNone">清除勾選 Clear</button>
+    </div>
+  </div>
+</section>
+
+<style>
+main .wrap{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:28px;padding-top:22px;padding-bottom:120px}
+@media(max-width:980px){main .wrap{grid-template-columns:minmax(0,1fr)}}
+.lvh{display:flex;align-items:baseline;gap:12px;margin:26px 0 10px;border-bottom:2px solid var(--ink);padding-bottom:6px}
+.lvh:first-child{margin-top:0}
+.lvh b{font-size:24px}.lvh span{color:var(--mute);font-size:14px}
+.card{display:grid;grid-template-columns:28px minmax(0,1fr);gap:4px 12px;padding:14px 4px;border-bottom:1px solid var(--line);cursor:pointer}
+.card input{width:22px;height:22px;margin-top:10px;accent-color:var(--acc)}
+.sent{font-size:27px;line-height:1.9;display:flex;flex-wrap:wrap;align-items:flex-end}
+.sent ruby{ruby-position:over;margin-right:1px}
+.sent rt{font-family:"Source Sans 3",sans-serif;font-size:12px;color:var(--mute);letter-spacing:0}
+.sent .fw{color:var(--acc)}
+.sent .lat{font-family:"Source Sans 3",sans-serif;font-size:20px;margin:0 3px}
+.en{grid-column:2;font-size:15.5px;color:var(--ink);opacity:.85}
+.meta{grid-column:2;display:flex;flex-wrap:wrap;gap:6px;font-size:13px;color:var(--mute)}
+.tag{border:1px solid var(--line);border-radius:6px;padding:1px 7px}
+.tag.lv{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:700}
+.tag.pos{color:var(--jade);border-color:currentColor}
+.empty{padding:40px 0;color:var(--mute)}
+</style>
+<main>
+  <div class="wrap">
+    <div>
+      <div id="list" aria-live="polite"></div>
+    </div>
+
+<style>
+aside{align-self:start;position:sticky;top:16px;border:2px solid var(--ink);border-radius:16px;padding:18px;background:var(--card)}
+@media(max-width:980px){aside{position:static}}
+aside h2{margin:0 0 4px;font-size:22px}
+aside .note{font-size:13.5px;color:var(--mute);margin:0 0 12px}
+.fld{display:grid;gap:6px;margin:12px 0}
+.fld>span{font-size:13px;font-weight:700;color:var(--mute)}
+.modes{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.mode{border:2px solid var(--line);border-radius:12px;padding:10px;text-align:left;background:transparent;min-height:44px}
+.mode b{display:block;font-size:15px}.mode small{color:var(--mute);font-size:12.5px;line-height:1.3;display:block}
+.mode[aria-pressed=true]{border-color:var(--acc);background:var(--accSoft)}
+.chk{display:flex;gap:8px;align-items:center;font-size:15px;min-height:32px}
+.chk input{width:20px;height:20px;accent-color:var(--acc)}
+input[type=text]{border:1.5px solid var(--line);background:var(--bg);border-radius:10px;padding:8px 10px;font-size:16px;width:100%}
+.go{display:grid;gap:8px;margin-top:16px}
+.btn{border:0;border-radius:12px;padding:12px 16px;min-height:48px;font-weight:800;font-size:16px;background:var(--acc);color:#fff}
+.btn.alt{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+#msg{font-size:13.5px;color:var(--mute);min-height:1.2em}
+.hide{display:none!important}
+</style>
+    <aside aria-label="匯出 Export">
+      <h2>匯出練習頁</h2>
+      <p class="note" id="count">已選 0 句</p>
+      <div class="fld"><span>模式 Mode</span>
+        <div class="modes">
+          <button class="mode" id="mChar" aria-pressed="true"><b>單字練習</b><small>每個字一次，不重複；範字在最左格</small></button>
+          <button class="mode" id="mSent" aria-pressed="false"><b>抄寫句子</b><small>句子在上，拼音在每個字下面</small></button>
+        </div>
+      </div>
+      <div class="fld"><span>格子 Grid</span>
+        <select id="grid"><option value="tian">田字格</option><option value="mi">米字格</option><option value="plain">方格</option></select>
+      </div>
+      <div class="fld" id="fChar">
+        <span>描紅格數 Tracing cells</span>
+        <select id="trace"><option>0</option><option>2</option><option>3</option><option selected>4</option><option>6</option><option>12</option></select>
+        <span>每字行數 Rows per character</span>
+        <select id="rows"><option value="1">1 行</option><option value="2">2 行</option></select>
+        <label class="chk"><input type="checkbox" id="showSeq" checked>顯示筆畫數與筆順 Stroke count &amp; order</label>
+      </div>
+      <div class="fld hide" id="fSent">
+        <label class="chk"><input type="checkbox" id="showEn" checked>顯示英文翻譯 English translation</label>
+        <label class="chk"><input type="checkbox" id="traceRow" checked>第一遍描紅 Trace the first copy</label>
+        <span>每句練習遍數 Copies per sentence</span>
+        <select id="copies"><option>1</option><option selected>2</option><option>3</option></select>
+      </div>
+      <div class="fld"><span>頁首 Header</span>
+        <input type="text" id="wsTitle" value="Chinese Writing Practice" aria-label="左上標題">
+        <label class="chk"><input type="checkbox" id="showTopic" checked>右上角顯示主題 Topic at top right</label>
+        <input type="text" id="topicText" value="" placeholder="自動帶入所選主題" aria-label="右上主題文字">
+        <label class="chk"><input type="checkbox" id="showName" checked>第一頁加姓名／日期欄 Name &amp; date line</label>
+      </div>
+      <div class="go">
+        <button class="btn" id="pdf">下載 A4 PDF</button>
+        <button class="btn alt" id="preview">預覽 A4 頁面 Preview</button>
+        <button class="btn alt hide" id="dl">下載 HTML</button>
+        <button class="btn alt hide" id="copy">複製 HTML</button>
+        <button class="btn alt hide" id="print">列印 Print</button>
+        <div id="msg"></div>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<style>
+#pv{border-top:2px solid var(--ink);background:light-dark(#eeebe5,#0d0c0b);padding:24px 0 60px}
+#pv h2{margin:0 0 14px;font-size:22px}
+#pages{display:flex;flex-wrap:wrap;gap:18px}
+#pages .ws-page{box-shadow:0 2px 10px rgba(0,0,0,.18)}
+footer{border-top:1px solid var(--line);padding:22px 0 40px;font-size:13px;color:var(--mute)}
+footer p{margin:4px 0;max-width:110ch}
+</style>
+<section id="pv" class="hide" aria-label="預覽 Preview">
+  <div class="wrap">
+    <h2 id="pvTitle">預覽</h2>
+    <div id="pages"></div>
+  </div>
+</section>
+<footer>
+  <div class="wrap">
+    <p>詞彙與字的分級：臺灣華語文能力基準（TBCL）華語文詞表 2026 修訂版、漢字表（國家教育研究院）。詞性標註與英文解釋為本工具自編；詞表未收錄的詞，等級以句中最難的字計算，標示「表外」者為漢字表未收錄的字。</p>
+    <p>字型「全字庫正楷體 TW-Kai」與筆畫、筆順資料：CNS11643 中文標準交換碼全字庫（國家發展委員會），依政府資料開放授權條款第1版釋出，<a href="https://data.gov.tw/license">data.gov.tw/license</a>。PDF 拉丁字型 Source Sans 3（Adobe，SIL Open Font License 1.1）。</p>
+  </div>
+</footer>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="ws-tian" viewBox="0 0 100 100"><rect x="0" y="0" width="100" height="100" fill="none" stroke="#d24b3f" stroke-width="2"/><path d="M50 0V100M0 50H100" stroke="#e9a49c" stroke-width="1" stroke-dasharray="4 4" fill="none"/></symbol>
+    <symbol id="ws-mi" viewBox="0 0 100 100"><rect x="0" y="0" width="100" height="100" fill="none" stroke="#d24b3f" stroke-width="2"/><path d="M50 0V100M0 50H100M0 0L100 100M100 0L0 100" stroke="#e9a49c" stroke-width="1" stroke-dasharray="4 4" fill="none"/></symbol>
+    <symbol id="ws-plain" viewBox="0 0 100 100"><rect x="0" y="0" width="100" height="100" fill="none" stroke="#d24b3f" stroke-width="2"/></symbol>
+  </defs>
+</svg>
+
+<style id="wscss">
+.ws-page{width:210mm;height:297mm;position:relative;background:#fff;color:#141414;overflow:hidden;padding:16mm 14mm 14mm;font-family:"Source Sans 3",Arial,sans-serif;break-after:page;page-break-after:always;flex:none}
+.ws-page:last-child{break-after:auto;page-break-after:auto}
+.ws-top{position:absolute;top:7mm;left:14mm;right:14mm;display:flex;justify-content:space-between;gap:6mm;font-size:3.3mm;color:#555;white-space:nowrap}
+.ws-top span{overflow:hidden;text-overflow:ellipsis}
+.ws-top .tp{font-weight:700;color:#b8322a}
+.ws-num{position:absolute;bottom:6mm;right:14mm;font-size:3.3mm;color:#555}
+.ws-name{height:9mm;display:flex;gap:10mm;font-size:3.6mm;align-items:flex-start}
+.ws-name span{flex:1;border-bottom:.25mm solid #888;padding-bottom:1mm}
+.ws-z{font-family:TWKai,"DFKai-SB",BiauKai,"標楷體","Kaiti TC",serif}
+.ws-cell{position:relative;flex:none}
+.ws-cell svg{position:absolute;inset:0;width:100%;height:100%}
+.ws-cell i{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-style:normal;line-height:1}
+.ws-cell i.g{color:#c3c3c3}
+.ws-cell i.l{font-family:"Source Sans 3",Arial,sans-serif;font-size:3.6mm!important}
+.ws-row{display:flex}
+.ws-cb{height:24mm}
+.ws-cb.r2{height:38mm}
+.ws-ch{height:6.5mm;display:flex;align-items:baseline;gap:3mm;font-size:3.5mm;white-space:nowrap;overflow:hidden}
+.ws-ch b{font-size:4.2mm}
+.ws-ch .lv{border:.25mm solid #141414;border-radius:1mm;padding:0 1.2mm;font-size:3mm;font-weight:700}
+.ws-ch .sq{margin-left:auto;color:#666;font-size:3.2mm;letter-spacing:.3mm}
+.ws-ch .sq em{font-style:normal;font-family:TWKai,serif;font-size:3.6mm;color:#333}
+.ws-sb{margin-bottom:5mm}
+.ws-model{display:flex;flex-wrap:wrap}
+.ws-u{width:12mm;height:12.5mm;display:flex;flex-direction:column;align-items:center;justify-content:flex-start}
+.ws-u .z{font-size:8.2mm;line-height:8.6mm}
+.ws-u .z.l{font-family:"Source Sans 3",Arial,sans-serif;font-size:4mm;line-height:8.6mm}
+.ws-u .p{font-size:2.9mm;line-height:3.6mm;color:#333;white-space:nowrap}
+.ws-en{font-size:3.5mm;height:5mm;color:#333;font-style:italic;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ws-gap{height:1.5mm}
+</style>
+
+<script>
+{
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const CATS = [['日常生活','Daily life'],['工廠','Factory'],['金融','Finance']];
+const LEVELS = ['1','1*','2','2*','3','3*','4','4*','5','6','7','表外'];
+const LVN = l => l === '表外' ? 8 : parseInt(l) + (l.includes('*') ? .5 : 0);
+const LVNAME = l => l === '表外' ? '漢字表未收錄 Beyond list' : (LVN(l) < 4 ? '基礎' : LVN(l) < 6 ? '進階' : '精熟') + ' 第' + l + '級';
+const POSR = {V:0, N:1, A:2};
+const POSNAME = {V:'動詞 verb', N:'名詞 noun', A:'形容詞 adjective', '其他':'其他 other', PN:'專有名詞 proper noun'};
+const SEQ = {1:'一',2:'丨',3:'丿',4:'丶',5:'乛'};
+let D = null, fontB64 = null, dlNs = null;
+
+const st = {v:'std', cats:CATS.map(c=>c[0]), subs:null, lvMin:'1', lvMax:'表外', sel:[], mode:'char',
+  grid:'tian', trace:'4', rows:'1', showSeq:true, showEn:true, traceRow:true, copies:'2',
+  wsTitle:'Chinese Writing Practice', showTopic:true, topicText:'', showName:true};
+const KEY = 'hz-ws-state-v1';
+function save(){ try{ localStorage.setItem(KEY, JSON.stringify(st)); }catch(e){} }
+function restore(d){ if(d && typeof d === 'object') for(const k in st) if(k in d) st[k] = d[k]; }
+
+function subsOf(v, cats){
+  const out = [];
+  for(const s of D.S) if(s.v === v && cats.includes(s.c) && !out.some(o => o[0] === s.s)) out.push([s.s, s.se, s.c]);
+  return out;
+}
+function filtered(){
+  const lo = LVN(st.lvMin), hi = LVN(st.lvMax);
+  return D.S.map((s,i) => ({...s, i})).filter(s => s.v === st.v && st.cats.includes(s.c) && st.subs.includes(s.s) && s.n >= lo && s.n <= hi)
+    .sort((a,b) => a.n - b.n || (POSR[a.fp] ?? 3) - (POSR[b.fp] ?? 3) || a.i - b.i);
+}
+
+function renderFilters(){
+  $('cats').innerHTML = CATS.map(([z,e]) => `<button class="chip big" data-cat="${esc(z)}" aria-pressed="${st.cats.includes(z)}"><span class="zh">${esc(z)}</span> ${esc(e)}</button>`).join('');
+  const subs = subsOf(st.v, st.cats);
+  if(!st.subs) st.subs = subs.map(s => s[0]);
+  $('subs').innerHTML = subs.map(([z,e]) => `<button class="chip" data-sub="${esc(z)}" aria-pressed="${st.subs.includes(z)}"><span class="zh">${esc(z)}</span> · ${esc(e)}</button>`).join('') || '<span class="empty">請先選主題</span>';
+  const opt = sel => LEVELS.map(l => `<option value="${esc(l)}"${l === sel ? ' selected' : ''}>${l === '表外' ? '表外' : 'L' + esc(l)}</option>`).join('');
+  $('lvMin').innerHTML = opt(st.lvMin); $('lvMax').innerHTML = opt(st.lvMax);
+  $('vStd').setAttribute('aria-pressed', st.v === 'std'); $('vFun').setAttribute('aria-pressed', st.v === 'fun');
+  document.body.dataset.v = st.v;
+  $('title').textContent = st.v === 'fun' ? '華語句子讀寫・爆笑版' : '華語句子讀寫練習';
+  $('sub').textContent = st.v === 'fun'
+    ? 'Same topics, same TBCL order, but every sentence is a joke. Laugh first, then write it down.'
+    : 'Learn to read Chinese through real sentences. Sorted by TBCL level, then verbs, nouns and adjectives. Pick sentences, then export A4 worksheets.';
+}
+
+function sentHTML(s){
+  return s.t.map(t => {
+    if(t.length === 1) return /[A-Za-z0-9]/.test(t[0]) ? `<span class="lat">${esc(t[0])}</span>` : `<span>${esc(t[0])}</span>`;
+    const py = t[1].split(' ');
+    const rb = [...t[0]].map((c,k) => `<ruby>${esc(c)}<rt>${esc(py[k] || '')}</rt></ruby>`).join('');
+    return t[0] === s.f ? `<span class="fw">${rb}</span>` : rb;
+  }).join('');
+}
+function renderList(){
+  const L = filtered(); let html = '', cur = null;
+  for(const s of L){
+    if(s.lv !== cur){
+      cur = s.lv;
+      const n = L.filter(x => x.lv === cur).length;
+      html += `<div class="lvh"><b>${cur === '表外' ? '表外' : 'Level ' + esc(cur)}</b><span>${esc(LVNAME(cur))} · ${n} 句</span></div>`;
+    }
+    const on = st.sel.includes(s.i);
+    html += `<label class="card"><input type="checkbox" data-i="${s.i}"${on ? ' checked' : ''} aria-label="選取">
+      <div class="sent zh">${sentHTML(s)}</div>
+      <div class="en">${esc(s.en)}</div>
+      <div class="meta"><span class="tag lv">${s.lv === '表外' ? '表外' : 'L' + esc(s.lv)}</span><span class="tag pos">目標詞 <span class="zh">${esc(s.f)}</span> · ${esc(POSNAME[s.fp] || s.fp)}</span><span class="tag"><span class="zh">${esc(s.s)}</span></span></div>
+    </label>`;
+  }
+  $('list').innerHTML = html || '<p class="empty">沒有符合的句子。No sentences match these filters.</p>';
+  updateCount();
+}
+function exportSet(){
+  const L = filtered(); const chosen = L.filter(s => st.sel.includes(s.i));
+  return chosen.length ? chosen : L;
+}
+function updateCount(){
+  const L = filtered(), n = L.filter(s => st.sel.includes(s.i)).length;
+  $('count').textContent = n ? `已選 ${n} 句（目前列表共 ${L.length} 句）` : `未勾選：將匯出目前列表全部 ${L.length} 句`;
+}
+function autoTopic(){
+  const L = exportSet(); const subs = [...new Set(L.map(s => s.s))]; const cats = [...new Set(L.map(s => s.c))];
+  const en = [...new Set(L.map(s => s.se))];
+  if(subs.length === 1) return `${cats[0]} · ${subs[0]}  ${en[0]}`;
+  return cats.map(c => c + ' ' + (CATS.find(x => x[0] === c) || ['',''])[1]).join(' / ');
+}
+function syncForm(){
+  for(const k of ['grid','trace','rows','copies']) $(k).value = st[k];
+  for(const k of ['showSeq','showEn','traceRow','showTopic','showName']) $(k).checked = st[k];
+  $('wsTitle').value = st.wsTitle; $('topicText').value = st.topicText;
+  $('topicText').placeholder = '自動：' + autoTopic();
+  $('mChar').setAttribute('aria-pressed', st.mode === 'char'); $('mSent').setAttribute('aria-pressed', st.mode === 'sent');
+  $('fChar').classList.toggle('hide', st.mode !== 'char'); $('fSent').classList.toggle('hide', st.mode !== 'sent');
+}
+function renderAll(){ renderFilters(); renderList(); syncForm(); save(); }
+
+/* ---------- worksheet layout model (all sizes in mm) ---------- */
+const CONTENT_H = 267, X0 = 14, Y0 = 16, PAGE_W = 210, XR = 196;
+const CH = {N:13, sz:14, fs:11}, SE = {N:15, sz:12, fs:9.4};
+
+function charItems(L){
+  const m = new Map();
+  for(const s of L) for(const t of s.t){
+    if(t.length === 1) continue;
+    const py = t[1].split(' ');
+    [...t[0]].forEach((c,k) => {
+      if(!/[\u3400-\u9fff]/.test(c)) return;
+      let p = py[k] || '';
+      if(c === '一') p = 'yī'; if(c === '不') p = 'bù';
+      if(!m.has(c)) m.set(c, []);
+      if(p && !m.get(c).includes(p)) m.get(c).push(p);
+    });
+  }
+  return [...m].map(([c, pys]) => { const d = D.C[c] || ['', '表外', null, '', '']; return {c, py:pys.join(' / '), lv:d[1], sc:d[2], seq:d[3], en:d[4]}; });
+}
+function units(s){
+  const u = [];
+  for(const t of s.t){
+    if(t.length === 1){ u.push({c:t[0], p:'', lat:/[A-Za-z0-9]/.test(t[0])}); continue; }
+    const py = t[1].split(' ');
+    [...t[0]].forEach((c,k) => u.push({c, p:py[k] || '', lat:false}));
+  }
+  return u;
+}
+function layout(){
+  const L = exportSet();
+  const rows = +st.rows, copies = +st.copies, tr = Math.min(+st.trace, CH.N - 1);
+  const blocks = st.mode === 'char'
+    ? charItems(L).map(it => ({k:'c', ...it, rows, tr, seqOn:st.showSeq, h: rows === 2 ? 38 : 24}))
+    : L.map(s => { const u = units(s), lines = Math.ceil(u.length / SE.N);
+        return {k:'s', u, en:st.showEn ? s.en : '', lines, gRows:lines, copies, ghost:st.traceRow,
+          h: lines * 12.5 + (st.showEn ? 5 : 0) + copies * lines * SE.sz + (copies - 1) * 1.5 + 5}; });
+  const pages = []; let cur = [], used = st.showName ? 9 : 0;
+  for(const b of blocks){
+    if(used + b.h > CONTENT_H && cur.length){ pages.push(cur); cur = []; used = 0; }
+    cur.push(b); used += b.h;
+  }
+  if(cur.length) pages.push(cur);
+  return {pages, topic: st.showTopic ? (st.topicText.trim() || autoTopic()) : '', title: st.wsTitle, name: st.showName, grid: st.grid};
+}
+
+/* ---------- HTML renderer (preview + .html export) ---------- */
+const cellH = (sz, ch, cls, fs) => `<div class="ws-cell" style="width:${sz}mm;height:${sz}mm"><svg><use href="#ws-${st.grid}"/></svg>${ch ? `<i class="ws-z ${cls||''}" style="font-size:${fs}mm">${esc(ch)}</i>` : ''}</div>`;
+function charHTML(b){
+  let row1 = cellH(CH.sz, b.c, '', CH.fs);
+  for(let k = 1; k < CH.N; k++) row1 += cellH(CH.sz, k <= b.tr ? b.c : '', 'g', CH.fs);
+  let row2 = '';
+  if(b.rows === 2) for(let k = 0; k < CH.N; k++) row2 += cellH(CH.sz, '', '', CH.fs);
+  const seq = b.seqOn && b.seq ? `<span class="sq">${b.sc} 畫 · <em>${[...b.seq].map(d => SEQ[d] || '').join('')}</em></span>` : '';
+  return `<div class="ws-cb${b.rows === 2 ? ' r2' : ''}"><div class="ws-ch"><b>${esc(b.py)}</b><span>${esc(b.en)}</span><span class="lv">${b.lv === '表外' ? '表外' : 'TBCL L' + esc(b.lv)}</span>${seq}</div>
+    <div class="ws-row">${row1}</div>${row2 ? `<div class="ws-row">${row2}</div>` : ''}</div>`;
+}
+function sentHTMLws(b){
+  const model = `<div class="ws-model">${b.u.map(x => `<div class="ws-u"><span class="z ws-z${x.lat ? ' l' : ''}">${esc(x.c)}</span><span class="p">${esc(x.p)}</span></div>`).join('')}</div>`;
+  let grid = '';
+  for(let cp = 0; cp < b.copies; cp++){
+    const ghost = cp === 0 && b.ghost;
+    for(let r = 0; r < b.gRows; r++){
+      let row = '';
+      for(let k = 0; k < SE.N; k++){ const x = b.u[r * SE.N + k]; row += cellH(SE.sz, ghost && x ? x.c : '', 'g' + (x && x.lat ? ' l' : ''), SE.fs); }
+      grid += `<div class="ws-row">${row}</div>`;
+    }
+    if(cp < b.copies - 1) grid += '<div class="ws-gap"></div>';
+  }
+  return `<div class="ws-sb" style="height:${b.h}mm;margin:0">${model}${b.en ? `<div class="ws-en">${esc(b.en)}</div>` : ''}${grid}</div>`;
+}
+function buildPages(M = layout()){
+  const total = M.pages.length;
+  return M.pages.map((p, i) => `<div class="ws-page"><div class="ws-top"><span>${esc(M.title)}</span><span class="tp">${esc(M.topic)}</span></div>
+    ${i === 0 && M.name ? '<div class="ws-name"><span>Name 姓名</span><span>Date 日期</span></div>' : ''}${p.map(b => b.k === 'c' ? charHTML(b) : sentHTMLws(b)).join('')}
+    <div class="ws-num">${i + 1} / ${total}</div></div>`);
+}
+
+/* ---------- PDF renderer (vector, embedded fonts) ---------- */
+const FONT = {};
+async function fontB64Of(url){
+  if(FONT[url]) return FONT[url];
+  const u = new Uint8Array(await (await fetch(url)).arrayBuffer()); let s = '';
+  for(let i = 0; i < u.length; i += 0x8000) s += String.fromCharCode.apply(null, u.subarray(i, i + 0x8000));
+  return FONT[url] = btoa(s);
+}
+function loadJsPDF(){
+  if(window.jspdf) return Promise.resolve(window.jspdf.jsPDF);
+  return new Promise((res, rej) => { const s = document.createElement('script');
+    s.src = 'https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js';
+    s.onload = () => res(window.jspdf.jsPDF); s.onerror = rej; document.head.appendChild(s); });
+}
+const PT = mm => mm / 0.3528;
+const isCJK = ch => /[\u2e80-\u9fff\u3000-\u303f\uff00-\uffef]/.test(ch);
+function runsOf(t){ const r = []; for(const ch of t){ const c = isCJK(ch); if(r.length && r[r.length - 1].c === c) r[r.length - 1].s += ch; else r.push({s:ch, c}); } return r; }
+function pdfMixed(doc, text, x, y, size, o = {}){
+  const runs = runsOf(text);
+  const setF = r => { doc.setFont(r.c ? 'kai' : 'sans', r.c ? 'normal' : (o.bold ? 'bold' : 'normal')); doc.setFontSize(PT(r.c ? size * 1.05 : size)); };
+  const width = () => runs.reduce((w, r) => { setF(r); return w + doc.getTextWidth(r.s); }, 0);
+  if(o.max) while(runs.length && width() > o.max){ const last = runs[runs.length - 1]; last.s = last.s.slice(0, -1); if(!last.s) runs.pop(); else if(width() <= o.max - 2){ last.s += '…'; break; } }
+  const w = width();
+  let cx = o.align === 'right' ? x - w : o.align === 'center' ? x - w / 2 : x;
+  doc.setTextColor(...(o.color || [20, 20, 20]));
+  for(const r of runs){ setF(r); doc.text(r.s, cx, y); cx += doc.getTextWidth(r.s); }
+  return w;
+}
+function pdfCell(doc, x, y, sz, grid){
+  if(grid !== 'plain'){
+    doc.setDrawColor(233, 164, 156); doc.setLineWidth(0.12); doc.setLineDashPattern([0.7, 0.7], 0);
+    doc.line(x + sz / 2, y, x + sz / 2, y + sz); doc.line(x, y + sz / 2, x + sz, y + sz / 2);
+    if(grid === 'mi'){ doc.line(x, y, x + sz, y + sz); doc.line(x + sz, y, x, y + sz); }
+    doc.setLineDashPattern([], 0);
+  }
+  doc.setDrawColor(210, 75, 63); doc.setLineWidth(0.25); doc.rect(x, y, sz, sz, 'S');
+}
+function pdfGlyph(doc, ch, cx, cy, fs, ghost, lat){
+  doc.setTextColor(...(ghost ? [190, 190, 190] : [20, 20, 20]));
+  if(lat){ doc.setFont('sans', 'normal'); doc.setFontSize(PT(3.6)); doc.text(ch, cx, cy + 1.2, {align:'center'}); }
+  else { doc.setFont('kai', 'normal'); doc.setFontSize(PT(fs)); doc.text(ch, cx, cy + 0.36 * fs, {align:'center'}); }
+}
+function pdfChar(doc, b, y, grid){
+  const base = y + 4.7; let x = X0;
+  x += pdfMixed(doc, b.py, x, base, 4.2, {bold:true}) + 3;
+  x += pdfMixed(doc, b.en, x, base, 3.5, {color:[40, 40, 40], max: 70}) + 3;
+  const lv = b.lv === '表外' ? '表外' : 'TBCL L' + b.lv;
+  const lw = pdfMixed(doc, lv, x + 1.2, base - 0.2, 3, {bold:true});
+  doc.setDrawColor(20, 20, 20); doc.setLineWidth(0.25); doc.roundedRect(x, base - 3.1, lw + 2.4, 4.1, 0.8, 0.8, 'S');
+  if(b.seqOn && b.seq) pdfMixed(doc, `${b.sc} 畫 · ${[...b.seq].map(d => SEQ[d] || '').join('')}`, XR, base, 3.2, {align:'right', color:[100, 100, 100], max: XR - x - lw - 8});
+  const r1 = y + 6.5;
+  for(let k = 0; k < CH.N; k++){
+    const cx = X0 + k * CH.sz; pdfCell(doc, cx, r1, CH.sz, grid);
+    if(k === 0 || k <= b.tr) pdfGlyph(doc, b.c, cx + CH.sz / 2, r1 + CH.sz / 2, CH.fs, k > 0, false);
+  }
+  if(b.rows === 2) for(let k = 0; k < CH.N; k++) pdfCell(doc, X0 + k * CH.sz, r1 + CH.sz, CH.sz, grid);
+}
+function pdfSent(doc, b, y, grid){
+  b.u.forEach((x, i) => {
+    const line = Math.floor(i / SE.N), cx = X0 + (i % SE.N) * SE.sz + SE.sz / 2, top = y + line * 12.5;
+    pdfGlyph(doc, x.c, cx, top + 4.3, 8.2, false, x.lat);
+    if(x.p){ doc.setFont('sans', 'normal'); doc.setFontSize(PT(2.9)); doc.setTextColor(50, 50, 50); doc.text(x.p, cx, top + 11.2, {align:'center'}); }
+  });
+  let yy = y + b.lines * 12.5;
+  if(b.en){ pdfMixed(doc, b.en, X0, yy + 3.6, 3.5, {color:[60, 60, 60], max: XR - X0}); yy += 5; }
+  for(let cp = 0; cp < b.copies; cp++){
+    const ghost = cp === 0 && b.ghost;
+    for(let r = 0; r < b.gRows; r++){
+      for(let k = 0; k < SE.N; k++){
+        const cx = X0 + k * SE.sz; pdfCell(doc, cx, yy, SE.sz, grid);
+        const x = b.u[r * SE.N + k];
+        if(ghost && x) pdfGlyph(doc, x.c, cx + SE.sz / 2, yy + SE.sz / 2, SE.fs, true, x.lat);
+      }
+      yy += SE.sz;
+    }
+    yy += 1.5;
+  }
+}
+async function makePDF(onProgress){
+  const [jsPDF, K, R, B] = await Promise.all([loadJsPDF(), fontB64Of('kai.ttf'), fontB64Of('sans-r.ttf'), fontB64Of('sans-b.ttf')]);
+  const doc = new jsPDF({unit:'mm', format:'a4', orientation:'portrait', compress:true});
+  doc.addFileToVFS('kai.ttf', K); doc.addFont('kai.ttf', 'kai', 'normal');
+  doc.addFileToVFS('sr.ttf', R); doc.addFont('sr.ttf', 'sans', 'normal');
+  doc.addFileToVFS('sb.ttf', B); doc.addFont('sb.ttf', 'sans', 'bold');
+  doc.setProperties({title: st.wsTitle});
+  const M = layout(), total = M.pages.length;
+  for(let i = 0; i < total; i++){
+    if(i) doc.addPage('a4', 'portrait');
+    pdfMixed(doc, M.title, X0, 10.5, 3.3, {color:[85, 85, 85], max: 70});
+    if(M.topic) pdfMixed(doc, M.topic, XR, 10.5, 3.3, {align:'right', bold:true, color:[184, 50, 42], max: 105});
+    let y = Y0;
+    if(i === 0 && M.name){
+      doc.setDrawColor(136, 136, 136); doc.setLineWidth(0.25);
+      pdfMixed(doc, 'Name 姓名', X0, y + 3.6, 3.6); doc.line(X0, y + 5, 101, y + 5);
+      pdfMixed(doc, 'Date 日期', 111, y + 3.6, 3.6); doc.line(111, y + 5, XR, y + 5);
+      y += 9;
+    }
+    for(const b of M.pages[i]){ if(b.k === 'c') pdfChar(doc, b, y, M.grid); else pdfSent(doc, b, y, M.grid); y += b.h; }
+    doc.setFont('sans', 'normal'); doc.setFontSize(PT(3.3)); doc.setTextColor(85, 85, 85);
+    doc.text(`${i + 1} / ${total}`, XR, 291, {align:'right'});
+    onProgress && onProgress(i + 1, total);
+    if(i % 4 === 3) await new Promise(r => setTimeout(r));
+  }
+  return doc;
+}
+
+function fitPreview(){
+  const box = $('pages'); const w = box.clientWidth;
+  const one = 210 * 96 / 25.4; const z = Math.min(1, w < 900 ? (w - 2) / one : (w - 18) / 2 / one);
+  for(const p of box.children) p.style.zoom = z.toFixed(3);
+}
+function doPreview(){
+  const pages = buildPages();
+  $('pages').innerHTML = pages.join('');
+  $('pv').classList.remove('hide');
+  $('pvTitle').textContent = `預覽 · ${pages.length} 頁 A4 直式（${st.mode === 'char' ? '單字練習' : '抄寫句子'}）`;
+  fitPreview();
+  $('dl').classList.toggle('hide', !dlNs);
+  $('pv').scrollIntoView({behavior:'smooth'});
+}
+function exportDoc(){
+  const pages = buildPages();
+  const defs = document.querySelector('svg defs').outerHTML;
+  const font = fontB64 ? `@font-face{font-family:TWKai;src:url(data:font/woff2;base64,${fontB64}) format("woff2")}` : '';
+  return `<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8"><title>${esc(st.wsTitle)}</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;700&display=swap">
+<style>${font}@page{size:A4 portrait;margin:0}html,body{margin:0;background:#e9e6e0}body{display:flex;flex-direction:column;align-items:center;gap:8mm;padding:8mm 0}
+.bar{position:sticky;top:0;z-index:2;background:#1b1a19;color:#fff;font:15px Arial,sans-serif;padding:10px 16px;border-radius:10px;display:flex;gap:14px;align-items:center}
+.bar button{font:700 15px Arial,sans-serif;padding:9px 16px;border:0;border-radius:8px;background:#b8322a;color:#fff;cursor:pointer}
+@media print{html,body{background:#fff}body{display:block;padding:0}.bar{display:none}.ws-page{box-shadow:none}}
+.ws-page{box-shadow:0 2px 10px rgba(0,0,0,.2)}
+${$('wscss').textContent}</style></head><body>
+<div class="bar"><span>${pages.length} pages · A4 portrait</span><button onclick="print()">列印／存成 PDF Print</button></div>
+<svg width="0" height="0" style="position:absolute">${defs}</svg>
+${pages.join('\n')}
+</body></html>`;
+}
+function fname(ext){ return `${st.v === 'fun' ? 'fun-' : ''}${st.mode === 'char' ? 'character-practice' : 'sentence-copy'}-A4.${ext}`; }
+
+/* ---------- events ---------- */
+document.addEventListener('click', e => {
+  const c = e.target.closest('[data-cat]'), sb = e.target.closest('[data-sub]');
+  if(c){ const z = c.dataset.cat; st.cats = st.cats.includes(z) ? st.cats.filter(x => x !== z) : [...st.cats, z];
+    const avail = subsOf(st.v, st.cats).map(s => s[0]); const was = subsOf(st.v, CATS.map(c=>c[0])).filter(s => s[2] === z).map(s => s[0]);
+    st.subs = st.cats.includes(z) ? [...new Set([...st.subs, ...was])].filter(s => avail.includes(s)) : st.subs.filter(s => avail.includes(s)); renderAll(); }
+  if(sb){ const z = sb.dataset.sub; st.subs = st.subs.includes(z) ? st.subs.filter(x => x !== z) : [...st.subs, z]; renderAll(); }
+});
+$('list').addEventListener('change', e => {
+  const i = +e.target.dataset.i; if(isNaN(i)) return;
+  st.sel = e.target.checked ? [...st.sel, i] : st.sel.filter(x => x !== i); updateCount(); syncForm(); save(); snap();
+});
+for(const [id, v] of [['vStd','std'],['vFun','fun']]) $(id).onclick = () => { if(st.v !== v){ st.v = v; st.subs = null; st.sel = []; renderAll(); snap(); } };
+$('lvMin').onchange = e => { st.lvMin = e.target.value; if(LVN(st.lvMax) < LVN(st.lvMin)) st.lvMax = st.lvMin; renderAll(); snap(); };
+$('lvMax').onchange = e => { st.lvMax = e.target.value; if(LVN(st.lvMax) < LVN(st.lvMin)) st.lvMin = st.lvMax; renderAll(); snap(); };
+$('selAll').onclick = () => { st.sel = [...new Set([...st.sel, ...filtered().map(s => s.i)])]; renderList(); syncForm(); save(); snap(); };
+$('selNone').onclick = () => { st.sel = []; renderList(); syncForm(); save(); snap(); };
+$('mChar').onclick = () => { st.mode = 'char'; syncForm(); save(); snap(); };
+$('mSent').onclick = () => { st.mode = 'sent'; syncForm(); save(); snap(); };
+for(const k of ['grid','trace','rows','copies']) $(k).onchange = e => { st[k] = e.target.value; save(); snap(); };
+for(const k of ['showSeq','showEn','traceRow','showTopic','showName']) $(k).onchange = e => { st[k] = e.target.checked; save(); snap(); };
+for(const k of ['wsTitle','topicText']) $(k).oninput = e => { st[k] = e.target.value; save(); snap(); };
+$('preview').onclick = doPreview;
+$('pdf').onclick = async () => {
+  const btn = $('pdf'); btn.disabled = true; $('msg').textContent = '產生 PDF 中…';
+  try{
+    const doc = await makePDF((i, n) => { $('msg').textContent = `產生 PDF 中… ${i} / ${n} 頁`; });
+    const name = fname('pdf'), n = doc.getNumberOfPages();
+    if(dlNs){
+      await dlNs.save({filename: name, data: doc.output('blob')});
+      $('msg').textContent = `已下載 ${name}（A4 直式，${n} 頁）。`;
+    } else if(!window.claude){ doc.save(name); $('msg').textContent = `已下載 ${name}（${n} 頁）。`; }
+    else $('msg').textContent = '這個檢視不能下載檔案。請在 claude.ai 打開這個頁面再按一次。';
+  }catch(err){
+    $('msg').textContent = err && err.code === 'declined' ? '已取消下載。' : err && err.code === 'rate_limited' ? '已有一個下載視窗在等你確認，請先處理它。' : '產生 PDF 失敗：' + (err && (err.message || err.code) || err);
+  }finally{ btn.disabled = false; }
+};
+$('dl').onclick = async () => {
+  try{ await dlNs.save({filename: fname('html'), data: exportDoc()}); $('msg').textContent = '已下載。用瀏覽器開啟檔案，按「列印／存成 PDF」。'; }
+  catch(err){ $('msg').textContent = err && err.code === 'declined' ? '已取消下載。' : '這裡無法下載，請改用「複製 HTML」。'; if(err && err.code !== 'declined'){ $('copy').classList.remove('hide'); } }
+};
+$('copy').onclick = async () => {
+  try{ await navigator.clipboard.writeText(exportDoc()); $('msg').textContent = '已複製。貼到文字編輯器存成 .html 後用瀏覽器開啟列印。'; }
+  catch(e){ $('msg').textContent = '複製失敗，請在瀏覽器中開啟此頁再試。'; }
+};
+$('print').onclick = () => { $('pv').classList.remove('hide'); window.print(); };
+new ResizeObserver(() => { if(!$('pv').classList.contains('hide')) fitPreview(); }).observe($('pages'));
+addEventListener('claude:export', e => e.detail.setRows('#list', filtered().map(s => ({'等級':s.lv, '句子':s.t.map(t => t[0]).join(''), '拼音':s.t.filter(t => t.length > 1).map(t => t[1]).join(' '), 'English':s.en, '目標詞':s.f, '詞性':s.fp, '主題':s.c, '子題':s.s, '已選':st.sel.includes(s.i) ? '是' : ''}))));
+
+let snap = () => {};
+async function start(hot){
+  try{ restore(JSON.parse(localStorage.getItem(KEY) || 'null')); }catch(e){}
+  restore(hot);
+  $('list').innerHTML = '<p class="empty">載入句庫中…</p>';
+  try{
+    D = await (await fetch('data.json')).json();
+  }catch(e){ $('list').innerHTML = '<p class="empty">句庫載入失敗，請重新整理。</p>'; return; }
+  renderAll();
+  snap = () => window.claude?.hot?.snapshot?.(() => JSON.parse(JSON.stringify(st)));
+  snap();
+  fetch('kai.woff2').then(r => r.arrayBuffer()).then(b => {
+    const u = new Uint8Array(b); let s = ''; for(let i = 0; i < u.length; i += 0x8000) s += String.fromCharCode.apply(null, u.subarray(i, i + 0x8000));
+    fontB64 = btoa(s);
+  }).catch(() => {});
+  if(!window.claude) $('print').classList.remove('hide');
+  try{ dlNs = await window.claude?.use?.('downloads') || null; }catch(e){ dlNs = null; }
+}
+window.claude?.hot?.ready ? window.claude.hot.ready(start) : start(window.claude?.hot?.data ?? {});
+}
+</script>
+<style media="print">
+header,.ctl,main,footer,#pv h2{display:none!important}
+#pv{padding:0;background:#fff;border:0}#pv .wrap{padding:0;max-width:none}#pages{display:block}#pages .ws-page{zoom:1!important;box-shadow:none}
+@page{size:A4 portrait;margin:0}
+</style>
+</body>
+</html>

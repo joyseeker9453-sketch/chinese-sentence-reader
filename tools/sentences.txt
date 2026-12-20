@@ -1,0 +1,344 @@
+# Format: "## version | 主題 | 子題 | Subtopic (EN)" then "詞/詞性 詞 ... | English"
+# 詞性: V 動詞, N 名詞, A 形容詞（含狀態動詞）; 未標 = 功能詞
+
+## std | 日常生活 | 打招呼與自我介紹 | Greetings & introductions
+你好 ！ 我 叫/V Maria 。 | Hello! My name is Maria.
+我 是/V 菲律賓人/PN 。 | I am Filipino.
+很 高興/A 認識/V 你 。 | Nice to meet you.
+你 是/V 哪 國/N 人/N ？ | Which country are you from?
+我 在 工廠/N 工作/V 。 | I work in a factory.
+我 來/V 臺灣/PN 兩 年/N 了 。 | I have been in Taiwan for two years.
+你 會 說/V 中文/N 嗎 ？ | Can you speak Chinese?
+我 的 中文/N 不 太 好/A ， 請 說/V 慢/A 一點 。 | My Chinese isn't very good. Please speak a little slower.
+
+## std | 日常生活 | 買東西 | Shopping
+這個{zhège} 多少 錢/N ？ | How much is this?
+太 貴/A 了 ， 可以 便宜/A 一點 嗎 ？ | That's too expensive. Can you make it a bit cheaper?
+我 要 買/V 兩 瓶 水/N 。 | I want to buy two bottles of water.
+請問 ， 超市/N 在 哪裡 ？ | Excuse me, where is the supermarket?
+可以 刷卡/V 嗎 ？ | Can I pay by card?
+我 要 一 個 袋子/N 。 | I need a bag.
+這 件 衣服/N 有 大/A 一點 的 嗎 ？ | Do you have this in a bigger size?
+請 給/V 我 收據/N 。 | Please give me a receipt.
+
+## std | 日常生活 | 吃飯點餐 | Eating out
+我 餓/A 了 。 | I'm hungry.
+我 要 一 碗 牛肉麵/N 。 | I'd like a bowl of beef noodles.
+不要 辣/A ， 謝謝 。 | Not spicy, thank you.
+這 道 菜/N 很 好吃/A 。 | This dish is delicious.
+內用/V 還是 外帶/V ？ | For here or to go?
+請 給/V 我 菜單/N 。 | Please give me the menu.
+我 不 吃/V 豬肉/N 。 | I don't eat pork.
+老闆/N ， 我 要 結帳/V 。 | Excuse me, I'd like to pay the bill.
+
+## std | 日常生活 | 交通 | Getting around
+我 坐/V 捷運/N 上班/V 。 | I take the MRT to work.
+公車站/N 在 哪裡 ？ | Where is the bus stop?
+這 班 車/N 到/V 火車站/N 嗎 ？ | Does this bus go to the train station?
+請 在 前面/N 停/V 車/N 。 | Please stop up ahead.
+我 迷路/V 了 。 | I'm lost.
+騎/V 機車/N 要 戴/V 安全帽/N 。 | You must wear a helmet when riding a scooter.
+從 這裡 走/V 過去 要 多久 ？ | How long does it take to walk there from here?
+我 的 悠遊卡/N 沒有 錢/N 了 。 | My EasyCard has run out of money.
+
+## std | 日常生活 | 租房子與住家 | Housing
+我 想 租/V 房子/N 。 | I want to rent a place.
+一 個 月 的 房租/N 是 多少 ？ | How much is the rent per month?
+押金/N 是 兩 個 月 。 | The deposit is two months' rent.
+房間/N 很 乾淨/A 。 | The room is very clean.
+冷氣/N 壞/A 了 。 | The air conditioner is broken.
+垃圾車/N 幾 點 來/V ？ | What time does the garbage truck come?
+晚上 不要 太 吵/A 。 | Don't be too noisy at night.
+水電費/N 要 另外 付/V 嗎 ？ | Do I pay for water and electricity separately?
+
+## std | 日常生活 | 看醫生 | Seeing a doctor
+我 頭痛/V 。 | I have a headache.
+我 發燒/V 了 。 | I have a fever.
+我 要 掛號/V 。 | I'd like to register to see a doctor.
+這 個 藥/N 一 天 吃/V 三 次 。 | Take this medicine three times a day.
+飯後 吃/V 藥/N 。 | Take the medicine after meals.
+你 有 健保卡/N 嗎 ？ | Do you have an NHI card?
+我 對 海鮮/N 過敏/V 。 | I'm allergic to seafood.
+多 喝/V 水/N ， 好好 休息/V 。 | Drink plenty of water and get some rest.
+
+## std | 工廠 | 上下班與打卡 | Clocking in & out
+我 八 點 上班/V 。 | I start work at eight.
+我 五 點 下班/V 。 | I finish work at five.
+上班 要 打卡/V 。 | You have to clock in for work.
+我 今天 遲到/V 了 。 | I was late today.
+對不起 ， 我 忘記/V 打卡/V 了 。 | Sorry, I forgot to clock in.
+我們 中午 休息/V 一 個 小時/N 。 | We take a one-hour break at noon.
+這 個 月 我 上 夜班/N 。 | I'm on the night shift this month.
+換班/V 的 時候 要 交接/V 清楚/A 。 | When changing shifts, hand over the work clearly.
+
+## std | 工廠 | 工作安全 | Workplace safety
+請 戴/V 安全帽/N 。 | Please wear a hard hat.
+小心/V ！ 地/N 很 滑{huá}/A 。 | Careful! The floor is slippery.
+這裡 不可以 抽菸/V 。 | No smoking here.
+工作 的 時候 要 戴/V 手套/N 。 | Wear gloves while you work.
+機器/N 在 動/V ， 不要 碰/V ！ | The machine is running. Don't touch it!
+受傷/V 了 要 馬上 告訴/V 組長{zǔzhǎng}/N 。 | If you get hurt, tell the team leader right away.
+緊急/A 出口/N 在 那裡 。 | The emergency exit is over there.
+搬/V 重/A 的 東西/N 要 兩 個 人/N 。 | It takes two people to carry heavy things.
+
+## std | 工廠 | 機器操作 | Operating machines
+先 按/V 這 個 按鈕/N 。 | First press this button.
+紅燈/N 亮/V 了 就 停/V 機器/N 。 | When the red light comes on, stop the machine.
+機器/N 壞/A 了 ， 怎麼辦 ？ | The machine is broken. What should we do?
+請 教/V 我 怎麼 用/V 。 | Please teach me how to use it.
+用/V 完 要 關/V 電源/N 。 | Turn off the power when you're done.
+這 台 機器/N 要 每天 清潔/V 。 | This machine needs to be cleaned every day.
+溫度/N 不可以 太 高/A 。 | The temperature must not be too high.
+有 問題/N 就 叫/V 師傅/N 。 | If there's a problem, call the technician.
+
+## std | 工廠 | 品質檢查 | Quality check
+這 個 產品/N 有 問題/N 。 | This product has a problem.
+請 檢查/V 一下 。 | Please check it.
+這些 是 不良品/N 。 | These are defective products.
+尺寸/N 不 對/A 。 | The size is wrong.
+好/A 的 放/V 左邊/N ， 壞/A 的 放/V 右邊/N 。 | Put the good ones on the left and the bad ones on the right.
+每 一 箱 都 要 貼/V 標籤/N 。 | Every box needs a label.
+今天 要 做/V 五百 個 。 | We need to make five hundred today.
+數量/N 要 算/V 清楚/A 。 | Count the quantity carefully.
+
+## std | 工廠 | 請假 | Asking for leave
+我 明天 想 請假/V 。 | I'd like to take leave tomorrow.
+我 生病/V 了 。 | I'm sick.
+我 要 請 病假/N 。 | I want to take sick leave.
+請假/V 要 先 填/V 請假單/N 。 | To take leave, fill in a leave form first.
+我 家裡/N 有 事/N 。 | I have a family matter.
+我 要 回/V 國/N 一 個 星期/N 。 | I'm going back to my country for a week.
+請 你 幫/V 我 跟 組長{zǔzhǎng}/N 說/V 。 | Please tell the team leader for me.
+醫生/N 說 我 要 休息/V 兩 天 。 | The doctor says I need two days of rest.
+
+## std | 工廠 | 薪水與加班 | Pay & overtime
+今天 要 加班/V 嗎 ？ | Do we have to work overtime today?
+加班費/N 怎麼 算/V ？ | How is overtime pay calculated?
+每 個 月 十 號 發/V 薪水/N 。 | Salary is paid on the 10th of every month.
+薪水/N 會 匯/V 到 銀行/N 。 | Your salary is paid into the bank.
+這 個 月 的 薪水/N 不 對/A 。 | This month's salary is wrong.
+我 想 看/V 薪資單/N 。 | I'd like to see my payslip.
+我 一 週 加班/V 十 個 小時/N 。 | I work ten hours of overtime a week.
+週末 加班 的 錢/N 比較 多/A 。 | Weekend overtime pays more.
+
+## std | 金融 | 匯款 | Sending money
+我 想 匯款/V 。 | I want to send money.
+我 要 寄/V 錢/N 回 家/N 。 | I want to send money home.
+我 要 匯/V 錢/N 到 菲律賓/PN 。 | I want to send money to the Philippines.
+匯款/V 要 多少 手續費/N ？ | How much is the fee to send money?
+對方/N 的 帳號/N 是 多少 ？ | What is the recipient's account number?
+請 填/V 收款人/N 的 名字/N 。 | Please fill in the recipient's name.
+錢/N 什麼 時候 會 到/V ？ | When will the money arrive?
+請 帶/V 護照/N 和 居留證/N 。 | Please bring your passport and ARC.
+
+## std | 金融 | 換錢 | Exchanging money
+我 想 換/V 錢/N 。 | I'd like to exchange money.
+我 要 把 美金/N 換成/V 臺幣/N 。 | I want to change US dollars into NT dollars.
+這裡 可以 換/V 外幣/N 嗎 ？ | Can I exchange foreign currency here?
+你 要 換/V 多少 ？ | How much do you want to exchange?
+我 要 換/V 一萬 塊 。 | I want to exchange ten thousand dollars.
+機場/N 也 可以 換/V 錢/N 。 | You can also exchange money at the airport.
+換/V 錢/N 要 帶/V 護照/N 。 | Bring your passport to exchange money.
+請 給/V 我 小鈔/N 。 | Please give me small bills.
+
+## std | 金融 | 匯率 | Exchange rates
+今天 的 匯率{huìlǜ}/N 是 多少 ？ | What is today's exchange rate?
+匯率{huìlǜ}/N 每天 都 不 一樣/A 。 | The exchange rate is different every day.
+今天 的 匯率{huìlǜ}/N 比較 好/A 。 | The exchange rate is better today.
+一 美元/N 換/V 三十二 塊 臺幣/N 。 | One US dollar buys thirty-two NT dollars.
+匯率{huìlǜ}/N 變/V 高/A 了 。 | The exchange rate has gone up.
+我 想 等/V 匯率{huìlǜ}/N 好/A 一點 再 換/V 。 | I want to wait for a better rate before I exchange.
+銀行/N 的 匯率{huìlǜ}/N 和 機場/N 不 一樣/A 。 | The bank's rate is different from the airport's.
+你 可以 在 手機/N 上 查/V 匯率{huìlǜ}/N 。 | You can check the exchange rate on your phone.
+
+## std | 金融 | ATM 操作 | Using the ATM
+請 插入/V 卡片/N 。 | Please insert your card.
+請 輸入/V 密碼/N 。 | Please enter your PIN.
+我 要 在 ATM 領/V 錢/N 。 | I want to withdraw money at the ATM.
+請 選擇/V 金額/N 。 | Please select an amount.
+請 取回/V 卡片/N 。 | Please take your card.
+你 要 印/V 明細表/N 嗎 ？ | Do you want to print a receipt?
+密碼/N 錯/A 三 次 ， 卡片/N 會 被 鎖/V 。 | If you enter the wrong PIN three times, the card will be locked.
+跨行/A 領/V 錢/N 要 手續費/N 。 | Withdrawing at another bank's ATM costs a fee.
+
+## std | 金融 | 銀行開戶 | Opening a bank account
+我 想 開戶/V 。 | I'd like to open an account.
+開戶/V 要 帶/V 什麼 ？ | What do I need to bring to open an account?
+外國人/N 開戶 要 帶/V 居留證/N 。 | Foreigners need to bring their ARC to open an account.
+請 填/V 這 張 表格/N 。 | Please fill in this form.
+請 在 這裡 簽名/V 。 | Please sign here.
+你 要 存/V 多少 錢/N ？ | How much do you want to deposit?
+這 是 你 的 存摺/N 和 提款卡/N 。 | Here are your passbook and ATM card.
+要不要 申請/V 網路銀行/N ？ | Would you like to apply for online banking?
+
+## std | 金融 | 存款與提款 | Deposits & withdrawals
+我 要 存/V 錢/N 。 | I want to deposit money.
+我 要 提款/V 。 | I want to make a withdrawal.
+請 給/V 我 你 的 存摺/N 。 | Please give me your passbook.
+我 的 帳戶/N 還 有 多少 錢/N ？ | How much money is left in my account?
+我 想 查/V 餘額/N 。 | I'd like to check my balance.
+我 要 轉帳/V 給 朋友/N 。 | I want to transfer money to a friend.
+存/V 錢/N 要 填/V 存款單/N 嗎 ？ | Do I need to fill in a deposit slip?
+每 個 月 存 一點 錢/N ， 很 重要/A 。 | Saving a little money every month is important.
+
+## fun | 日常生活 | 尷尬打招呼 | Awkward hellos
+你好 ！ 我 叫/V Maria ， 不 叫 「 喂 」 。 | Hi! My name is Maria, not "Hey you."
+我 的 中文/N 很 好/A ， 只是 你們 說/V 太 快/A 。 | My Chinese is great. You all just talk too fast.
+我 說 「 你好 」 ， 他 說 「 吃 飽/A 了 嗎 」 。 | I said "hello," and he said "have you eaten?"
+認識/V 你 很 高興/A ， 認識 你 的 狗/N 更 高興 。 | Nice to meet you. Even nicer to meet your dog.
+我 來/V 臺灣/PN 兩 年 ， 胖/A 了 五 公斤/N 。 | I've been in Taiwan for two years and gained five kilos.
+他 問/V 我 幾 歲 ， 我 說 「 永遠/A 十八 歲 」 。 | He asked how old I am. I said, "Forever eighteen."
+我 會 說/V 三 句 中文/N ： 你好 、 謝謝 、 好吃 。 | I can say three things in Chinese: hello, thank you, delicious.
+
+## fun | 日常生活 | 我的錢包在哭 | My wallet is crying
+太 貴/A 了 ！ 我 的 錢包/N 在 哭/V 。 | Too expensive! My wallet is crying.
+老闆/N ， 可以 便宜/A 一點 嗎 ？ 我 很 帥/A 。 | Boss, can you make it cheaper? I'm very handsome.
+我 只是 看看/V ， 我 的 錢/N 在 睡覺/V 。 | I'm just looking. My money is asleep.
+買 一{yī} 送 一{yī} ？ 那 我 買 零 個 ， 你 送/V 我 一 個 。 | Buy one, get one free? Then I'll buy zero and you give me one.
+這 件 衣服/N 很 漂亮/A ， 可是 我 的 肚子/N 不 同意/V 。 | This shirt is beautiful, but my belly disagrees.
+我 去 超市/N 買/V 水/N ， 回來 帶 了 三 包 零食/N 。 | I went to the supermarket for water and came back with three bags of snacks.
+收據/N 給 我 ， 我 要 給 太太/N 看 我 很 省/A 。 | Give me the receipt. I want to show my wife how thrifty I am.
+
+## fun | 日常生活 | 吃貨日記 | Diary of a foodie
+我 不 餓/A ， 我 只是 嘴巴/N 很 無聊/A 。 | I'm not hungry. My mouth is just bored.
+老闆 說 「 小 辣 」 ， 我 的 嘴巴/N 說 「 救命/V 」 。 | The boss said "mildly spicy." My mouth said "Help!"
+我 在 減肥/V ， 所以 只 吃 一 碗 飯/N …… 和 兩 個 便當/N 。 | I'm on a diet, so I only eat one bowl of rice... and two lunch boxes.
+臭豆腐/N 很 臭/A ， 可是 很 好吃/A 。 | Stinky tofu stinks, but it's delicious.
+珍珠奶茶/N 是 飲料/N ， 也 是 一 餐/N 。 | Bubble tea is a drink and also a meal.
+我 點/V 了 沙拉/N ， 我 的 心/N 想 吃 炸雞/N 。 | I ordered a salad, but my heart wants fried chicken.
+吃到飽/N 的 意思/N 是 吃 到 走 不 動/V 。 | "All you can eat" means eating until you can't walk.
+
+## fun | 日常生活 | 迷路大師 | Master of getting lost
+我 迷路/V 了 ， 可是 找到/V 一 家 好吃 的 店/N 。 | I got lost, but I found a delicious restaurant.
+捷運/N 上 很 安靜/A ， 大家 都 在 看 手機/N 。 | It's quiet on the MRT. Everyone is looking at their phone.
+公車/N 司機/N 開/V 得{de} 比 賽車手/N 還 快/A 。 | The bus driver drives faster than a race car driver.
+我 的 機車/N 比 我 還 累/A 。 | My scooter is more tired than I am.
+地圖/N 說 走路/V 五 分鐘/N ， 我 走 了 三十 分鐘 。 | The map said a five-minute walk. I walked for thirty minutes.
+我 戴/V 安全帽/N ， 因為 我 的 頭/N 很 貴/A 。 | I wear a helmet because my head is expensive.
+下雨天/N 騎/V 機車/N ， 我 變成/V 落湯雞/N 。 | Riding a scooter on a rainy day, I turned into a drowned chicken.
+
+## fun | 日常生活 | 室友與蟑螂 | Roommates & cockroaches
+我 的 房間/N 很 小/A ， 我 的 貓/N 要 排隊/V 。 | My room is so small that my cat has to wait in line.
+房租/N 很 貴/A ， 蟑螂/N 住/V 免費/A 。 | The rent is expensive, but the cockroaches live for free.
+冷氣/N 壞/A 了 ， 我 變成/V 一 個 包子/N 。 | The AC broke, and I turned into a steamed bun.
+垃圾車/N 一 唱歌/V ， 大家 都 開始 跑/V 。 | As soon as the garbage truck starts singing, everyone starts running.
+我 的 室友/N 打呼/V 像 打雷/V 。 | My roommate snores like thunder.
+房東/N 說 很 安靜/A ， 可是 隔壁/N 天天 唱歌/V 。 | The landlord said it's quiet, but next door sings every day.
+我 的 衣服/N 三 天 都 曬/V 不 乾/A 。 | My clothes haven't dried in three days.
+
+## fun | 日常生活 | 醫生我沒事吧 | Doctor, am I OK?
+醫生/N 叫 我 多 運動/V ， 我 的 沙發/N 很 難過/A 。 | The doctor told me to exercise more. My sofa is very sad.
+我 頭痛/V ， 因為 老闆/N 說話/V 太 多/A 。 | I have a headache because my boss talks too much.
+護士/N 說 「 一點點 痛/A 」 ， 那 是 騙人/V 的 。 | The nurse said "just a tiny bit of pain." That was a lie.
+醫生/N 叫 我 早點 睡覺/V ， 我 的 手機/N 不 同意/V 。 | The doctor told me to sleep early. My phone disagrees.
+我 發燒/V 了 ， 現在 我 是 一 個 暖爐/N 。 | I have a fever. Now I'm a space heater.
+藥/N 很 苦/A ， 可是 帳單/N 更 苦 。 | The medicine is bitter, but the bill is even more bitter.
+「 多 喝 水 」 是 醫生/N 的 萬用/A 答案/N 。 | "Drink more water" is the doctor's answer to everything.
+
+## fun | 工廠 | 打卡人生 | Punch-card life
+我 的 身體/N 在 上班/V ， 我 的 心/N 在 放假/V 。 | My body is at work. My heart is on vacation.
+鬧鐘/N 響/V 了 五 次 ， 我 還 在 夢/N 裡 打卡/V 。 | The alarm rang five times. I was still clocking in in my dream.
+我 遲到/V 一 分鐘/N ， 組長{zǔzhǎng}/N 看 了 我 十 分鐘 。 | I was one minute late. The team leader stared at me for ten minutes.
+下班/V 的 時候 ， 我 跑/V 得{de} 比 飛機/N 還 快/A 。 | At quitting time, I run faster than a plane.
+打卡機/N 是 工廠 裡 最 準時/A 的 員工/N 。 | The time clock is the most punctual employee in the factory.
+星期一 早上 ， 咖啡/N 是 我 最 好 的 朋友/N 。 | On Monday mornings, coffee is my best friend.
+我 上 夜班/N ， 所以 我 跟 月亮/N 很 熟/A 。 | I work the night shift, so the moon and I are close friends.
+
+## fun | 工廠 | 安全第一帥第二 | Safety first, looks second
+安全帽/N 很 醜/A ， 可是 我 的 頭/N 更 重要/A 。 | The hard hat is ugly, but my head is more important.
+地/N 很 滑{huá}/A ， 我 剛剛 表演/V 了 溜冰/N 。 | The floor is slippery. I just put on an ice-skating show.
+戴/V 手套/N ， 你 的 手指/N 會 感謝/V 你 。 | Wear gloves. Your fingers will thank you.
+機器/N 不 是 寵物/N ， 不要 摸/V 它 。 | The machine is not a pet. Don't pet it.
+組長{zǔzhǎng}/N 說 「 小心 」 ， 已經 說 了 一百 次 。 | The team leader says "be careful." He has said it a hundred times.
+緊急/A 出口/N 不 是 偷偷 下班 的 門/N 。 | The emergency exit is not a door for sneaking off work.
+重/A 的 東西/N 兩 個 人 搬/V ， 零食/N 一 個 人 吃 。 | Heavy things: two people carry them. Snacks: one person eats them.
+
+## fun | 工廠 | 機器有脾氣 | Machines have moods
+機器/N 又 壞/A 了 ， 它 可能 也 想 放假/V 。 | The machine broke again. Maybe it wants a vacation too.
+我 按/V 了 按鈕/N ， 機器/N 對 我 生氣/V 。 | I pressed the button, and the machine got angry at me.
+師傅/N 拍/V 了 一下 ， 機器/N 就 好 了 。 | The technician gave it one slap, and the machine was fixed.
+這 台 機器/N 比 我 還 老/A 。 | This machine is older than I am.
+紅燈/N 亮/V 了 ， 不要 跟 它 說話 ， 叫 師傅/N 。 | The red light is on. Don't talk to it. Call the technician.
+機器/N 很 吵/A ， 我 跟 同事/N 只能 比 手勢/N 。 | The machine is so loud that my coworker and I can only use hand signals.
+關/V 電源/N 以前 ， 先 跟 機器/N 說 晚安/N 。 | Before you turn off the power, say good night to the machine.
+
+## fun | 工廠 | 品管完美主義 | The perfectionist
+這 個 產品/N 有 問題/N ， 跟 我 的 人生/N 一樣 。 | This product has problems, just like my life.
+品管/N 小姐/N 的 眼睛/N 比 機器/N 還 厲害/A 。 | The QC lady's eyes are sharper than the machine.
+不良品/N 不要 哭/V ， 下 次 會 更 好 。 | Don't cry, defective product. You'll do better next time.
+我 數/V 到 五百 ， 忘記/V 了 ， 又 從 一{yī} 開始 。 | I counted to five hundred, forgot, and started again from one.
+標籤/N 貼/V 歪/A 了 ， 產品/N 看起來 喝醉/V 了 。 | The label is crooked. The product looks drunk.
+尺寸/N 差{chà} 一 公分/N ， 組長{zǔzhǎng}/N 的 臉/N 差{chà} 很多 。 | The size is off by one centimeter. The team leader's face is off by a lot.
+每 一 箱 都 檢查/V ， 我 是 箱子/N 的 醫生/N 。 | I check every box. I'm the box doctor.
+
+## fun | 工廠 | 請假的藝術 | The art of asking for leave
+我 想 請假/V ， 因為 我 的 床/N 不 讓 我 走 。 | I want to take leave because my bed won't let me go.
+我 阿嬤/N 的 生日/N ， 一 年 有 三 次 。 | My grandma's birthday happens three times a year.
+組長{zǔzhǎng}/N 問 我 是不是 真的 生病/V ， 我 馬上 咳嗽/V 。 | The team leader asked if I'm really sick. I started coughing right away.
+請假單/N 很 短/A ， 可是 我 的 理由/N 很 長/A 。 | The leave form is short, but my reason is long.
+我 請 了 一 天 假 ， 睡/V 了 二十 個 小時/N 。 | I took a day off and slept for twenty hours.
+回 國/N 一 個 星期 ， 媽媽/N 讓 我 吃 了 一 個 月 的 菜/N 。 | A week back home, and Mom fed me a month's worth of food.
+醫生/N 說 要 休息/V ， 老闆/N 說 要 加班/V 。 | The doctor says rest. The boss says overtime.
+
+## fun | 工廠 | 薪水去哪了 | Where did my salary go?
+薪水/N 來 了 ！ 三 天 以後 ， 薪水 走 了 。 | Payday is here! Three days later, the salary is gone.
+我 的 薪水/N 很 害羞/A ， 不 敢 待/V 太 久 。 | My salary is shy. It doesn't dare stay too long.
+加班/V 很 累/A ， 可是 加班費/N 很 可愛/A 。 | Overtime is tiring, but overtime pay is adorable.
+看到 薪資單/N ， 我 笑/V 了 ； 看到 帳單/N ， 我 哭/V 了 。 | I saw my payslip and laughed. I saw my bills and cried.
+我 的 錢/N 不 是 花/V 掉 的 ， 是 自己 跑/V 掉 的 。 | My money wasn't spent. It ran away on its own.
+十 號 發/V 薪水/N ， 九 號 我 在 吃 泡麵/N 。 | Payday is on the 10th. On the 9th, I'm eating instant noodles.
+老闆 說 「 錢/N 不 是 一切/N 」 ， 那 請 他 給 我 一切 。 | The boss says "money isn't everything." Then please give me everything.
+
+## fun | 金融 | 錢錢回家記 | Money goes home
+我 的 錢/N 坐/V 飛機/N 回 家 ， 我 還 在 工廠/N 。 | My money flies home on a plane. I'm still at the factory.
+媽媽/N 收到/V 錢 很 快樂/A ， 我 的 錢包/N 很 寂寞/A 。 | Mom is happy to get the money. My wallet is lonely.
+手續費/N 太 貴/A ， 我 想 自己 游泳/V 送 錢 回 家 。 | The fee is so expensive that I want to swim the money home myself.
+帳號/N 寫/V 錯 一 個 數字/N ， 錢 就 去 旅行/V 了 。 | Get one digit of the account number wrong, and the money goes on a trip.
+我 匯/V 錢 回 家 ， 弟弟/N 買 了 新 手機/N 。 | I sent money home, and my little brother bought a new phone.
+錢/N 什麼 時候 到 ？ 我 媽 每 五 分鐘 問/V 一 次 。 | When will the money arrive? My mom asks every five minutes.
+收款人/N 的 名字/N 太 長/A ， 表格/N 寫 不 下 。 | The recipient's name is too long to fit on the form.
+
+## fun | 金融 | 換錢大作戰 | The great money swap
+我 換/V 了 一萬 塊 ， 覺得 自己 是 有錢人/N 。 | I exchanged ten thousand dollars and felt like a rich person.
+換 錢 的 時候 ， 我 的 數學/N 突然 變 好 了 。 | When I exchange money, my math suddenly gets better.
+我 要 小鈔/N ， 因為 夜市/N 老闆 怕/V 大鈔/N 。 | I want small bills because night-market vendors are scared of big ones.
+美金/N 換成/V 臺幣/N ， 錢 變 多 了 ， 好 神奇/A ！ | Turn US dollars into NT dollars and the money multiplies. Like magic!
+我 的 外幣/N 在 抽屜/N 裡 睡/V 了 三 年 。 | My foreign currency has been sleeping in a drawer for three years.
+行員/N 數/V 錢 的 速度/N 像 魔術師/N 。 | The bank teller counts money as fast as a magician.
+機場/N 的 匯率{huìlǜ} 對 我 很 不 友善/A 。 | The airport's exchange rate is very unfriendly to me.
+
+## fun | 金融 | 匯率雲霄飛車 | The exchange-rate roller coaster
+匯率{huìlǜ}/N 每天 都 在 跳舞/V 。 | The exchange rate dances every day.
+我 一 換/V 錢 ， 匯率{huìlǜ}/N 就 變 好 。 | The moment I exchange money, the rate gets better.
+我 每天 看 匯率{huìlǜ}/N ， 比 看 天氣/N 還 認真/A 。 | I check the exchange rate every day, more carefully than the weather.
+匯率{huìlǜ}/N 上上下下 ， 我 的 心臟/N 也 上上下下 。 | The rate goes up and down, and so does my heart.
+匯率{huìlǜ} 好 的 時候 我 沒 錢 ， 有 錢 的 時候 匯率{huìlǜ}/N 不 好/A 。 | When the rate is good, I have no money. When I have money, the rate is bad.
+我 在 等/V 最 好/A 的 匯率{huìlǜ}/N ， 已經 等 了 兩 年 。 | I'm waiting for the best rate. I've been waiting for two years.
+匯率{huìlǜ}/N 是 最 會 吊胃口/V 的 數字/N 。 | The exchange rate is the biggest tease of all numbers.
+
+## fun | 金融 | ATM跟我有仇 | The ATM hates me
+ATM 吃/V 了 我 的 卡片/N ， 它 一定 很 餓/A 。 | The ATM ate my card. It must be very hungry.
+我 忘記/V 密碼/N 了 ， ATM 也 忘記 我 了 。 | I forgot my PIN, and the ATM forgot me too.
+密碼/N 錯/A 三 次 ， 卡片/N 就 被 關 起來 了 。 | Three wrong PINs, and the card gets locked up.
+我 按/V 了 「 查詢/V 餘額/N 」 ， 然後 很 後悔/V 。 | I pressed "check balance," and then I really regretted it.
+明細表/N 上 的 數字/N ， 讓 我 安靜/A 了 三 分鐘 。 | The number on the receipt kept me silent for three minutes.
+跨行/A 手續費/N 十五 塊 ， 那 是 我 的 一 杯 飲料/N ！ | A fifteen-dollar interbank fee? That's one of my drinks!
+後面 的 人 在 等/V ， 我 的 手指/N 開始 緊張/A 。 | The people behind me are waiting, and my fingers start getting nervous.
+
+## fun | 金融 | 開戶闖關 | The account-opening quest
+開戶/V 要 帶 很多 文件/N ， 好像 在 搬家/V 。 | Opening an account takes so many documents, it's like moving house.
+我 簽名/V 簽 了 十 次 ， 手/N 都 累/A 了 。 | I signed my name ten times. My hand got tired.
+行員/N 問 我 的 職業/N ， 我 說 「 吃貨/N 」 。 | The bank clerk asked my occupation. I said, "Foodie."
+存摺/N 很 新/A ， 裡面 的 錢/N 很 少/A 。 | The passbook is brand new, but there's very little money in it.
+我 拿 了 號碼牌/N ， 等/V 到 長{zhǎng} 出 白頭髮/N 。 | I took a number and waited until I grew white hair.
+網路銀行/N 的 密碼/N 比 我 的 人生/N 還 複雜/A 。 | My online banking password is more complicated than my life.
+開戶/V 送 一 個 小 禮物/N ， 我 開心/A 了 一 整 天 。 | They gave me a little gift for opening an account. I was happy all day.
+
+## fun | 金融 | 存錢挑戰 | The saving challenge
+我 存/V 了 一百 塊 ， 覺得 自己 很 偉大/A 。 | I saved a hundred dollars and felt amazing.
+存/V 錢 很 慢/A ， 花/V 錢 很 快/A 。 | Saving money is slow. Spending money is fast.
+我 的 餘額/N 跟 我 的 頭髮/N 一樣 少/A 。 | My balance is as thin as my hair.
+我 想 存 錢 ， 可是 珍珠奶茶/N 一直 叫/V 我 。 | I want to save money, but bubble tea keeps calling my name.
+我 把 錢 存 在 豬公/N 裡 ， 豬公 越來越 胖/A 。 | I put my money in my piggy bank, and the piggy keeps getting fatter.
+轉帳/V 給 朋友 很 快 ， 他 還{huán}/V 錢 很 慢/A 。 | Transferring money to a friend is fast. Getting it back is slow.
+提款/V 以後 ， 錢 在 我 的 口袋/N 只 住/V 了 一 天 。 | After I withdrew it, the money lived in my pocket for just one day.

@@ -1,0 +1,215 @@
+"""Turn sentences.txt + TBCL lexicon + CNS11643 properties into data.json for the page."""
+import json, re, sys, unicodedata, collections
+from pypinyin import pinyin as pyp, Style
+
+LEX = json.load(open('lex.json'))
+WORDS, CHARS = LEX['words'], LEX['chars']
+import os
+CNS = os.environ.get('CNS_DIR', 'cnsdata/').rstrip('/') + '/'
+
+# ---- CNS11643: unicode map, readings, strokes ----------------------------
+cns2u = {}
+for line in open(CNS + 'MapingTables/Unicode/CNS2UNICODE_Unicode BMP.txt', encoding='utf-8'):
+    a = line.rstrip('\n').split('\t')
+    if len(a) == 2:
+        cns2u[a[0]] = chr(int(a[1], 16))
+zy2py = {}
+for line in open(CNS + 'Properties/CNS_pinyin_2.txt', encoding='utf-8'):
+    a = line.rstrip('\n').split('\t')
+    if len(a) >= 2:
+        zy2py[a[0]] = a[1]
+readings = collections.defaultdict(list)
+for line in open(CNS + 'Properties/CNS_phonetic.txt', encoding='utf-8'):
+    a = line.rstrip('\n').split('\t')
+    if len(a) == 2 and a[0] in cns2u and a[1] in zy2py:
+        c = cns2u[a[0]]
+        if zy2py[a[1]] not in readings[c]:
+            readings[c].append(zy2py[a[1]])
+strokes, seqs = {}, {}
+for fn, dst in (('CNS_stroke.txt', strokes), ('CNS_strokes_sequence.txt', seqs)):
+    for line in open(CNS + 'Properties/' + fn, encoding='utf-8'):
+        a = line.rstrip('\n').split('\t')
+        if len(a) == 2 and a[0] in cns2u:
+            dst.setdefault(cns2u[a[0]], a[1])
+
+# ---- pinyin syllable splitting -------------------------------------------
+def bare(s):
+    s = unicodedata.normalize('NFD', s)
+    s = ''.join(ch for ch in s if unicodedata.category(ch) != 'Mn')
+    return s.replace('ü', 'v').lower()
+
+SYL = {bare(p) for p in zy2py.values()} | {'r'}
+TONE = set('āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ')
+
+def split_py(py, n):
+    """Split a word's pinyin into exactly n syllables (keeps tone marks)."""
+    s = re.sub(r"[\s'’\-]", '', py)
+    nf = unicodedata.normalize('NFC', s)
+    L = len(nf)
+    from functools import lru_cache
+    @lru_cache(None)
+    def go(i, k):
+        if i == L:
+            return [] if k == 0 else None
+        if k == 0:
+            return None
+        for j in range(min(L, i + 6), i, -1):
+            piece = nf[i:j]
+            if bare(piece) in SYL and sum(ch in TONE for ch in piece) <= 1:
+                rest = go(j, k - 1)
+                if rest is not None:
+                    return [piece] + rest
+        return None
+    return go(0, n)
+
+HAN = re.compile(r'[\u3400-\u9fff]')
+PUNCT = set('，。？！、：；「」……')
+
+flags = []
+
+def char_level(c):
+    return CHARS.get(c, {'lv': '表外', 'n': 8})
+
+def word_info(w):
+    """level / per-char pinyin for one Han word."""
+    if w in WORDS:
+        e = WORDS[w]
+        syl = split_py(e['py'], len(w))
+        if syl is None:
+            flags.append(('split', w, e['py']))
+            syl = [p[0] for p in pyp(w, style=Style.TONE)]
+        return {'lv': e['lv'], 'n': e['n'], 'py': syl, 'tbcl': True}
+    # not in TBCL: level = hardest character; pinyin from TBCL sub-words, then CNS
+    n_max, lv_max = 0, '1'
+    for c in w:
+        cl = char_level(c)
+        if cl['n'] > n_max:
+            n_max, lv_max = cl['n'], cl['lv']
+    syl, i = [], 0
+    while i < len(w):
+        for j in range(len(w), i, -1):
+            sub = w[i:j]
+            if j - i > 1 and sub in WORDS:
+                s2 = split_py(WORDS[sub]['py'], len(sub))
+                if s2:
+                    syl += s2; i = j; break
+        else:
+            c = w[i]
+            guess = pyp(w, style=Style.TONE)[i][0] if len(pyp(w, style=Style.TONE)) == len(w) else pyp(c, style=Style.TONE)[0][0]
+            cands = readings.get(c, [])
+            if c in WORDS and len(c) == 1:
+                pick = split_py(WORDS[c]['py'], 1)[0]
+            elif guess in cands or not cands:
+                pick = guess
+            else:
+                pick = cands[0]
+            if len(cands) > 1:
+                flags.append(('heteronym', w, c, pick, cands))
+            syl.append(pick); i += 1
+    return {'lv': lv_max, 'n': n_max, 'py': syl, 'tbcl': False}
+
+NUMPREV = set('零一二三四五六七八九十百千萬兩第期')
+def tone(sy):
+    for ch in sy:
+        if ch in 'àèìòùǜ': return 4
+        if ch in 'āēīōūǖ': return 1
+        if ch in 'áéíóúǘ': return 2
+        if ch in 'ǎěǐǒǔǚ': return 3
+    return 0
+def sandhi(toks):
+    seq = [(t, k) for t in toks if 'py' in t for k in range(len(t['w']))]
+    for i, (t, k) in enumerate(seq):
+        c, sy = t['w'][k], t['py'][k]
+        nxt = seq[i + 1] if i + 1 < len(seq) else None
+        # only sandhi across tokens that are adjacent (no punctuation between)
+        if nxt and nxt[0] is not t:
+            ids = [id(x) for x in toks]
+            a, b = ids.index(id(t)), ids.index(id(nxt[0]))
+            if b != a + 1: nxt = None
+        if not nxt: continue
+        nt = tone(nxt[0]['py'][nxt[1]])
+        if c == '不' and sy == 'bù' and nt == 4:
+            t['py'][k] = 'bú'
+        if c == '一' and sy == 'yī' and not t.get('ov'):
+            prev = seq[i - 1] if i > 0 else None
+            if prev and prev[0]['w'][prev[1]] in NUMPREV: continue
+            if nxt[0]['w'][nxt[1]] in '一二三四五六七八九十': continue
+            t['py'][k] = 'yí' if nt in (4, 0) else 'yì'
+
+POSRANK = {'V': 0, 'N': 1, 'A': 2}
+
+def parse(path):
+    out, meta = [], None
+    for raw in open(path, encoding='utf-8'):
+        line = raw.strip()
+        if not line or line.startswith('# '):
+            continue
+        if line.startswith('## '):
+            meta = [x.strip() for x in line[3:].split('|')]
+            continue
+        zh, en = [x.strip() for x in line.split('|')]
+        toks = []
+        for t in zh.split():
+            w, _, pos = t.partition('/')
+            m = re.match(r'^(.*?)\{(.+)\}$', w)
+            ov = None
+            if m:
+                w, ov = m.group(1), m.group(2)
+            if HAN.search(w):
+                info = word_info(w)
+                if ov:
+                    info = {**info, 'py': split_py(ov, len(w)), 'ov': True}
+                    assert info['py'], (w, ov)
+                info['py'] = list(info['py'])
+                toks.append({'w': w, 'pos': pos, **info})
+            else:
+                toks.append({'w': w, 'pos': '', 'punct': w in PUNCT or all(ch in PUNCT for ch in w)})
+        sandhi(toks)
+        han = [t for t in toks if 'py' in t and t['pos'] != 'PN'] or [t for t in toks if 'py' in t]
+        focus = max(han, key=lambda t: (t['n'], -POSRANK.get(t['pos'], 3)))
+        out.append({'v': meta[0], 'cat': meta[1], 'sub': meta[2], 'subEn': meta[3],
+                    'en': en, 'toks': toks, 'n': focus['n'], 'lv': focus['lv'],
+                    'focus': focus['w'], 'fpos': focus['pos'] or '其他'})
+    return out
+
+S = parse('sentences.txt')
+
+# character table (only chars used)
+used = collections.OrderedDict()
+for s in S:
+    for t in s['toks']:
+        for k, c in enumerate(t['w']):
+            if 'py' in t and HAN.match(c):
+                u = used.setdefault(c, {'py': [], 'lv': char_level(c)['lv'], 'n': char_level(c)['n'],
+                                         'sc': int(strokes[c]) if c in strokes else None,
+                                         'seq': seqs.get(c, '')})
+                if t['py'][k] not in u['py']:
+                    u['py'].append(t['py'][k])
+
+G = {}
+for line in open('gloss.txt', encoding='utf-8'):
+    c, _, g = line.rstrip('\n').partition(' ')
+    if c: G[c] = g
+missing = [c for c in used if c not in G]
+assert not missing, missing
+for c in used: used[c]['en'] = G[c]
+for s_ in S:
+    for t in s_['toks']:
+        for k in ('tbcl', 'ov'): t.pop(k, None)
+json.dump({'sentences': S, 'chars': used}, open('data_raw.json', 'w'), ensure_ascii=False)
+print(len(S), 'sentences;', len(used), 'unique chars')
+
+# compact export for the page
+POSL = {'V': 'V', 'N': 'N', 'A': 'A', 'PN': 'PN'}
+out_s = []
+for s_ in S:
+    toks = []
+    for t in s_['toks']:
+        if 'py' in t:
+            toks.append([t['w'], ' '.join(t['py']), t['lv'], t['pos']])
+        else:
+            toks.append([t['w']])
+    out_s.append({'v': s_['v'], 'c': s_['cat'], 's': s_['sub'], 'se': s_['subEn'], 't': toks,
+                  'en': s_['en'], 'lv': s_['lv'], 'n': s_['n'], 'f': s_['focus'], 'fp': s_['fpos']})
+out_c = {c: [' / '.join(u['py']), u['lv'], u['sc'], u['seq'], u['en']] for c, u in used.items()}
+json.dump({'S': out_s, 'C': out_c}, open('data.json', 'w'), ensure_ascii=False, separators=(',', ':'))

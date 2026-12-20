@@ -1,0 +1,539 @@
+你 you
+好 good; well
+我 I; me
+叫 to call; be named
+是 to be; yes
+菲 (used in "Philippines")
+律 law; rule
+賓 guest
+人 person
+很 very
+高 tall; high
+興 joy; interest
+認 to recognize
+識 to know
+哪 which
+國 country
+在 at; in; -ing
+工 work
+廠 factory
+作 to do; work
+來 to come
+臺 Taiwan; platform
+灣 bay
+兩 two
+年 year
+了 (completed action)
+會 can; will; meeting
+說 to say; speak
+中 middle; China
+文 writing; language
+嗎 (yes/no question)
+的 (possessive) 's
+不 not; no
+太 too; very
+請 please; to invite
+慢 slow
+一 one
+點 dot; o'clock; a bit
+這 this
+個 (general measure word)
+多 many; much
+少 few; little
+錢 money
+貴 expensive
+可 can; may
+以 by; with
+便 convenient
+宜 suitable
+要 to want; need
+買 to buy
+瓶 bottle
+水 water
+問 to ask
+超 to exceed; super
+市 market; city
+裡 inside
+刷 to brush; swipe
+卡 card
+袋 bag
+子 (noun suffix); child
+件 (measure: clothes, matters)
+衣 clothes
+服 clothes; to serve
+有 to have; there is
+大 big
+給 to give
+收 to receive
+據 evidence; according to
+餓 hungry
+碗 bowl
+牛 cow; ox
+肉 meat
+麵 noodles
+辣 spicy
+謝 to thank
+道 road; way; (measure: dishes)
+菜 dish; vegetable
+吃 to eat
+內 inside
+用 to use
+還 still; also; to return
+外 outside
+帶 to bring; take
+單 single; list; bill
+豬 pig
+老 old
+闆 boss
+結 to tie; settle
+帳 account; bill
+坐 to sit; ride
+捷 quick
+運 to transport; luck
+上 up; on; go to
+班 shift; class
+公 public
+車 car; vehicle
+站 station; to stand
+到 to arrive; to
+火 fire
+前 front; before
+面 face; side
+停 to stop; park
+迷 lost; fan
+路 road
+騎 to ride
+機 machine
+戴 to wear (hat, gloves)
+安 safe; calm
+全 whole; all
+帽 hat
+從 from
+走 to walk; leave
+過 to pass; cross
+去 to go
+久 long time
+悠 leisurely
+遊 to travel; tour
+沒 not have; not
+想 to want; think
+租 to rent
+房 house; room
+月 month; moon
+押 to pledge
+金 gold; money
+間 room; between
+乾 dry
+淨 clean
+冷 cold
+氣 air; gas
+壞 bad; broken
+垃 (in "garbage")
+圾 (in "garbage")
+幾 how many; which
+晚 evening; late
+吵 noisy
+電 electricity
+費 fee; cost
+另 another
+付 to pay
+頭 head
+痛 pain; ache
+發 to send out; issue
+燒 to burn; fever
+掛 to hang; register
+號 number; date
+藥 medicine
+天 day; sky
+三 three
+次 time (occurrence)
+飯 rice; meal
+後 after; behind
+健 healthy
+保 to protect; insure
+對 correct; to; toward
+海 sea
+鮮 fresh; seafood
+敏 quick; sensitive
+喝 to drink
+休 to rest
+息 breath; rest
+八 eight
+五 five
+下 down; below; next
+打 to hit; make (a call)
+今 now; today
+遲 late
+起 to rise; start
+忘 to forget
+記 to remember; record
+們 (plural suffix)
+午 noon
+小 small
+時 time; hour
+夜 night
+換 to change; exchange
+候 to wait; time
+交 to hand over
+接 to receive; connect
+清 clear
+楚 clear; neat
+心 heart; mind
+地 ground; floor
+滑 slippery
+抽 to draw; smoke
+菸 tobacco; cigarette
+手 hand
+套 cover; glove
+器 device; tool
+動 to move
+碰 to touch; bump
+受 to receive; suffer
+傷 wound; hurt
+馬 horse; right away
+告 to tell
+訴 to tell
+組 group; team
+長 long; to grow; chief
+緊 tight; urgent
+急 urgent
+出 to go out
+口 mouth; opening
+那 that
+搬 to move; carry
+重 heavy; important
+東 east
+西 west; thing
+先 first
+按 to press
+鈕 button
+紅 red
+燈 light; lamp
+亮 bright; to light up
+就 then; right away
+怎 how
+麼 (in "what", "how")
+辦 to do; handle
+教 to teach
+完 to finish
+關 to close; turn off
+源 source
+台 (measure: machines)
+每 every; each
+潔 clean
+溫 warm
+度 degree
+題 question; topic
+師 teacher; master
+傅 tutor; master
+產 to produce
+品 product; goods
+檢 to inspect
+查 to check
+些 some
+良 good
+尺 ruler; foot (length)
+寸 inch
+放 to put; release
+左 left
+邊 side
+右 right
+箱 box; case
+都 all; both
+貼 to stick; paste
+標 mark; label
+籤 label; tag
+做 to do; make
+百 hundred
+數 number; to count
+量 amount; quantity
+算 to calculate
+明 bright; tomorrow
+假 leave; holiday
+生 to be born; life
+病 illness
+填 to fill in
+家 home; family
+事 matter; thing
+回 to return
+星 star
+期 period; week
+幫 to help
+跟 with; and; to follow
+醫 doctor; medicine
+加 to add
+十 ten
+薪 salary
+匯 to remit
+銀 silver
+行 bank; row
+看 to look; see
+資 money; resources
+週 week
+末 end
+比 to compare; than
+較 relatively
+款 money; payment
+寄 to send; mail
+續 to continue
+方 side; square
+名 name
+字 character; word
+什 (in "what")
+護 to protect
+照 photo; to shine
+和 and; with
+居 to live; reside
+留 to stay; keep
+證 certificate; card
+把 (moves object before verb)
+美 beautiful; America
+成 to become
+幣 currency; coin
+萬 ten thousand
+塊 piece; dollar
+場 field; place
+也 also
+鈔 banknote
+率 rate
+樣 kind; appearance
+元 dollar; yuan
+二 two
+變 to change
+等 to wait; etc.
+再 again; then
+插 to insert
+入 to enter
+片 slice; piece
+輸 to enter; lose
+密 secret; dense
+碼 code; number
+領 to receive; withdraw
+選 to choose
+擇 to choose
+額 amount; forehead
+取 to take
+印 to print
+細 thin; detailed
+表 form; table
+錯 wrong
+被 (passive marker)
+鎖 lock; to lock
+跨 to cross
+開 to open; drive
+戶 household; account
+張 (measure: flat things)
+格 grid; form
+簽 to sign
+存 to save; deposit
+摺 to fold
+提 to lift; withdraw
+申 to apply
+網 net; internet
+餘 remaining
+轉 to turn; transfer
+朋 friend
+友 friend
+喂 hey; hello (phone)
+只 only
+快 fast
+他 he; him
+飽 full (after eating)
+狗 dog
+更 even more
+胖 fat
+斤 (unit of weight)
+歲 years old
+永 forever
+遠 far
+句 sentence
+包 bag; bun; to wrap
+哭 to cry
+帥 handsome
+睡 to sleep
+覺 sleep; to feel
+送 to give; deliver
+零 zero
+漂 pretty; to float
+肚 belly
+同 same; together
+意 meaning; idea
+食 food
+省 to save; thrifty
+嘴 mouth
+巴 (noun suffix)
+無 without; no
+聊 to chat
+救 to save; rescue
+命 life
+減 to reduce
+肥 fat
+所 place; so
+當 to serve as; when
+臭 smelly
+豆 bean
+腐 rotten; tofu
+珍 precious
+珠 pearl
+奶 milk
+茶 tea
+飲 to drink
+料 material
+餐 meal
+沙 sand
+拉 to pull
+炸 to deep-fry
+雞 chicken
+思 to think
+找 to look for
+店 shop
+靜 quiet
+司 to manage
+得 (links verb to result)
+賽 race; match
+累 tired
+圖 picture; map
+分 minute; to divide
+鐘 clock
+因 because
+為 for; because
+雨 rain
+落 to fall
+湯 soup
+貓 cat
+排 row; to line up
+隊 team; line
+蟑 (in "cockroach")
+螂 (in "cockroach")
+住 to live
+免 free of; exempt
+唱 to sing
+歌 song
+始 to begin
+跑 to run
+室 room
+呼 to breathe out
+像 like; to resemble
+雷 thunder
+隔 to separate
+壁 wall
+曬 to dry in the sun
+難 difficult
+話 words; speech
+士 person; scholar
+騙 to cheat; lie
+早 early; morning
+現 now; to appear
+暖 warm
+爐 stove; heater
+苦 bitter
+答 to answer
+案 case; plan
+身 body
+體 body
+鬧 noisy; alarm
+響 to ring; loud
+夢 dream
+飛 to fly
+最 most
+準 accurate; on time
+員 member; staff
+咖 (in "coffee")
+啡 (in "coffee")
+熟 familiar; ripe
+醜 ugly
+剛 just now
+演 to perform
+溜 to slide
+冰 ice
+指 finger; to point
+感 to feel
+寵 to pamper
+物 thing
+摸 to touch
+它 it
+已 already
+經 to pass through
+偷 to steal; secretly
+門 door
+又 again
+能 can; able
+拍 to pat; slap
+勢 gesture; power
+管 to manage
+姐 older sister; Miss
+眼 eye
+睛 eye
+厲 strict; fierce
+害 harm
+歪 crooked
+醉 drunk
+差 to differ; lack
+臉 face
+床 bed
+讓 to let
+阿 (prefix for family terms)
+嬤 grandma
+日 day; sun
+真 real; really
+咳 to cough
+嗽 cough
+短 short
+理 reason; logic
+由 from; cause
+媽 mom
+羞 shy
+敢 to dare
+待 to stay
+愛 love; to love
+笑 to laugh; smile
+花 flower; to spend
+掉 to drop; away
+自 self
+己 self
+九 nine
+泡 bubble; to soak
+切 all; to cut
+樂 happy
+寂 lonely
+寞 lonely
+游 to swim
+泳 swimming
+寫 to write
+旅 to travel
+弟 younger brother
+新 new
+學 to learn; study
+突 sudden
+然 so; like that
+怕 to fear
+神 god; magical
+奇 strange
+屜 drawer
+速 speed
+魔 magic; demon
+術 art; skill
+善 kind; good
+跳 to jump
+舞 dance
+臟 internal organ
+吊 to hang
+胃 stomach
+定 sure; fixed
+詢 to inquire
+悔 to regret
+杯 cup; glass
+職 job; duty
+業 business; trade
+貨 goods
+拿 to take; hold
+牌 sign; plate
+白 white
+髮 hair
+複 complex; again
+雜 mixed
+禮 gift; ceremony
+整 whole
+偉 great
+直 straight; keep on
+越 more and more; cross
