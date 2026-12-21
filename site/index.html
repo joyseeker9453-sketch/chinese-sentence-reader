@@ -249,7 +249,7 @@ header .wrap{padding-top:56px}
       <div class="intgrid" id="intTiles"></div>
       <div class="trow"><button class="btn" id="intGo" style="flex:1" data-t="intGo">Continue</button><button class="ghost" id="intSkip" data-t="intSkip">Skip — surprise me</button></div>
     </div>
-    <div id="myTopics" class="mytop hide"><span id="myTopicsTxt"></span><button class="ghost sm2" id="intEdit" data-t="intEdit">Edit</button><button class="ghost sm2" id="intClear" data-t="intClear">Clear my interests</button></div>
+    <div id="myTopics" class="mytop hide"><span id="myTopicsTxt"></span><button class="ghost sm2" id="pyTog" aria-pressed="true"></button><button class="ghost sm2" id="intEdit" data-t="intEdit">Edit</button><button class="ghost sm2" id="intClear" data-t="intClear">Clear my interests</button></div>
     <div id="deckBox">
       <div class="deck" id="deck"></div>
       <div class="acts">
@@ -630,7 +630,7 @@ const I18N = {
   shCopied:'Copied. Paste it anywhere.', shSaved:'Image saved. Post it on Instagram from your photos.', shIg:'Instagram has no web share link — save the image, then post it from your photos.', shLink:'This sentence is too long for a picture, so only the link is shared.', tabTopics:'Topics', tabPdf:'PDF worksheets', backCards:'← Swipe cards',
   navSaved:n => `Saved (${n})`, levelLbl:'My level', lvQ:'What’s your level? You can change it any time.',
   bands:[['Starter','Levels 1–2'],['Elementary','Level 3'],['Intermediate','Level 4'],['Advanced','Level 5 and up']],
-  again:'Again', got:'Got it', like:'Like', save:'Save', tapReveal:'Read it, then tap to reveal',
+  again:'Again', got:'Got it', like:'Like', save:'Save', tapReveal:'Read it, then tap to reveal', tapMeaning:'Tap to see the meaning', pyOn:'Pinyin: on', pyOff:'Pinyin: off',
   swHelp:'Read it first, then tap the card to see pinyin and English. Swipe right if you understood, left to see it again. Tap 😂 for a joke on the same topic. Keyboard: ← again, → got it, space to flip.',
   stat:(n, g) => `This session: ${n} card${n === 1 ? '' : 's'} · ${g} understood`,
   savedTitle:'Saved sentences', savedEmpty:'Nothing saved yet. Tap Save on a card to keep it here.', savedExport:'Make a worksheet from saved', remove:'Remove',
@@ -714,7 +714,7 @@ const I18N = {
   shCopied:'Tersalin. Tempel di mana saja.', shSaved:'Gambar tersimpan. Unggah ke Instagram dari galeri foto.', shIg:'Instagram tidak punya tautan berbagi di web — simpan gambarnya, lalu unggah dari galeri foto.', shLink:'Kalimat ini terlalu panjang untuk gambar, jadi hanya tautannya yang dibagikan.', tabTopics:'Topik', tabPdf:'Lembar latihan PDF', backCards:'← Geser kartu',
   navSaved:n => `Tersimpan (${n})`, levelLbl:'Level saya', lvQ:'Level kamu apa? Bisa diubah kapan saja.',
   bands:[['Pemula','Level 1–2'],['Dasar','Level 3'],['Menengah','Level 4'],['Mahir','Level 5 ke atas']],
-  again:'Lagi', got:'Paham', like:'Suka', save:'Simpan', tapReveal:'Baca dulu, lalu ketuk untuk melihat',
+  again:'Lagi', got:'Paham', like:'Suka', save:'Simpan', tapReveal:'Baca dulu, lalu ketuk untuk melihat', tapMeaning:'Ketuk untuk melihat artinya', pyOn:'Pinyin: nyala', pyOff:'Pinyin: mati',
   swHelp:'Baca dulu, lalu ketuk kartu untuk melihat pinyin dan artinya. Geser ke kanan kalau paham, ke kiri untuk melihatnya lagi. Ketuk 😂 untuk lelucon dengan topik yang sama. Keyboard: ← lagi, → paham, spasi untuk membalik.',
   stat:(n, g) => `Sesi ini: ${n} kartu · ${g} dipahami`,
   savedTitle:'Kalimat tersimpan', savedEmpty:'Belum ada yang disimpan. Ketuk Simpan di kartu untuk menyimpannya di sini.', savedExport:'Buat lembar latihan dari yang disimpan', remove:'Hapus',
@@ -798,7 +798,7 @@ const I18N = {
   shCopied:'Đã sao chép. Dán vào bất cứ đâu.', shSaved:'Đã lưu ảnh. Đăng lên Instagram từ thư viện ảnh.', shIg:'Instagram không có liên kết chia sẻ trên web — hãy lưu ảnh rồi đăng từ thư viện ảnh.', shLink:'Câu này quá dài để làm ảnh, nên chỉ chia sẻ liên kết.', tabTopics:'Chủ đề', tabPdf:'Phiếu luyện tập PDF', backCards:'← Lướt thẻ',
   navSaved:n => `Đã lưu (${n})`, levelLbl:'Cấp độ của tôi', lvQ:'Trình độ của bạn thế nào? Bạn có thể đổi bất cứ lúc nào.',
   bands:[['Mới bắt đầu','Cấp 1–2'],['Sơ cấp','Cấp 3'],['Trung cấp','Cấp 4'],['Nâng cao','Cấp 5 trở lên']],
-  again:'Lại', got:'Đã hiểu', like:'Thích', save:'Lưu', tapReveal:'Đọc trước, rồi chạm để xem',
+  again:'Lại', got:'Đã hiểu', like:'Thích', save:'Lưu', tapReveal:'Đọc trước, rồi chạm để xem', tapMeaning:'Chạm để xem nghĩa', pyOn:'Pinyin: bật', pyOff:'Pinyin: tắt',
   swHelp:'Đọc trước, rồi chạm vào thẻ để xem pinyin và nghĩa. Lướt phải nếu đã hiểu, lướt trái để xem lại. Chạm 😂 để xem một câu đùa cùng chủ đề. Bàn phím: ← xem lại, → đã hiểu, phím cách để lật.',
   stat:(n, g) => `Lượt này: ${n} thẻ · hiểu ${g}`,
   savedTitle:'Câu đã lưu', savedEmpty:'Chưa lưu câu nào. Chạm Lưu trên thẻ để giữ câu đó ở đây.', savedExport:'Tạo phiếu luyện tập từ câu đã lưu', remove:'Xóa',
@@ -881,7 +881,7 @@ const I18N = {
   shCopied:'已複製，可以貼到任何地方。', shSaved:'圖片已存好，到 IG 從相簿發文。', shIg:'IG 沒有網頁分享連結，請先存圖片，再從相簿發文。', shLink:'這句太長放不進圖片，只分享網址。', tabTopics:'主題學習', tabPdf:'PDF 練習單', backCards:'← 回滑卡',
   navSaved:n => `收藏（${n}）`, levelLbl:'我的程度', lvQ:'你的程度是？之後隨時可以改。',
   bands:[['入門','第 1–2 級'],['初級','第 3 級'],['中級','第 4 級'],['進階','第 5 級以上']],
-  again:'再一次', got:'看懂了', like:'喜歡', save:'收藏', tapReveal:'先讀讀看，再點一下看答案',
+  again:'再一次', got:'看懂了', like:'喜歡', save:'收藏', tapReveal:'先讀讀看，再點一下看答案', tapMeaning:'點一下看意思', pyOn:'拼音：開', pyOff:'拼音：關',
   swHelp:'先自己讀，再點卡片看拼音和英文。看懂就往右滑，要再練就往左滑。按 😂 換一句同主題的笑話。鍵盤：← 再一次、→ 看懂了、空白鍵翻面。',
   stat:(n, g) => `這次：${n} 張 · 看懂 ${g} 張`,
   savedTitle:'收藏的句子', savedEmpty:'還沒有收藏。在卡片上按「收藏」就會出現在這裡。', savedExport:'把收藏做成練習頁', remove:'移除',
@@ -982,7 +982,7 @@ const BANDS = [[1, 2.5], [3, 3.5], [4, 4.5], [5, 9]];
 const INTS = {daily:['日常生活','食物'], factory:['工廠'], office:['辦公室'], money:['金融'], health:['醫療'], dating:['搭訕約會'], friends:['朋友問候'], family:['阿嬤語錄','跟小孩說話'], local:['抱怨','實用髒話'], motivation:['每日激勵']};
 const INT_ICONS = {"daily": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><path d=\"M14 48L50 16l36 32\" fill=\"#e4572e\" stroke=\"#1b1a19\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"22\" y=\"46\" width=\"56\" height=\"40\" fill=\"#fff3d6\" stroke=\"#1b1a19\" stroke-width=\"3\"/><rect x=\"42\" y=\"60\" width=\"16\" height=\"26\" fill=\"#b9775a\" stroke=\"#1b1a19\" stroke-width=\"3\"/></svg>", "factory": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><path d=\"M10 86V46l20 12V46l20 12V46l20 12V22h12v64z\" fill=\"#9fb8d6\" stroke=\"#1b1a19\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"18\" y=\"66\" width=\"10\" height=\"10\" fill=\"#fff59d\"/><rect x=\"38\" y=\"66\" width=\"10\" height=\"10\" fill=\"#fff59d\"/><rect x=\"58\" y=\"66\" width=\"10\" height=\"10\" fill=\"#fff59d\"/><path d=\"M76 16c4-6 10 0 14-6\" stroke=\"#999\" stroke-width=\"3\" fill=\"none\"/></svg>", "office": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><rect x=\"22\" y=\"26\" width=\"56\" height=\"38\" rx=\"4\" fill=\"#9cc3e6\" stroke=\"#1b1a19\" stroke-width=\"3\"/><path d=\"M12 72h76l-6 8H18z\" fill=\"#d8d2c8\" stroke=\"#1b1a19\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M32 38h24M32 48h36\" stroke=\"#fff\" stroke-width=\"4\" stroke-linecap=\"round\"/></svg>", "money": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><rect x=\"10\" y=\"28\" width=\"80\" height=\"44\" rx=\"6\" fill=\"#7bc67e\" stroke=\"#1b1a19\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"50\" r=\"12\" fill=\"#bfe6c0\" stroke=\"#1b1a19\" stroke-width=\"3\"/><text x=\"50\" y=\"56\" font-size=\"16\" text-anchor=\"middle\" font-family=\"Arial\" font-weight=\"700\" fill=\"#1b1a19\">$</text></svg>", "health": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><rect x=\"16\" y=\"16\" width=\"68\" height=\"68\" rx=\"14\" fill=\"#fff\" stroke=\"#1b1a19\" stroke-width=\"3\"/><path d=\"M50 30v40M30 50h40\" stroke=\"#e53935\" stroke-width=\"12\"/></svg>", "dating": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><path d=\"M50 84S14 62 14 36a18 18 0 0 1 36-6 18 18 0 0 1 36 6c0 26-36 48-36 48z\" fill=\"#e53935\" stroke=\"#1b1a19\" stroke-width=\"3\"/></svg>", "friends": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><path d=\"M14 22h72v44H44L26 82V66H14z\" fill=\"#fff\" stroke=\"#1b1a19\" stroke-width=\"3\" stroke-linejoin=\"round\"/><circle cx=\"34\" cy=\"44\" r=\"4\" fill=\"#1b1a19\"/><circle cx=\"50\" cy=\"44\" r=\"4\" fill=\"#1b1a19\"/><circle cx=\"66\" cy=\"44\" r=\"4\" fill=\"#1b1a19\"/></svg>", "family": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><circle cx=\"50\" cy=\"30\" r=\"14\" fill=\"#f3d9b1\" stroke=\"#1b1a19\" stroke-width=\"3\"/><path d=\"M22 88c0-20 12-32 28-32s28 12 28 32z\" fill=\"#6fa8dc\" stroke=\"#1b1a19\" stroke-width=\"3\"/></svg>", "local": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><circle cx=\"50\" cy=\"50\" r=\"34\" fill=\"#f5c542\" stroke=\"#1b1a19\" stroke-width=\"3\"/><circle cx=\"38\" cy=\"44\" r=\"4.5\" fill=\"#1b1a19\"/><circle cx=\"62\" cy=\"44\" r=\"4.5\" fill=\"#1b1a19\"/><path d=\"M37 64h26\" stroke=\"#1b1a19\" stroke-width=\"4\" stroke-linecap=\"round\"/></svg>", "motivation": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><circle cx=\"50\" cy=\"62\" r=\"20\" fill=\"#f5c542\" stroke=\"#1b1a19\" stroke-width=\"3\"/><path d=\"M50 22v12M22 62H10M90 62H78M28 40l-8-8M72 40l8-8\" stroke=\"#1b1a19\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M8 86h84\" stroke=\"#1b1a19\" stroke-width=\"4\" stroke-linecap=\"round\"/></svg>"};
 const catInt = c => Object.keys(INTS).find(k => INTS[k].includes(c));
-const st = {seen:{}, log:{}, tst:{beg:{n:0, c:0}, int:{n:0, c:0}}, vTab:'liked', interests:null, boost:{}, tMode:'beg', tTone:true, myLv:-1, liked:[], saved:[], known:{}, again:[], shown:0, qrOn:true, qrBase:'', pyRow:true, lang:'en', rate:'1', lsubs:{}, rand:[], wsLang:'', v:'std', cats:['日常生活'], subs:null, lvMin:'1', lvMax:'表外', sel:[], mode:'char',
+const st = {pyFront:true, seen:{}, log:{}, tst:{beg:{n:0, c:0}, int:{n:0, c:0}}, vTab:'liked', interests:null, boost:{}, tMode:'beg', tTone:true, myLv:-1, liked:[], saved:[], known:{}, again:[], shown:0, qrOn:true, qrBase:'', pyRow:true, lang:'en', rate:'1', lsubs:{}, rand:[], wsLang:'', v:'std', cats:['日常生活'], subs:null, lvMin:'1', lvMax:'表外', sel:[], mode:'char',
   grid:'tian', trace:'4', rows:'1', showSeq:true, showEn:true, traceRow:true, copies:'2',
   wsTitle:'Chinese Writing Practice', showTopic:true, topicText:'', showName:true};
 const KEY = 'hz-ws-state-v2';
@@ -1478,7 +1478,7 @@ function cardHTML(i, back){
   return `<div class="c3${back ? ' back' : ''}" data-ci="${i}">
     <div class="ctop"><span class="tag lv">${s.lv === '表外' ? esc(T('beyond')) : 'L' + esc(s.lv)}</span><span class="tag">${st.lang !== 'zh' ? esc(subName(s.s, s.se)) : `<span class="zh">${esc(s.s)}</span>`}</span></div>
     ${img}
-    <div class="cmain"><div class="cz zh">${esc(sayText(s))}</div><div class="hint">${esc(T('tapReveal'))}</div></div>
+    <div class="cmain">${st.pyFront ? `<div class="sent zh">${sentHTML(s)}</div>` : `<div class="cz zh">${esc(sayText(s))}</div>`}<div class="hint">${esc(T(st.pyFront ? 'tapMeaning' : 'tapReveal'))}</div></div>
     <div class="stamp l">${esc(T('stampL'))}</div><div class="stamp r">${esc(T('stampR'))}</div></div>`;
 }
 function reveal(card){
@@ -1505,6 +1505,7 @@ function renderDeck(){
   const isFun = s.v === 'fun'; $('aFun').setAttribute('aria-pressed', isFun); $('aFunE').textContent = isFun ? '🙂' : '😂'; $('aFunT').textContent = T(isFun ? 'seriousBtn' : 'funBtn');
   $('swStat').textContent = T('stat')(sess.n, sess.g);
   bindDrag($('deck').lastElementChild);
+  $('pyTog').setAttribute('aria-pressed', st.pyFront); $('pyTog').textContent = T(st.pyFront ? 'pyOn' : 'pyOff');
 }
 // 😂 on a card: swap it for a joke from the same topic (or back to a normal sentence)
 function swapFun(){
@@ -1551,7 +1552,7 @@ function renderSwipe(){
   $('myLv').innerHTML = bands.map(([n, d], k) => `<option value="${k}"${k === st.myLv ? ' selected' : ''}>${esc(n)} · ${esc(d)}</option>`).join('');
   const needLv = st.myLv < 0, needInt = !needLv && (st.interests === null || !!st.editing);
   $('lvPick').classList.toggle('hide', !needLv); $('intPick').classList.toggle('hide', !needInt);
-  $('deckBox').classList.toggle('hide', needLv || needInt); $('myLvBox').classList.toggle('hide', needLv || needInt); $('myTopics').classList.toggle('hide', needLv || needInt);
+  $('deckBox').classList.toggle('hide', needLv || needInt); $('myLvBox').classList.toggle('hide', needLv || needInt); $('pyTog').classList.toggle('hide', needLv || needInt); $('myTopics').classList.toggle('hide', needLv || needInt);
   if(needLv){ $('lvTiles').innerHTML = bands.map(([n, d], k) => `<button class="stile" data-band="${k}"><b>${esc(n)}</b><small>${esc(d)}</small></button>`).join(''); return; }
   if(needInt){ if(!st._draft) st._draft = [...(st.interests || [])]; renderInterests(); return; }
   renderMyTopics(); renderDeck();
@@ -1820,6 +1821,7 @@ $('intTiles').addEventListener('click', e => { const b = e.target.closest('[data
 const finishInts = list => { st.interests = list; st._draft = null; st.editing = false; sess.cur = -1; sess.recent = []; save(); snap(); renderSwipe(); };
 $('intGo').onclick = () => finishInts([...(st._draft || [])]);
 $('aFun').onclick = swapFun;
+$('pyTog').onclick = () => { st.pyFront = !st.pyFront; save(); snap(); renderDeck(); };
 $('intSkip').onclick = () => finishInts([]);
 $('intEdit').onclick = () => { st.editing = true; st._draft = [...(st.interests || [])]; renderSwipe(); };
 $('intClear').onclick = () => { st.interests = null; st.boost = {}; st._draft = []; st.editing = false; save(); snap(); renderSwipe(); };
