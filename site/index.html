@@ -524,6 +524,10 @@ input[type=text]{border:1.5px solid var(--line);background:var(--bg);border-radi
 #pages .ws-page{box-shadow:0 2px 10px rgba(0,0,0,.18)}
 footer{border-top:1px solid var(--line);padding:22px 0 40px;font-size:13px;color:var(--mute)}
 footer p{margin:4px 0;max-width:110ch}
+.credits summary{cursor:pointer;font-weight:700;list-style:none;display:inline-flex;align-items:center;gap:6px;padding:6px 0}
+.credits summary::-webkit-details-marker{display:none}
+.credits summary::before{content:'ⓘ';font-weight:400}
+.credits[open] summary{margin-bottom:6px}
 </style>
 <section id="pv" class="hide" aria-label="Preview">
   <div class="wrap">
@@ -534,8 +538,10 @@ footer p{margin:4px 0;max-width:110ch}
 </div>
 <footer>
   <div class="wrap">
+    <details class="credits"><summary data-t="credits">Sources &amp; credits</summary>
     <p data-t="foot1">Levels: TBCL (Taiwan Benchmarks for the Chinese Language) vocabulary list, 2026 revision, and character list, National Academy for Educational Research. Part-of-speech tags and English meanings were written for this tool. Words not in the TBCL list take the level of their hardest character; "Beyond list" marks characters outside the TBCL character list.</p>
     <p><span data-t="foot2">Font TW-Kai and stroke data: CNS11643 full character database, National Development Council, released under the Open Government Data License v1.0,</span> <a href="https://data.gov.tw/license">data.gov.tw/license</a>. <span data-t="foot3">PDF Latin font: Source Sans 3 (Adobe, SIL Open Font License 1.1).</span></p>
+    </details>
   </div>
 </footer>
 
@@ -603,7 +609,7 @@ const POSR = {V:0, N:1, A:2};
 const POSNAME = p => T('pos')[p] || p;
 const SEQ = {1:'一',2:'丨',3:'丿',4:'丶',5:'乛'};
 const I18N = {
- en:{vStd:'Standard', vFun:'Super fun', topic:'Topic', subtopic:'Subtopic', level:'Level', selAll:'Select all shown', selNone:'Clear selection',
+ en:{credits:'Sources & credits', vStd:'Standard', vFun:'Super fun', topic:'Topic', subtopic:'Subtopic', level:'Level', selAll:'Select all shown', selNone:'Clear selection',
   expTitle:'Export worksheets', mode:'Mode', mChar:'Character practice', mCharD:'Each character once, model in the first cell',
   mSent:'Sentence copying', mSentD:'Sentence on top, pinyin under each character', grid:'Grid', gTian:'Tian grid 田字格 (cross)',
   gMi:'Mi grid 米字格 (cross + diagonals)', gPlain:'Plain squares', trace:'Tracing cells', rows:'Rows per character', row1:'1 row', row2:'2 rows',
@@ -687,7 +693,7 @@ const I18N = {
   cats:{'日常生活':'Daily life','工廠':'Factory','金融':'Finance','醫療':'Health & medical','搭訕約會':'Flirting & dating','朋友問候':'Friends','阿嬤語錄':'Things Grandma says','跟小孩說話':'Talking to kids','抱怨':'Complaining','實用髒話':'Swear words', '每日激勵':'Daily motivation', '食物':'Food', '辦公室':'Office work'},
   lvWord:'Level', wsStrokes:n => `${n} strokes`, wsName:'Name', wsDate:'Date', wsBeyond:'Beyond TBCL', wsTitleDef:'Chinese Writing Practice', langName:'English',
   h_wsLang:'English is always printed. If you add a second language, it prints on the line directly above the English line, for sentences and for character meanings. The English line stays where it is.'},
- id:{vStd:'Standar', vFun:'Super lucu', topic:'Topik', subtopic:'Subtopik', level:'Level', selAll:'Pilih semua yang tampil', selNone:'Hapus pilihan',
+ id:{credits:'Sumber & kredit', vStd:'Standar', vFun:'Super lucu', topic:'Topik', subtopic:'Subtopik', level:'Level', selAll:'Pilih semua yang tampil', selNone:'Hapus pilihan',
   expTitle:'Ekspor lembar latihan', mode:'Mode', mChar:'Latihan karakter', mCharD:'Setiap karakter sekali, contoh di kotak pertama',
   mSent:'Menyalin kalimat', mSentD:'Kalimat di atas, pinyin di bawah setiap karakter', grid:'Kotak', gTian:'Kotak Tian 田字格 (silang)',
   gMi:'Kotak Mi 米字格 (silang + diagonal)', gPlain:'Kotak polos', trace:'Kotak untuk menjiplak', rows:'Baris per karakter', row1:'1 baris', row2:'2 baris',
@@ -771,7 +777,7 @@ const I18N = {
   h_wsLang:'Bahasa Inggris selalu dicetak. Kalau kamu menambah bahasa kedua, bahasa itu dicetak tepat di atas baris bahasa Inggris, untuk kalimat maupun arti karakter. Baris bahasa Inggris tetap di tempatnya.',
   cats:{'日常生活':'Kehidupan sehari-hari','工廠':'Pabrik','金融':'Keuangan','醫療':'Kesehatan & medis','搭訕約會':'Rayuan & kencan','朋友問候':'Teman','阿嬤語錄':'Kata-kata nenek','跟小孩說話':'Bicara dengan anak','抱怨':'Mengeluh','實用髒話':'Kata kasar', '每日激勵':'Motivasi harian', '食物':'Makanan', '辦公室':'Kerja kantoran'},
   lvWord:'Level', wsStrokes:n => `${n} goresan`, wsName:'Nama', wsDate:'Tanggal', wsBeyond:'Di luar TBCL', wsTitleDef:'Latihan Menulis Mandarin', langName:'Bahasa Indonesia'},
- vi:{vStd:'Tiêu chuẩn', vFun:'Siêu vui', topic:'Chủ đề', subtopic:'Chủ đề con', level:'Cấp độ', selAll:'Chọn tất cả đang hiển thị', selNone:'Bỏ chọn',
+ vi:{credits:'Nguồn & ghi công', vStd:'Tiêu chuẩn', vFun:'Siêu vui', topic:'Chủ đề', subtopic:'Chủ đề con', level:'Cấp độ', selAll:'Chọn tất cả đang hiển thị', selNone:'Bỏ chọn',
   expTitle:'Xuất phiếu luyện tập', mode:'Chế độ', mChar:'Luyện chữ', mCharD:'Mỗi chữ một lần, chữ mẫu ở ô đầu tiên',
   mSent:'Chép câu', mSentD:'Câu ở trên, pinyin dưới mỗi chữ', grid:'Ô kẻ', gTian:'Ô điền 田字格 (chữ thập)',
   gMi:'Ô mễ 米字格 (chữ thập + đường chéo)', gPlain:'Ô trơn', trace:'Ô tô chữ', rows:'Số hàng mỗi chữ', row1:'1 hàng', row2:'2 hàng',
@@ -855,7 +861,7 @@ const I18N = {
   h_wsLang:'Tiếng Anh luôn được in. Nếu thêm ngôn ngữ thứ hai, ngôn ngữ đó được in ngay trên dòng tiếng Anh, cho cả câu và nghĩa của chữ. Dòng tiếng Anh vẫn giữ nguyên vị trí.',
   cats:{'日常生活':'Cuộc sống hằng ngày','工廠':'Nhà máy','金融':'Tài chính','醫療':'Sức khỏe & y tế','搭訕約會':'Tán tỉnh & hẹn hò','朋友問候':'Bạn bè','阿嬤語錄':'Những câu bà hay nói','跟小孩說話':'Nói chuyện với trẻ','抱怨':'Than phiền','實用髒話':'Câu chửi thề', '每日激勵':'Động lực mỗi ngày', '食物':'Ẩm thực', '辦公室':'Công việc văn phòng'},
   lvWord:'Cấp', wsStrokes:n => `${n} nét`, wsName:'Họ tên', wsDate:'Ngày', wsBeyond:'Ngoài TBCL', wsTitleDef:'Luyện Viết Chữ Hán', langName:'Tiếng Việt'},
- zh:{vStd:'一般版', vFun:'爆笑版', topic:'主題', subtopic:'子題', level:'等級', selAll:'全選目前列表', selNone:'清除勾選',
+ zh:{credits:'資料來源與授權', vStd:'一般版', vFun:'爆笑版', topic:'主題', subtopic:'子題', level:'等級', selAll:'全選目前列表', selNone:'清除勾選',
   expTitle:'匯出練習頁', mode:'模式', mChar:'單字練習', mCharD:'每個字一次，不重複；範字在最左格',
   mSent:'抄寫句子', mSentD:'句子在上，拼音在每個字下面', grid:'格子', gTian:'田字格', gMi:'米字格', gPlain:'方格',
   trace:'描紅格數', rows:'每字行數', row1:'1 行', row2:'2 行', showSeq:'顯示筆畫數與筆順', showEn:'顯示英文翻譯', traceRow:'第一遍描紅',
