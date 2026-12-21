@@ -83,6 +83,7 @@ header .wrap:first-child{padding-bottom:12px}
 .act svg{width:26px;height:26px}
 .act.no{color:#d9480f;border-color:#d9480f}.act.yes{color:#0f8a5f;border-color:#0f8a5f}
 .act.sm{color:var(--mute)}
+.act .emo{font-size:22px;line-height:24px;height:24px}
 .act.sm[aria-pressed=true]{color:var(--acc);border-color:var(--acc);background:var(--accSoft)}
 .seg2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:6px 0 10px}
 .seg2 button{border:2px solid var(--line);background:var(--card);border-radius:14px;padding:12px;text-align:left;min-height:56px}
@@ -246,7 +247,6 @@ header .wrap{padding-top:56px}
     <div id="intPick" class="hide">
       <p class="pickh" data-t="intQ">What do you want to use Chinese for? Pick up to 3.</p>
       <div class="intgrid" id="intTiles"></div>
-      <label class="funsw"><input type="checkbox" id="funSw"><span class="knob" aria-hidden="true"></span><span><b data-t="funT">Make it funny</b><small data-t="funD">Every sentence becomes a joke</small></span></label>
       <div class="trow"><button class="btn" id="intGo" style="flex:1" data-t="intGo">Continue</button><button class="ghost" id="intSkip" data-t="intSkip">Skip — surprise me</button></div>
     </div>
     <div id="myTopics" class="mytop hide"><span id="myTopicsTxt"></span><button class="ghost sm2" id="intEdit" data-t="intEdit">Edit</button><button class="ghost sm2" id="intClear" data-t="intClear">Clear my interests</button></div>
@@ -257,6 +257,7 @@ header .wrap{padding-top:56px}
         <button class="act sm" id="aLike" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z" fill="currentColor"/></svg><span data-t="like">Like</span></button>
         <button class="act sm" id="aSave" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z" fill="currentColor"/></svg><span data-t="save">Save</span></button>
         <button class="act sm" id="aShare"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 13v7h14v-7" stroke="currentColor" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-t="share">Share</span></button>
+        <button class="act sm fun" id="aFun" aria-pressed="false"><span class="emo" aria-hidden="true" id="aFunE">😂</span><span id="aFunT" data-t="funBtn">Make it funny</span></button>
         <button class="act yes" id="aYes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-t="got">Got it</span></button>
       </div>
       <p class="swstat" id="swStat"></p>
@@ -609,7 +610,7 @@ const I18N = {
   nSent:n => n === 1 ? '1 sentence' : n + ' sentences', target:'Target word', select:'Select',
   pos:{V:'verb', N:'noun', A:'adjective', '其他':'other', PN:'proper noun'},
   intQ:'What do you want to use Chinese for? Pick up to 3.', intGo:'Continue', intSkip:'Skip — surprise me', intEdit:'Edit', intClear:'Clear my interests',
-  funT:'Make it funny', funD:'Every sentence becomes a joke', yourTopics:'Your topics:', allTopics:'All topics',
+  funT:'Make it funny', funD:'Every sentence becomes a joke', funBtn:'Make it funny', seriousBtn:'Serious one', yourTopics:'Your topics:', allTopics:'All topics',
   intNames:{daily:['Daily life','生活'], factory:['Work in a factory','工廠'], office:['Work in an office','辦公室'], money:['Money & banking','金融'], health:['Health & doctors','醫療'], dating:['Dating & flirting','約會'], friends:['Making friends','朋友'], family:['Family','家人'], local:['Talk like a local','道地說法'], motivation:['Daily motivation','激勵']},
   tabProg:'Progress', vaultTitle:'Saved sentences', vaultExport:'Make a worksheet from this list', vLikedD:'Sentences you loved', vSavedD:'Sentences to practise',
   vLikedN:n => `Liked (${n})`, vSavedN:n => `Saved (${n})`, likedEmpty:'Nothing liked yet. Tap the heart on a card to keep it here.',
@@ -630,7 +631,7 @@ const I18N = {
   navSaved:n => `Saved (${n})`, levelLbl:'My level', lvQ:'What’s your level? You can change it any time.',
   bands:[['Starter','Levels 1–2'],['Elementary','Level 3'],['Intermediate','Level 4'],['Advanced','Level 5 and up']],
   again:'Again', got:'Got it', like:'Like', save:'Save', tapReveal:'Read it, then tap to reveal',
-  swHelp:'Read it first, then tap the card to see pinyin and English. Swipe right if you understood, left to see it again. Keyboard: ← again, → got it, space to flip.',
+  swHelp:'Read it first, then tap the card to see pinyin and English. Swipe right if you understood, left to see it again. Tap 😂 for a joke on the same topic. Keyboard: ← again, → got it, space to flip.',
   stat:(n, g) => `This session: ${n} card${n === 1 ? '' : 's'} · ${g} understood`,
   savedTitle:'Saved sentences', savedEmpty:'Nothing saved yet. Tap Save on a card to keep it here.', savedExport:'Make a worksheet from saved', remove:'Remove',
   stampL:'AGAIN', stampR:'GOT IT',
@@ -693,7 +694,7 @@ const I18N = {
   nSent:n => n + ' kalimat', target:'Kata target', select:'Pilih',
   pos:{V:'kata kerja', N:'kata benda', A:'kata sifat', '其他':'lainnya', PN:'nama diri'},
   intQ:'Mau pakai bahasa Mandarin untuk apa? Pilih maksimal 3.', intGo:'Lanjut', intSkip:'Lewati — kasih kejutan', intEdit:'Ubah', intClear:'Hapus minat saya',
-  funT:'Bikin lucu', funD:'Setiap kalimat jadi lelucon', yourTopics:'Topik kamu:', allTopics:'Semua topik',
+  funT:'Bikin lucu', funD:'Setiap kalimat jadi lelucon', funBtn:'Bikin lucu', seriousBtn:'Versi serius', yourTopics:'Topik kamu:', allTopics:'Semua topik',
   intNames:{daily:['Kehidupan sehari-hari','生活'], factory:['Kerja di pabrik','工廠'], office:['Kerja di kantor','辦公室'], money:['Uang & bank','金融'], health:['Kesehatan & dokter','醫療'], dating:['Kencan & rayuan','約會'], friends:['Berteman','朋友'], family:['Keluarga','家人'], local:['Bicara seperti orang lokal','道地說法'], motivation:['Motivasi harian','激勵']},
   tabProg:'Kemajuan', vaultTitle:'Kalimat tersimpan', vaultExport:'Buat lembar latihan dari daftar ini', vLikedD:'Kalimat yang kamu suka', vSavedD:'Kalimat untuk dilatih',
   vLikedN:n => `Disukai (${n})`, vSavedN:n => `Disimpan (${n})`, likedEmpty:'Belum ada yang disukai. Ketuk ikon hati di kartu untuk menyimpannya di sini.',
@@ -714,7 +715,7 @@ const I18N = {
   navSaved:n => `Tersimpan (${n})`, levelLbl:'Level saya', lvQ:'Level kamu apa? Bisa diubah kapan saja.',
   bands:[['Pemula','Level 1–2'],['Dasar','Level 3'],['Menengah','Level 4'],['Mahir','Level 5 ke atas']],
   again:'Lagi', got:'Paham', like:'Suka', save:'Simpan', tapReveal:'Baca dulu, lalu ketuk untuk melihat',
-  swHelp:'Baca dulu, lalu ketuk kartu untuk melihat pinyin dan artinya. Geser ke kanan kalau paham, ke kiri untuk melihatnya lagi. Keyboard: ← lagi, → paham, spasi untuk membalik.',
+  swHelp:'Baca dulu, lalu ketuk kartu untuk melihat pinyin dan artinya. Geser ke kanan kalau paham, ke kiri untuk melihatnya lagi. Ketuk 😂 untuk lelucon dengan topik yang sama. Keyboard: ← lagi, → paham, spasi untuk membalik.',
   stat:(n, g) => `Sesi ini: ${n} kartu · ${g} dipahami`,
   savedTitle:'Kalimat tersimpan', savedEmpty:'Belum ada yang disimpan. Ketuk Simpan di kartu untuk menyimpannya di sini.', savedExport:'Buat lembar latihan dari yang disimpan', remove:'Hapus',
   stampL:'LAGI', stampR:'PAHAM',
@@ -777,7 +778,7 @@ const I18N = {
   nSent:n => n + ' câu', target:'Từ trọng tâm', select:'Chọn',
   pos:{V:'động từ', N:'danh từ', A:'tính từ', '其他':'khác', PN:'danh từ riêng'},
   intQ:'Bạn muốn dùng tiếng Trung để làm gì? Chọn tối đa 3.', intGo:'Tiếp tục', intSkip:'Bỏ qua — cho tôi bất ngờ', intEdit:'Sửa', intClear:'Xóa sở thích của tôi',
-  funT:'Làm cho vui', funD:'Câu nào cũng thành chuyện cười', yourTopics:'Chủ đề của bạn:', allTopics:'Tất cả chủ đề',
+  funT:'Làm cho vui', funD:'Câu nào cũng thành chuyện cười', funBtn:'Làm cho vui', seriousBtn:'Câu nghiêm túc', yourTopics:'Chủ đề của bạn:', allTopics:'Tất cả chủ đề',
   intNames:{daily:['Cuộc sống hằng ngày','生活'], factory:['Làm việc ở nhà máy','工廠'], office:['Làm việc văn phòng','辦公室'], money:['Tiền & ngân hàng','金融'], health:['Sức khỏe & bác sĩ','醫療'], dating:['Hẹn hò & tán tỉnh','約會'], friends:['Kết bạn','朋友'], family:['Gia đình','家人'], local:['Nói như người bản xứ','道地說法'], motivation:['Động lực mỗi ngày','激勵']},
   tabProg:'Tiến độ', vaultTitle:'Câu đã lưu', vaultExport:'Tạo phiếu luyện tập từ danh sách này', vLikedD:'Những câu bạn thích', vSavedD:'Những câu cần luyện',
   vLikedN:n => `Đã thích (${n})`, vSavedN:n => `Đã lưu (${n})`, likedEmpty:'Chưa thích câu nào. Chạm vào trái tim trên thẻ để giữ câu đó ở đây.',
@@ -798,7 +799,7 @@ const I18N = {
   navSaved:n => `Đã lưu (${n})`, levelLbl:'Cấp độ của tôi', lvQ:'Trình độ của bạn thế nào? Bạn có thể đổi bất cứ lúc nào.',
   bands:[['Mới bắt đầu','Cấp 1–2'],['Sơ cấp','Cấp 3'],['Trung cấp','Cấp 4'],['Nâng cao','Cấp 5 trở lên']],
   again:'Lại', got:'Đã hiểu', like:'Thích', save:'Lưu', tapReveal:'Đọc trước, rồi chạm để xem',
-  swHelp:'Đọc trước, rồi chạm vào thẻ để xem pinyin và nghĩa. Lướt phải nếu đã hiểu, lướt trái để xem lại. Bàn phím: ← xem lại, → đã hiểu, phím cách để lật.',
+  swHelp:'Đọc trước, rồi chạm vào thẻ để xem pinyin và nghĩa. Lướt phải nếu đã hiểu, lướt trái để xem lại. Chạm 😂 để xem một câu đùa cùng chủ đề. Bàn phím: ← xem lại, → đã hiểu, phím cách để lật.',
   stat:(n, g) => `Lượt này: ${n} thẻ · hiểu ${g}`,
   savedTitle:'Câu đã lưu', savedEmpty:'Chưa lưu câu nào. Chạm Lưu trên thẻ để giữ câu đó ở đây.', savedExport:'Tạo phiếu luyện tập từ câu đã lưu', remove:'Xóa',
   stampL:'XEM LẠI', stampR:'ĐÃ HIỂU',
@@ -860,7 +861,7 @@ const I18N = {
   nSent:n => n + ' 句', target:'目標詞', select:'選取',
   pos:{V:'動詞', N:'名詞', A:'形容詞', '其他':'其他', PN:'專有名詞'},
   intQ:'你想用中文做什麼？最多選 3 個。', intGo:'開始', intSkip:'略過，隨便來', intEdit:'修改', intClear:'清空我的興趣',
-  funT:'搞笑模式', funD:'每一句都變成笑話', yourTopics:'你的主題：', allTopics:'全部主題',
+  funT:'搞笑模式', funD:'每一句都變成笑話', funBtn:'來句好笑的', seriousBtn:'正經一點', yourTopics:'你的主題：', allTopics:'全部主題',
   intNames:{daily:['生活','Daily life'], factory:['工廠','Work in a factory'], office:['辦公室','Office work'], money:['金融','Money & banking'], health:['醫療','Health & doctors'], dating:['搭訕約會','Dating & flirting'], friends:['交朋友','Making friends'], family:['家人','Family'], local:['道地說法','Talk like a local'], motivation:['激勵','Daily motivation']},
   tabProg:'學習紀錄', vaultTitle:'收藏的句子', vaultExport:'把這個清單做成練習頁', vLikedD:'你喜歡的句子', vSavedD:'要練習的句子',
   vLikedN:n => `喜歡（${n}）`, vSavedN:n => `收藏（${n}）`, likedEmpty:'還沒有喜歡的句子。在卡片上按愛心就會出現在這裡。',
@@ -881,7 +882,7 @@ const I18N = {
   navSaved:n => `收藏（${n}）`, levelLbl:'我的程度', lvQ:'你的程度是？之後隨時可以改。',
   bands:[['入門','第 1–2 級'],['初級','第 3 級'],['中級','第 4 級'],['進階','第 5 級以上']],
   again:'再一次', got:'看懂了', like:'喜歡', save:'收藏', tapReveal:'先讀讀看，再點一下看答案',
-  swHelp:'先自己讀，再點卡片看拼音和英文。看懂就往右滑，要再練就往左滑。鍵盤：← 再一次、→ 看懂了、空白鍵翻面。',
+  swHelp:'先自己讀，再點卡片看拼音和英文。看懂就往右滑，要再練就往左滑。按 😂 換一句同主題的笑話。鍵盤：← 再一次、→ 看懂了、空白鍵翻面。',
   stat:(n, g) => `這次：${n} 張 · 看懂 ${g} 張`,
   savedTitle:'收藏的句子', savedEmpty:'還沒有收藏。在卡片上按「收藏」就會出現在這裡。', savedExport:'把收藏做成練習頁', remove:'移除',
   stampL:'再一次', stampR:'看懂了',
@@ -1491,19 +1492,31 @@ function renderInterests(){
   const names = T('intNames'), sel = st._draft || [];
   $('intTiles').innerHTML = Object.keys(INTS).map(k => { const on = sel.includes(k); return `<button class="itile" data-int="${k}" aria-pressed="${on}"${!on && sel.length >= 3 ? ' disabled' : ''}>${INT_ICONS[k]}<b>${esc(names[k][0])}</b><span class="${st.lang !== 'zh' ? 'zh' : ''}">${esc(names[k][1])}</span></button>`; }).join('');
   $('intGo').disabled = !sel.length;
-  $('funSw').checked = st.v === 'fun';
 }
 function renderMyTopics(){
   const names = T('intNames'), mine = st.interests || [];
   $('myTopicsTxt').textContent = `${T('yourTopics')} ${mine.length ? mine.map(k => names[k][0]).join(' · ') : T('allTopics')}`;
 }
 function renderDeck(){
-  if(sess.cur < 0 || !D.S[sess.cur] || D.S[sess.cur].v !== st.v){ sess.cur = pickCard([]); sess.next = pickCard([sess.cur]); }
+  if(sess.cur < 0 || !D.S[sess.cur]){ sess.cur = pickCard([]); sess.next = pickCard([sess.cur]); }
   $('deck').innerHTML = cardHTML(sess.next, true) + cardHTML(sess.cur, false);
   const s = D.S[sess.cur];
   $('aLike').setAttribute('aria-pressed', st.liked.includes(s.id)); $('aSave').setAttribute('aria-pressed', st.saved.includes(s.id));
+  const isFun = s.v === 'fun'; $('aFun').setAttribute('aria-pressed', isFun); $('aFunE').textContent = isFun ? '🙂' : '😂'; $('aFunT').textContent = T(isFun ? 'seriousBtn' : 'funBtn');
   $('swStat').textContent = T('stat')(sess.n, sess.g);
   bindDrag($('deck').lastElementChild);
+}
+// 😂 on a card: swap it for a joke from the same topic (or back to a normal sentence)
+function swapFun(){
+  const card = $('deck').lastElementChild; if(!card || card.classList.contains('fly')) return;
+  const s = D.S[sess.cur], want = s.v === 'fun' ? 'std' : 'fun', cur = Math.max(0, st.myLv);
+  const ok = i => D.S[i].v === want && i !== sess.next && !sess.recent.includes(i);
+  let pool = D.S.map((x, i) => i).filter(i => ok(i) && D.S[i].c === s.c);
+  if(!pool.length) pool = D.S.map((x, i) => i).filter(ok);
+  const near = pool.filter(i => bandOf(D.S[i].n) <= cur + 1), from = near.length ? near : pool;
+  const fresh = from.filter(i => !st.seen[D.S[i].id]), f = fresh.length ? fresh : from;
+  if(!f.length) return;
+  stopAll(); sess.cur = f[Math.floor(Math.random() * f.length)]; renderDeck();
 }
 function decide(dir){
   const card = $('deck').lastElementChild; if(!card || card.classList.contains('fly')) return;
@@ -1804,9 +1817,9 @@ const _save0 = save;
 $('aShare').onclick = () => openShare(sess.cur);
 $('intTiles').addEventListener('click', e => { const b = e.target.closest('[data-int]'); if(!b) return; const k = b.dataset.int, d = st._draft || [];
   st._draft = d.includes(k) ? d.filter(x => x !== k) : d.length < 3 ? [...d, k] : d; renderInterests(); });
-$('funSw').onchange = e => { const v = e.target.checked ? 'fun' : 'std'; if(st.v !== v){ st.v = v; st.subs = null; st.sel = []; sess.cur = -1; renderFilters(); } save(); snap(); };
 const finishInts = list => { st.interests = list; st._draft = null; st.editing = false; sess.cur = -1; sess.recent = []; save(); snap(); renderSwipe(); };
 $('intGo').onclick = () => finishInts([...(st._draft || [])]);
+$('aFun').onclick = swapFun;
 $('intSkip').onclick = () => finishInts([]);
 $('intEdit').onclick = () => { st.editing = true; st._draft = [...(st.interests || [])]; renderSwipe(); };
 $('intClear').onclick = () => { st.interests = null; st.boost = {}; st._draft = []; st.editing = false; save(); snap(); renderSwipe(); };
