@@ -61,16 +61,23 @@ header .wrap:first-child{padding-bottom:12px}
 #learn .card{grid-template-columns:minmax(0,1fr);cursor:default}
 #learn .en,#learn .meta{grid-column:1}
 .swp{max-width:720px;padding-bottom:70px}
-.deck{position:relative;height:min(56vh,500px);margin:10px auto 0;max-width:440px;touch-action:pan-y}
+.deckrow{display:flex;align-items:center;justify-content:center;gap:22px;margin-top:10px;position:relative}
+.deck{position:relative;min-height:300px;margin:0;flex:1 1 440px;max-width:440px;touch-action:pan-y}
+.deck .c3:last-child{position:relative;inset:auto}
+.side{flex:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;width:84px;height:84px;border-radius:50%;border:3px solid currentColor;background:var(--card);font-size:12px;font-weight:800;cursor:pointer;transition:transform .12s,background .12s}
+.side svg{width:34px;height:34px}
+.side.no{color:#d9480f}.side.yes{color:#0f8a5f}
+.side.no:hover{background:#fdece4;transform:translateX(-3px)}.side.yes:hover{background:#e3f4ec;transform:translateX(3px)}
+@media(max-width:600px){.deckrow{gap:0}.side{position:absolute;top:50%;z-index:5;width:54px;height:54px;margin-top:-27px;box-shadow:0 2px 10px rgba(0,0,0,.15)}.side span{display:none}.side svg{width:28px;height:28px}.side.no{left:-6px}.side.yes{right:-6px}}
 .c3{position:absolute;inset:0;background:var(--card);border:2px solid var(--ink);border-radius:24px;padding:18px 20px;display:flex;flex-direction:column;gap:12px;box-shadow:0 10px 30px rgba(0,0,0,.12);user-select:none;-webkit-user-select:none;cursor:grab;overflow:hidden;will-change:transform}
 .c3.back{transform:scale(.95) translateY(14px);opacity:.7;pointer-events:none}
 .c3.fly{transition:transform .35s ease-out,opacity .35s}
 .c3.snap{transition:transform .2s}
 .c3 .ctop{display:flex;gap:6px;flex-wrap:wrap;font-size:13px;color:var(--mute)}
 .c3 .cimg{flex:1 1 auto;min-height:0;border-radius:14px;overflow:hidden;background:var(--accSoft)}
-.c3 .cimg{flex:0 1 46%}
+.c3 .cimg{flex:none;aspect-ratio:2/1}
 .c3 .cimg img{width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}
-.c3 .cmain{flex:1 1 auto;display:flex;flex-direction:column;justify-content:center;gap:10px}
+.c3 .cmain{flex:1 1 auto;display:flex;flex-direction:column;justify-content:center;gap:10px;min-height:150px;padding-bottom:6px}
 .c3 .cz{font-size:clamp(30px,8vw,42px);line-height:1.5;text-align:center}
 .c3 .sent{justify-content:center;font-size:clamp(28px,7vw,38px)}
 .c3 .sent rt{font-size:13px}
@@ -251,14 +258,16 @@ header .wrap{padding-top:56px}
     </div>
     <div id="myTopics" class="mytop hide"><span id="myTopicsTxt"></span><button class="ghost sm2" id="pyTog" aria-pressed="true"></button><button class="ghost sm2" id="intEdit" data-t="intEdit">Edit</button><button class="ghost sm2" id="intClear" data-t="intClear">Clear my interests</button></div>
     <div id="deckBox">
-      <div class="deck" id="deck"></div>
+      <div class="deckrow">
+        <button class="side no" id="aNo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" stroke="currentColor" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-t="again">Again</span></button>
+        <div class="deck" id="deck"></div>
+        <button class="side yes" id="aYes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" stroke="currentColor" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-t="got">Got it</span></button>
+      </div>
       <div class="acts">
-        <button class="act no" id="aNo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg><span data-t="again">Again</span></button>
         <button class="act sm" id="aLike" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z" fill="currentColor"/></svg><span data-t="like">Like</span></button>
         <button class="act sm" id="aSave" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z" fill="currentColor"/></svg><span data-t="save">Save</span></button>
         <button class="act sm" id="aShare"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 13v7h14v-7" stroke="currentColor" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-t="share">Share</span></button>
         <button class="act sm fun" id="aFun" aria-pressed="false"><span class="emo" aria-hidden="true" id="aFunE">😂</span><span id="aFunT" data-t="funBtn">Make it funny</span></button>
-        <button class="act yes" id="aYes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-t="got">Got it</span></button>
       </div>
       <p class="swstat" id="swStat"></p>
       <p class="swhelp" data-t="swHelp">Read it first, then tap the card to see pinyin and English. Swipe right if you understood, left to see it again.</p>
@@ -379,6 +388,7 @@ main .wrap{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:28px;paddi
 .card input{width:22px;height:22px;margin-top:10px;accent-color:var(--acc)}
 .sent{font-size:27px;line-height:1.9;display:flex;flex-wrap:wrap;align-items:flex-end}
 .sent ruby{ruby-position:over;margin-right:1px}
+.sent .nw{display:inline-flex;align-items:flex-end;white-space:nowrap}
 .sent rt{font-family:"Source Sans 3",sans-serif;font-size:12px;color:var(--mute);letter-spacing:0}
 .sent .fw{color:var(--acc)}
 .say{align-self:center;margin-left:10px;width:40px;height:40px;border-radius:50%;border:2px solid var(--acc);background:transparent;color:var(--acc);display:inline-flex;align-items:center;justify-content:center;padding:0;flex:none}
@@ -630,8 +640,8 @@ const I18N = {
   shCopied:'Copied. Paste it anywhere.', shSaved:'Image saved. Post it on Instagram from your photos.', shIg:'Instagram has no web share link — save the image, then post it from your photos.', shLink:'This sentence is too long for a picture, so only the link is shared.', tabTopics:'Topics', tabPdf:'PDF worksheets', backCards:'← Swipe cards',
   navSaved:n => `Saved (${n})`, levelLbl:'My level', lvQ:'What’s your level? You can change it any time.',
   bands:[['Starter','Levels 1–2'],['Elementary','Level 3'],['Intermediate','Level 4'],['Advanced','Level 5 and up']],
-  again:'Again', got:'Got it', like:'Like', save:'Save', tapReveal:'Read it, then tap to reveal', tapMeaning:'Tap to see the meaning', pyOn:'Pinyin: on', pyOff:'Pinyin: off',
-  swHelp:'Read it first, then tap the card to see pinyin and English. Swipe right if you understood, left to see it again. Tap 😂 for a joke on the same topic. Keyboard: ← again, → got it, space to flip.',
+  again:'Again', got:'Got it', like:'Like', save:'Save', tapReveal:'Read it, then tap to reveal', tapMeaning:'Tap to see the meaning', pyOn:'Pinyin & meaning: shown', pyOff:'Pinyin & meaning: hidden (quiz)',
+  swHelp:'Tap the card or the speaker to hear it. Understood it? Swipe or drag the card right, or press the green arrow. Want to see it again? Swipe left, or press the red arrow. Tap 😂 for a joke on the same topic. Keyboard: ← again, → got it, space to flip.',
   stat:(n, g) => `This session: ${n} card${n === 1 ? '' : 's'} · ${g} understood`,
   savedTitle:'Saved sentences', savedEmpty:'Nothing saved yet. Tap Save on a card to keep it here.', savedExport:'Make a worksheet from saved', remove:'Remove',
   stampL:'AGAIN', stampR:'GOT IT',
@@ -714,8 +724,8 @@ const I18N = {
   shCopied:'Tersalin. Tempel di mana saja.', shSaved:'Gambar tersimpan. Unggah ke Instagram dari galeri foto.', shIg:'Instagram tidak punya tautan berbagi di web — simpan gambarnya, lalu unggah dari galeri foto.', shLink:'Kalimat ini terlalu panjang untuk gambar, jadi hanya tautannya yang dibagikan.', tabTopics:'Topik', tabPdf:'Lembar latihan PDF', backCards:'← Geser kartu',
   navSaved:n => `Tersimpan (${n})`, levelLbl:'Level saya', lvQ:'Level kamu apa? Bisa diubah kapan saja.',
   bands:[['Pemula','Level 1–2'],['Dasar','Level 3'],['Menengah','Level 4'],['Mahir','Level 5 ke atas']],
-  again:'Lagi', got:'Paham', like:'Suka', save:'Simpan', tapReveal:'Baca dulu, lalu ketuk untuk melihat', tapMeaning:'Ketuk untuk melihat artinya', pyOn:'Pinyin: nyala', pyOff:'Pinyin: mati',
-  swHelp:'Baca dulu, lalu ketuk kartu untuk melihat pinyin dan artinya. Geser ke kanan kalau paham, ke kiri untuk melihatnya lagi. Ketuk 😂 untuk lelucon dengan topik yang sama. Keyboard: ← lagi, → paham, spasi untuk membalik.',
+  again:'Lagi', got:'Paham', like:'Suka', save:'Simpan', tapReveal:'Baca dulu, lalu ketuk untuk melihat', tapMeaning:'Ketuk untuk melihat artinya', pyOn:'Pinyin & arti: tampil', pyOff:'Pinyin & arti: disembunyikan (kuis)',
+  swHelp:'Ketuk kartu atau ikon speaker untuk mendengarnya. Sudah paham? Geser kartu ke kanan atau tekan panah hijau. Mau lihat lagi? Geser ke kiri atau tekan panah merah. Ketuk 😂 untuk lelucon dengan topik yang sama. Keyboard: ← lagi, → paham, spasi untuk membalik.',
   stat:(n, g) => `Sesi ini: ${n} kartu · ${g} dipahami`,
   savedTitle:'Kalimat tersimpan', savedEmpty:'Belum ada yang disimpan. Ketuk Simpan di kartu untuk menyimpannya di sini.', savedExport:'Buat lembar latihan dari yang disimpan', remove:'Hapus',
   stampL:'LAGI', stampR:'PAHAM',
@@ -798,8 +808,8 @@ const I18N = {
   shCopied:'Đã sao chép. Dán vào bất cứ đâu.', shSaved:'Đã lưu ảnh. Đăng lên Instagram từ thư viện ảnh.', shIg:'Instagram không có liên kết chia sẻ trên web — hãy lưu ảnh rồi đăng từ thư viện ảnh.', shLink:'Câu này quá dài để làm ảnh, nên chỉ chia sẻ liên kết.', tabTopics:'Chủ đề', tabPdf:'Phiếu luyện tập PDF', backCards:'← Lướt thẻ',
   navSaved:n => `Đã lưu (${n})`, levelLbl:'Cấp độ của tôi', lvQ:'Trình độ của bạn thế nào? Bạn có thể đổi bất cứ lúc nào.',
   bands:[['Mới bắt đầu','Cấp 1–2'],['Sơ cấp','Cấp 3'],['Trung cấp','Cấp 4'],['Nâng cao','Cấp 5 trở lên']],
-  again:'Lại', got:'Đã hiểu', like:'Thích', save:'Lưu', tapReveal:'Đọc trước, rồi chạm để xem', tapMeaning:'Chạm để xem nghĩa', pyOn:'Pinyin: bật', pyOff:'Pinyin: tắt',
-  swHelp:'Đọc trước, rồi chạm vào thẻ để xem pinyin và nghĩa. Lướt phải nếu đã hiểu, lướt trái để xem lại. Chạm 😂 để xem một câu đùa cùng chủ đề. Bàn phím: ← xem lại, → đã hiểu, phím cách để lật.',
+  again:'Lại', got:'Đã hiểu', like:'Thích', save:'Lưu', tapReveal:'Đọc trước, rồi chạm để xem', tapMeaning:'Chạm để xem nghĩa', pyOn:'Pinyin & nghĩa: hiện', pyOff:'Pinyin & nghĩa: ẩn (tự kiểm tra)',
+  swHelp:'Chạm vào thẻ hoặc biểu tượng loa để nghe đọc. Đã hiểu? Lướt hoặc kéo thẻ sang phải, hoặc bấm mũi tên xanh. Muốn xem lại? Lướt sang trái, hoặc bấm mũi tên đỏ. Chạm 😂 để xem một câu đùa cùng chủ đề. Bàn phím: ← xem lại, → đã hiểu, phím cách để lật.',
   stat:(n, g) => `Lượt này: ${n} thẻ · hiểu ${g}`,
   savedTitle:'Câu đã lưu', savedEmpty:'Chưa lưu câu nào. Chạm Lưu trên thẻ để giữ câu đó ở đây.', savedExport:'Tạo phiếu luyện tập từ câu đã lưu', remove:'Xóa',
   stampL:'XEM LẠI', stampR:'ĐÃ HIỂU',
@@ -881,8 +891,8 @@ const I18N = {
   shCopied:'已複製，可以貼到任何地方。', shSaved:'圖片已存好，到 IG 從相簿發文。', shIg:'IG 沒有網頁分享連結，請先存圖片，再從相簿發文。', shLink:'這句太長放不進圖片，只分享網址。', tabTopics:'主題學習', tabPdf:'PDF 練習單', backCards:'← 回滑卡',
   navSaved:n => `收藏（${n}）`, levelLbl:'我的程度', lvQ:'你的程度是？之後隨時可以改。',
   bands:[['入門','第 1–2 級'],['初級','第 3 級'],['中級','第 4 級'],['進階','第 5 級以上']],
-  again:'再一次', got:'看懂了', like:'喜歡', save:'收藏', tapReveal:'先讀讀看，再點一下看答案', tapMeaning:'點一下看意思', pyOn:'拼音：開', pyOff:'拼音：關',
-  swHelp:'先自己讀，再點卡片看拼音和英文。看懂就往右滑，要再練就往左滑。按 😂 換一句同主題的笑話。鍵盤：← 再一次、→ 看懂了、空白鍵翻面。',
+  again:'再一次', got:'看懂了', like:'喜歡', save:'收藏', tapReveal:'先讀讀看，再點一下看答案', tapMeaning:'點一下看意思', pyOn:'拼音和意思：顯示', pyOff:'拼音和意思：隱藏（自我測驗）',
+  swHelp:'點卡片或喇叭聽發音。看懂了就往右滑或拖，或按綠色箭頭；要再練就往左滑，或按紅色箭頭。按 😂 換一句同主題的笑話。鍵盤：← 再一次、→ 看懂了、空白鍵翻面。',
   stat:(n, g) => `這次：${n} 張 · 看懂 ${g} 張`,
   savedTitle:'收藏的句子', savedEmpty:'還沒有收藏。在卡片上按「收藏」就會出現在這裡。', savedExport:'把收藏做成練習頁', remove:'移除',
   stampL:'再一次', stampR:'看懂了',
@@ -1019,12 +1029,20 @@ function renderFilters(){
 }
 
 function sentHTML(s){
-  return s.t.map(t => {
-    if(t.length === 1) return /[A-Za-z0-9]/.test(t[0]) ? `<span class="lat">${esc(t[0])}</span>` : `<span>${esc(t[0])}</span>`;
+  const out = [];
+  for(const t of s.t){
+    if(t.length === 1){
+      if(/[A-Za-z0-9]/.test(t[0])){ out.push(`<span class="lat">${esc(t[0])}</span>`); continue; }
+      const p = `<span>${esc(t[0])}</span>`;
+      // closing punctuation never starts a line: glue it to the word before it
+      if(out.length && !/[「（『]/.test(t[0])) out[out.length - 1] = `<span class="nw">${out[out.length - 1]}${p}</span>`; else out.push(p);
+      continue;
+    }
     const py = t[1].split(' ');
     const rb = [...t[0]].map((c,k) => `<ruby>${esc(c)}<rt>${esc(py[k] || '')}</rt></ruby>`).join('');
-    return t[0] === s.f ? `<span class="fw">${rb}</span>` : rb;
-  }).join('');
+    out.push(t[0] === s.f ? `<span class="fw">${rb}</span>` : rb);
+  }
+  return out.join('');
 }
 function listHTML(L, check){
   let html = '', cur = null;
@@ -1475,14 +1493,14 @@ function pickCard(exclude){
 const spkSVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16 8.5a4.5 4.5 0 0 1 0 7M18.5 6a8 8 0 0 1 0 12" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>';
 function cardHTML(i, back){
   const s = D.S[i], src = imgSrc(s.id), img = src ? `<div class="cimg"><img src="${esc(src)}" alt="" draggable="false"></div>` : '';
-  return `<div class="c3${back ? ' back' : ''}" data-ci="${i}">
+  return `<div class="c3${back ? ' back' : ''}" data-ci="${i}"${st.pyFront ? ' data-rev="1"' : ''}>
     <div class="ctop"><span class="tag lv">${s.lv === '表外' ? esc(T('beyond')) : 'L' + esc(s.lv)}</span><span class="tag">${st.lang !== 'zh' ? esc(subName(s.s, s.se)) : `<span class="zh">${esc(s.s)}</span>`}</span></div>
     ${img}
-    <div class="cmain">${st.pyFront ? `<div class="sent zh">${sentHTML(s)}</div>` : `<div class="cz zh">${esc(sayText(s))}</div>`}<div class="hint">${esc(T(st.pyFront ? 'tapMeaning' : 'tapReveal'))}</div></div>
+    <div class="cmain">${st.pyFront ? `<div class="sent zh">${sentHTML(s)}<button class="say" data-say="${i}" aria-label="${esc(T('listen'))}">${spkSVG}</button></div><div class="en">${esc(trS(s))}</div>` : `<div class="cz zh">${esc(sayText(s))}</div><div class="hint">${esc(T('tapReveal'))}</div>`}</div>
     <div class="stamp l">${esc(T('stampL'))}</div><div class="stamp r">${esc(T('stampR'))}</div></div>`;
 }
 function reveal(card){
-  if(card.dataset.rev) return; card.dataset.rev = '1';
+  if(card.dataset.rev){ const b = card.querySelector('.say'); if(b) playSentence(+card.dataset.ci, b, +st.rate); return; } card.dataset.rev = '1';
   const i = +card.dataset.ci, s = D.S[i];
   card.querySelector('.cmain').innerHTML = `<div class="sent zh">${sentHTML(s)}<button class="say" data-say="${i}" aria-label="${esc(T('listen'))}">${spkSVG}</button></div><div class="en">${esc(trS(s))}</div>`;
   playSentence(i, card.querySelector('.say'), +st.rate);
