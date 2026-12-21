@@ -161,6 +161,15 @@ header .wrap:first-child{padding-bottom:12px}
 .badge .bc{width:64px;height:64px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:18px;border:3px dashed var(--line);color:var(--line)}
 .badge.on{color:var(--ink)}.badge.on .bc{border:3px solid var(--acc);background:var(--accSoft);color:var(--acc)}
 .swstat{text-align:center;color:var(--mute);font-size:14px;margin:14px 0 0}
+.swfoot{display:flex;justify-content:center;align-items:center;gap:8px;flex-wrap:wrap;color:var(--mute);font-size:13px;margin-top:10px}
+.swq summary{list-style:none;cursor:pointer;width:22px;height:22px;border-radius:50%;border:1.5px solid currentColor;display:grid;place-items:center;font-weight:800;font-size:12px}
+.swq summary::-webkit-details-marker{display:none}
+.swtip{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:20;width:min(360px,88%);background:var(--ink);color:#fff;border-radius:18px;padding:18px 20px;box-shadow:0 18px 40px rgba(0,0,0,.3);font-size:15px;line-height:1.5;text-align:center}
+.swtip p{margin:0 0 14px}
+.swtip .btn{width:100%}
+.swq[open]{flex-basis:100%}
+.swq[open] summary{margin:0 auto}
+.acts{margin-top:14px!important}
 .swhelp{text-align:center;color:var(--mute);font-size:13.5px;max-width:440px;margin:6px auto 0}
 .srow{display:flex;gap:12px;align-items:center;border-bottom:1px solid var(--line);padding:12px 0}
 .srow>div{flex:1}
@@ -261,6 +270,7 @@ header .wrap{padding-top:56px}
       <div class="deckrow">
         <button class="side no" id="aNo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" stroke="currentColor" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-t="again">Again</span></button>
         <div class="deck" id="deck"></div>
+        <div class="swtip hide" id="swTip" role="dialog" aria-modal="false"><p data-t="swHelp"></p><button class="btn" id="swTipOk" data-t="tipOk">OK, got it</button></div>
         <button class="side yes" id="aYes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" stroke="currentColor" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-t="got">Got it</span></button>
       </div>
       <div class="acts">
@@ -269,8 +279,7 @@ header .wrap{padding-top:56px}
         <button class="act sm" id="aShare"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 13v7h14v-7" stroke="currentColor" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-t="share">Share</span></button>
         <button class="act sm fun" id="aFun" aria-pressed="false"><span class="emo" aria-hidden="true" id="aFunE">😂</span><span id="aFunT" data-t="funBtn">Make it funny</span></button>
       </div>
-      <p class="swstat" id="swStat"></p>
-      <p class="swhelp" data-t="swHelp">Read it first, then tap the card to see pinyin and English. Swipe right if you understood, left to see it again.</p>
+      <div class="swfoot"><span id="swStat"></span><details class="swq"><summary aria-label="Help" title="Help">?</summary><p class="swhelp" data-t="swHelp">Tap the card or the speaker to hear it.</p></details></div>
     </div>
   </div>
 </section>
@@ -609,7 +618,7 @@ const POSR = {V:0, N:1, A:2};
 const POSNAME = p => T('pos')[p] || p;
 const SEQ = {1:'一',2:'丨',3:'丿',4:'丶',5:'乛'};
 const I18N = {
- en:{credits:'Sources & credits', vStd:'Standard', vFun:'Super fun', topic:'Topic', subtopic:'Subtopic', level:'Level', selAll:'Select all shown', selNone:'Clear selection',
+ en:{tipOk:'OK, got it', credits:'Sources & credits', vStd:'Standard', vFun:'Super fun', topic:'Topic', subtopic:'Subtopic', level:'Level', selAll:'Select all shown', selNone:'Clear selection',
   expTitle:'Export worksheets', mode:'Mode', mChar:'Character practice', mCharD:'Each character once, model in the first cell',
   mSent:'Sentence copying', mSentD:'Sentence on top, pinyin under each character', grid:'Grid', gTian:'Tian grid 田字格 (cross)',
   gMi:'Mi grid 米字格 (cross + diagonals)', gPlain:'Plain squares', trace:'Tracing cells', rows:'Rows per character', row1:'1 row', row2:'2 rows',
@@ -693,7 +702,7 @@ const I18N = {
   cats:{'日常生活':'Daily life','工廠':'Factory','金融':'Finance','醫療':'Health & medical','搭訕約會':'Flirting & dating','朋友問候':'Friends','阿嬤語錄':'Things Grandma says','跟小孩說話':'Talking to kids','抱怨':'Complaining','實用髒話':'Swear words', '每日激勵':'Daily motivation', '食物':'Food', '辦公室':'Office work'},
   lvWord:'Level', wsStrokes:n => `${n} strokes`, wsName:'Name', wsDate:'Date', wsBeyond:'Beyond TBCL', wsTitleDef:'Chinese Writing Practice', langName:'English',
   h_wsLang:'English is always printed. If you add a second language, it prints on the line directly above the English line, for sentences and for character meanings. The English line stays where it is.'},
- id:{credits:'Sumber & kredit', vStd:'Standar', vFun:'Super lucu', topic:'Topik', subtopic:'Subtopik', level:'Level', selAll:'Pilih semua yang tampil', selNone:'Hapus pilihan',
+ id:{tipOk:'Oke, mengerti', credits:'Sumber & kredit', vStd:'Standar', vFun:'Super lucu', topic:'Topik', subtopic:'Subtopik', level:'Level', selAll:'Pilih semua yang tampil', selNone:'Hapus pilihan',
   expTitle:'Ekspor lembar latihan', mode:'Mode', mChar:'Latihan karakter', mCharD:'Setiap karakter sekali, contoh di kotak pertama',
   mSent:'Menyalin kalimat', mSentD:'Kalimat di atas, pinyin di bawah setiap karakter', grid:'Kotak', gTian:'Kotak Tian 田字格 (silang)',
   gMi:'Kotak Mi 米字格 (silang + diagonal)', gPlain:'Kotak polos', trace:'Kotak untuk menjiplak', rows:'Baris per karakter', row1:'1 baris', row2:'2 baris',
@@ -777,7 +786,7 @@ const I18N = {
   h_wsLang:'Bahasa Inggris selalu dicetak. Kalau kamu menambah bahasa kedua, bahasa itu dicetak tepat di atas baris bahasa Inggris, untuk kalimat maupun arti karakter. Baris bahasa Inggris tetap di tempatnya.',
   cats:{'日常生活':'Kehidupan sehari-hari','工廠':'Pabrik','金融':'Keuangan','醫療':'Kesehatan & medis','搭訕約會':'Rayuan & kencan','朋友問候':'Teman','阿嬤語錄':'Kata-kata nenek','跟小孩說話':'Bicara dengan anak','抱怨':'Mengeluh','實用髒話':'Kata kasar', '每日激勵':'Motivasi harian', '食物':'Makanan', '辦公室':'Kerja kantoran'},
   lvWord:'Level', wsStrokes:n => `${n} goresan`, wsName:'Nama', wsDate:'Tanggal', wsBeyond:'Di luar TBCL', wsTitleDef:'Latihan Menulis Mandarin', langName:'Bahasa Indonesia'},
- vi:{credits:'Nguồn & ghi công', vStd:'Tiêu chuẩn', vFun:'Siêu vui', topic:'Chủ đề', subtopic:'Chủ đề con', level:'Cấp độ', selAll:'Chọn tất cả đang hiển thị', selNone:'Bỏ chọn',
+ vi:{tipOk:'OK, đã hiểu', credits:'Nguồn & ghi công', vStd:'Tiêu chuẩn', vFun:'Siêu vui', topic:'Chủ đề', subtopic:'Chủ đề con', level:'Cấp độ', selAll:'Chọn tất cả đang hiển thị', selNone:'Bỏ chọn',
   expTitle:'Xuất phiếu luyện tập', mode:'Chế độ', mChar:'Luyện chữ', mCharD:'Mỗi chữ một lần, chữ mẫu ở ô đầu tiên',
   mSent:'Chép câu', mSentD:'Câu ở trên, pinyin dưới mỗi chữ', grid:'Ô kẻ', gTian:'Ô điền 田字格 (chữ thập)',
   gMi:'Ô mễ 米字格 (chữ thập + đường chéo)', gPlain:'Ô trơn', trace:'Ô tô chữ', rows:'Số hàng mỗi chữ', row1:'1 hàng', row2:'2 hàng',
@@ -861,7 +870,7 @@ const I18N = {
   h_wsLang:'Tiếng Anh luôn được in. Nếu thêm ngôn ngữ thứ hai, ngôn ngữ đó được in ngay trên dòng tiếng Anh, cho cả câu và nghĩa của chữ. Dòng tiếng Anh vẫn giữ nguyên vị trí.',
   cats:{'日常生活':'Cuộc sống hằng ngày','工廠':'Nhà máy','金融':'Tài chính','醫療':'Sức khỏe & y tế','搭訕約會':'Tán tỉnh & hẹn hò','朋友問候':'Bạn bè','阿嬤語錄':'Những câu bà hay nói','跟小孩說話':'Nói chuyện với trẻ','抱怨':'Than phiền','實用髒話':'Câu chửi thề', '每日激勵':'Động lực mỗi ngày', '食物':'Ẩm thực', '辦公室':'Công việc văn phòng'},
   lvWord:'Cấp', wsStrokes:n => `${n} nét`, wsName:'Họ tên', wsDate:'Ngày', wsBeyond:'Ngoài TBCL', wsTitleDef:'Luyện Viết Chữ Hán', langName:'Tiếng Việt'},
- zh:{credits:'資料來源與授權', vStd:'一般版', vFun:'爆笑版', topic:'主題', subtopic:'子題', level:'等級', selAll:'全選目前列表', selNone:'清除勾選',
+ zh:{tipOk:'好，我知道了', credits:'資料來源與授權', vStd:'一般版', vFun:'爆笑版', topic:'主題', subtopic:'子題', level:'等級', selAll:'全選目前列表', selNone:'清除勾選',
   expTitle:'匯出練習頁', mode:'模式', mChar:'單字練習', mCharD:'每個字一次，不重複；範字在最左格',
   mSent:'抄寫句子', mSentD:'句子在上，拼音在每個字下面', grid:'格子', gTian:'田字格', gMi:'米字格', gPlain:'方格',
   trace:'描紅格數', rows:'每字行數', row1:'1 行', row2:'2 行', showSeq:'顯示筆畫數與筆順', showEn:'顯示英文翻譯', traceRow:'第一遍描紅',
@@ -998,7 +1007,7 @@ const BANDS = [[1, 2.5], [3, 3.5], [4, 4.5], [5, 9]];
 const INTS = {daily:['日常生活','食物'], factory:['工廠'], office:['辦公室'], money:['金融'], health:['醫療'], dating:['搭訕約會'], friends:['朋友問候'], family:['阿嬤語錄','跟小孩說話'], local:['抱怨','實用髒話'], motivation:['每日激勵']};
 const INT_ICONS = {"daily": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><path d=\"M14 48L50 16l36 32\" fill=\"#e4572e\" stroke=\"#1b1a19\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"22\" y=\"46\" width=\"56\" height=\"40\" fill=\"#fff3d6\" stroke=\"#1b1a19\" stroke-width=\"3\"/><rect x=\"42\" y=\"60\" width=\"16\" height=\"26\" fill=\"#b9775a\" stroke=\"#1b1a19\" stroke-width=\"3\"/></svg>", "factory": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><path d=\"M10 86V46l20 12V46l20 12V46l20 12V22h12v64z\" fill=\"#9fb8d6\" stroke=\"#1b1a19\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"18\" y=\"66\" width=\"10\" height=\"10\" fill=\"#fff59d\"/><rect x=\"38\" y=\"66\" width=\"10\" height=\"10\" fill=\"#fff59d\"/><rect x=\"58\" y=\"66\" width=\"10\" height=\"10\" fill=\"#fff59d\"/><path d=\"M76 16c4-6 10 0 14-6\" stroke=\"#999\" stroke-width=\"3\" fill=\"none\"/></svg>", "office": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><rect x=\"22\" y=\"26\" width=\"56\" height=\"38\" rx=\"4\" fill=\"#9cc3e6\" stroke=\"#1b1a19\" stroke-width=\"3\"/><path d=\"M12 72h76l-6 8H18z\" fill=\"#d8d2c8\" stroke=\"#1b1a19\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M32 38h24M32 48h36\" stroke=\"#fff\" stroke-width=\"4\" stroke-linecap=\"round\"/></svg>", "money": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><rect x=\"10\" y=\"28\" width=\"80\" height=\"44\" rx=\"6\" fill=\"#7bc67e\" stroke=\"#1b1a19\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"50\" r=\"12\" fill=\"#bfe6c0\" stroke=\"#1b1a19\" stroke-width=\"3\"/><text x=\"50\" y=\"56\" font-size=\"16\" text-anchor=\"middle\" font-family=\"Arial\" font-weight=\"700\" fill=\"#1b1a19\">$</text></svg>", "health": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><rect x=\"16\" y=\"16\" width=\"68\" height=\"68\" rx=\"14\" fill=\"#fff\" stroke=\"#1b1a19\" stroke-width=\"3\"/><path d=\"M50 30v40M30 50h40\" stroke=\"#e53935\" stroke-width=\"12\"/></svg>", "dating": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><path d=\"M50 84S14 62 14 36a18 18 0 0 1 36-6 18 18 0 0 1 36 6c0 26-36 48-36 48z\" fill=\"#e53935\" stroke=\"#1b1a19\" stroke-width=\"3\"/></svg>", "friends": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><path d=\"M14 22h72v44H44L26 82V66H14z\" fill=\"#fff\" stroke=\"#1b1a19\" stroke-width=\"3\" stroke-linejoin=\"round\"/><circle cx=\"34\" cy=\"44\" r=\"4\" fill=\"#1b1a19\"/><circle cx=\"50\" cy=\"44\" r=\"4\" fill=\"#1b1a19\"/><circle cx=\"66\" cy=\"44\" r=\"4\" fill=\"#1b1a19\"/></svg>", "family": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><circle cx=\"50\" cy=\"30\" r=\"14\" fill=\"#f3d9b1\" stroke=\"#1b1a19\" stroke-width=\"3\"/><path d=\"M22 88c0-20 12-32 28-32s28 12 28 32z\" fill=\"#6fa8dc\" stroke=\"#1b1a19\" stroke-width=\"3\"/></svg>", "local": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><circle cx=\"50\" cy=\"50\" r=\"34\" fill=\"#f5c542\" stroke=\"#1b1a19\" stroke-width=\"3\"/><circle cx=\"38\" cy=\"44\" r=\"4.5\" fill=\"#1b1a19\"/><circle cx=\"62\" cy=\"44\" r=\"4.5\" fill=\"#1b1a19\"/><path d=\"M37 64h26\" stroke=\"#1b1a19\" stroke-width=\"4\" stroke-linecap=\"round\"/></svg>", "motivation": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><circle cx=\"50\" cy=\"62\" r=\"20\" fill=\"#f5c542\" stroke=\"#1b1a19\" stroke-width=\"3\"/><path d=\"M50 22v12M22 62H10M90 62H78M28 40l-8-8M72 40l8-8\" stroke=\"#1b1a19\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M8 86h84\" stroke=\"#1b1a19\" stroke-width=\"4\" stroke-linecap=\"round\"/></svg>"};
 const catInt = c => Object.keys(INTS).find(k => INTS[k].includes(c));
-const st = {pyFront:true, seen:{}, log:{}, tst:{beg:{n:0, c:0}, int:{n:0, c:0}}, vTab:'liked', interests:null, boost:{}, tMode:'beg', tTone:true, myLv:-1, liked:[], saved:[], known:{}, again:[], shown:0, qrOn:true, qrBase:'', pyRow:true, lang:'en', rate:'1', lsubs:{}, rand:[], wsLang:'', v:'std', cats:['日常生活'], subs:null, lvMin:'1', lvMax:'表外', sel:[], mode:'char',
+const st = {helpSeen:false, pyFront:true, seen:{}, log:{}, tst:{beg:{n:0, c:0}, int:{n:0, c:0}}, vTab:'liked', interests:null, boost:{}, tMode:'beg', tTone:true, myLv:-1, liked:[], saved:[], known:{}, again:[], shown:0, qrOn:true, qrBase:'', pyRow:true, lang:'en', rate:'1', lsubs:{}, rand:[], wsLang:'', v:'std', cats:['日常生活'], subs:null, lvMin:'1', lvMax:'表外', sel:[], mode:'char',
   grid:'tian', trace:'4', rows:'1', showSeq:true, showEn:true, traceRow:true, copies:'2',
   wsTitle:'Chinese Writing Practice', showTopic:true, topicText:'', showName:true};
 const KEY = 'hz-ws-state-v2';
@@ -1528,6 +1537,7 @@ function renderDeck(){
   $('aLike').setAttribute('aria-pressed', st.liked.includes(s.id)); $('aSave').setAttribute('aria-pressed', st.saved.includes(s.id));
   const isFun = s.v === 'fun'; $('aFun').setAttribute('aria-pressed', isFun); $('aFunE').textContent = isFun ? '🙂' : '😂'; $('aFunT').textContent = T(isFun ? 'seriousBtn' : 'funBtn');
   $('swStat').textContent = T('stat')(sess.n, sess.g);
+  $('swTip').classList.toggle('hide', !!st.helpSeen);
   bindDrag($('deck').lastElementChild);
   $('pyTog').setAttribute('aria-pressed', st.pyFront); $('pyTog').textContent = T(st.pyFront ? 'pyOn' : 'pyOff');
 }
@@ -1548,7 +1558,7 @@ function decide(dir){
   const i = +card.dataset.ci, s = D.S[i];
   stopAll();
   card.classList.add('fly'); card.style.transform = `translateX(${dir * 140}%) rotate(${dir * 18}deg)`; card.style.opacity = '0';
-  st.shown++; sess.n++;
+  st.shown++; sess.n++; if(!st.helpSeen){ st.helpSeen = true; $('swTip').classList.add('hide'); }
   st.seen[s.id] = (st.seen[s.id] || 0) + 1; logDay(dir > 0 ? 'g' : 'a');
   if(dir > 0){ sess.g++; st.known[s.id] = (st.known[s.id] || 0) + 1; bump(s); }
   else { delete st.known[s.id]; st.again = st.again.filter(a => a.i !== i); st.again.push({i, due: st.shown + 5 + Math.floor(Math.random() * 4)}); }
@@ -1845,6 +1855,7 @@ $('intTiles').addEventListener('click', e => { const b = e.target.closest('[data
 const finishInts = list => { st.interests = list; st._draft = null; st.editing = false; sess.cur = -1; sess.recent = []; save(); snap(); renderSwipe(); };
 $('intGo').onclick = () => finishInts([...(st._draft || [])]);
 $('aFun').onclick = swapFun;
+$('swTipOk').onclick = () => { st.helpSeen = true; $('swTip').classList.add('hide'); save(); snap(); };
 $('pyTog').onclick = () => { st.pyFront = !st.pyFront; save(); snap(); renderDeck(); };
 $('intSkip').onclick = () => finishInts([]);
 $('intEdit').onclick = () => { st.editing = true; st._draft = [...(st.interests || [])]; renderSwipe(); };
