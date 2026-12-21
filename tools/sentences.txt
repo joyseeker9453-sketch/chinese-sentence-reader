@@ -1249,3 +1249,133 @@ Wi-Fi 太 慢 ， 我 可以 先 去 煮 一 碗 麵/N 。 | The Wi-Fi is so slo
 飲料店/N 的 店員 比 我 媽 還 了解/V 我 。 | The drink shop staff know me better than my mom does. | id=Pegawai toko minuman lebih mengerti saya daripada ibu saya. | vi=Nhân viên quán nước hiểu tôi còn hơn mẹ tôi.
 珍珠/N 吸/V 不 上來 ， 我 的 肺/N 很 努力 了 。 | The pearls won't come up the straw. My lungs tried their best. | id=Bobanya tidak bisa terisap naik, paru-paru saya sudah berusaha keras. | vi=Trân châu hút không lên, phổi của tôi đã cố hết sức rồi.
 正常冰 的 飲料/N ， 一半 是 冰塊/N 。 | A drink with regular ice is half ice. | id=Minuman dengan es normal, setengahnya es batu. | vi=Đồ uống đá bình thường thì một nửa là đá.
+
+## std | 辦公室 | 開會 | Meetings
+會議/N 幾 點 開始/V ？ | What time does the meeting start? | id=Rapatnya mulai jam berapa? | vi=Cuộc họp mấy giờ bắt đầu?
+我們 十 點 要 開會/V 。 | We have a meeting at ten. | id=Kita ada rapat jam sepuluh. | vi=Mười giờ chúng ta có họp.
+請 大家 準時/A 進 會議室/N 。 | Everyone, please be in the meeting room on time. | id=Semuanya, tolong masuk ruang rapat tepat waktu. | vi=Mọi người vui lòng vào phòng họp đúng giờ.
+我 有 一 個 問題/N 想 問 。 | I have a question I'd like to ask. | id=Saya punya satu pertanyaan. | vi=Tôi có một câu hỏi muốn hỏi.
+可以 再 說明/V 一 次 嗎 ？ | Could you explain that once more? | id=Bisa dijelaskan sekali lagi? | vi=Có thể giải thích lại một lần nữa không?
+這 件 事 我們 下次 再 討論/V 。 | Let's discuss this next time. | id=Hal ini kita bahas lain kali saja. | vi=Chuyện này lần sau mình bàn tiếp.
+請 把 會議 記錄/N 寄 給 我 。 | Please send me the meeting minutes. | id=Tolong kirimkan notulen rapatnya ke saya. | vi=Vui lòng gửi biên bản cuộc họp cho tôi.
+我 同意/V 你 的 看法/N 。 | I agree with you. | id=Saya setuju dengan pendapat Anda. | vi=Tôi đồng ý với ý kiến của bạn.
+
+## std | 辦公室 | Email與訊息 | Emails & messages
+我 已經 把 電子郵件/N 寄/V 給 你 了 。 | I've already emailed it to you. | id=Saya sudah mengirim email-nya ke Anda. | vi=Tôi đã gửi email cho bạn rồi.
+收到/V ， 謝謝 。 | Got it, thanks. | id=Sudah diterima, terima kasih. | vi=Đã nhận, cảm ơn.
+附件/N 在 信 裡面 。 | The attachment is in the email. | id=Lampirannya ada di dalam email. | vi=File đính kèm ở trong email.
+請 盡快/A 回覆/V 。 | Please reply as soon as possible. | id=Mohon segera dibalas. | vi=Vui lòng phản hồi sớm nhất có thể.
+不好意思 ， 現在 才 回/V 你 。 | Sorry for the late reply. | id=Maaf, baru sempat membalas sekarang. | vi=Xin lỗi, giờ tôi mới trả lời bạn.
+我 晚 一點 再 確認/V 。 | I'll confirm a bit later. | id=Nanti saya konfirmasi lagi. | vi=Lát nữa tôi xác nhận lại.
+這 個 檔案/N 打 不 開 。 | This file won't open. | id=Berkas ini tidak bisa dibuka. | vi=File này không mở được.
+有 問題/N 隨時 跟 我 聯絡/V 。 | Contact me anytime if there's a problem. | id=Kalau ada masalah, silakan hubungi saya kapan saja. | vi=Có vấn đề gì cứ liên lạc với tôi bất cứ lúc nào.
+
+## std | 辦公室 | 跟主管報告 | Reporting to your boss
+這 份 報告/N 明天 交/V 給 您 。 | I'll hand this report in to you tomorrow. | id=Laporan ini akan saya serahkan ke Bapak/Ibu besok. | vi=Bản báo cáo này ngày mai tôi sẽ nộp cho anh/chị.
+進度/N 比 預期 慢/A 一點 。 | Progress is a little slower than expected. | id=Progresnya sedikit lebih lambat dari perkiraan. | vi=Tiến độ chậm hơn dự kiến một chút.
+這 個 案子/N 已經 完成/V 了 。 | This project is done. | id=Proyek ini sudah selesai. | vi=Dự án này đã hoàn thành rồi.
+我 需要 多 兩 天 時間/N 。 | I need two more days. | id=Saya butuh dua hari lagi. | vi=Tôi cần thêm hai ngày nữa.
+這 個 部分/N 我 不 太 清楚/A ， 可以 教 我 嗎 ？ | I'm not clear on this part. Could you show me? | id=Bagian ini saya kurang paham, bisa diajari? | vi=Phần này tôi chưa rõ lắm, có thể chỉ tôi không?
+客戶/N 說 要 改/V 時間 。 | The client wants to change the time. | id=Klien bilang mau mengganti waktunya. | vi=Khách hàng nói muốn đổi thời gian.
+您 有空/A 嗎 ？ 我 想 跟 您 討論/V 一下 。 | Do you have a moment? I'd like to discuss something with you. | id=Bapak/Ibu ada waktu? Saya mau diskusi sebentar. | vi=Anh/chị có rảnh không? Tôi muốn bàn với anh/chị một chút.
+這 件 事 我 會 負責/V 。 | I'll take responsibility for this. | id=Urusan ini akan saya tangani. | vi=Việc này tôi sẽ chịu trách nhiệm.
+
+## std | 辦公室 | 同事相處 | Working with colleagues
+需要 幫忙/V 嗎 ？ | Do you need a hand? | id=Perlu bantuan? | vi=Cần giúp không?
+謝謝 你 幫 我 。 | Thanks for helping me. | id=Terima kasih sudah membantu saya. | vi=Cảm ơn bạn đã giúp tôi.
+我們 一起 吃 午餐/N 吧 。 | Let's have lunch together. | id=Ayo makan siang bareng. | vi=Mình cùng đi ăn trưa nhé.
+你 可以 幫 我 看看/V 這 個 嗎 ？ | Could you take a look at this for me? | id=Bisa bantu saya lihat ini? | vi=Bạn có thể xem giúp tôi cái này không?
+新 同事/N 叫 什麼 名字 ？ | What's the new colleague's name? | id=Rekan kerja yang baru namanya siapa? | vi=Đồng nghiệp mới tên là gì?
+這 個 工作 我們 分工/V 吧 。 | Let's split up this work. | id=Pekerjaan ini kita bagi-bagi saja. | vi=Công việc này mình chia nhau làm nhé.
+辛苦/A 了 ， 明天 見 。 | Thanks for your hard work. See you tomorrow. | id=Terima kasih atas kerja kerasnya, sampai besok. | vi=Vất vả rồi, mai gặp nhé.
+你 的 想法/N 很 好 。 | That's a great idea. | id=Idemu bagus sekali. | vi=Ý tưởng của bạn hay lắm.
+
+## std | 辦公室 | 請假與出差 | Leave & business trips
+我 下 週 想 請 特休/N 。 | I'd like to take annual leave next week. | id=Minggu depan saya mau ambil cuti tahunan. | vi=Tuần sau tôi muốn xin nghỉ phép năm.
+我 明天 要 出差/V 。 | I'm going on a business trip tomorrow. | id=Besok saya dinas luar kota. | vi=Ngày mai tôi đi công tác.
+出差 的 車票/N 可以 報帳/V 嗎 ？ | Can I claim the train ticket for the business trip? | id=Tiket kereta untuk dinas bisa diklaim? | vi=Vé tàu đi công tác có thanh toán lại được không?
+今天 我 在家 工作/V 。 | I'm working from home today. | id=Hari ini saya kerja dari rumah. | vi=Hôm nay tôi làm việc ở nhà.
+我 請 病假/N ， 有 事 請 傳 訊息/N 給 我 。 | I'm on sick leave. Please message me if anything comes up. | id=Saya cuti sakit, kalau ada perlu kirim pesan saja. | vi=Tôi nghỉ ốm, có việc gì cứ nhắn tin cho tôi.
+我 休假 的 時候 ， 工作 由 小林/PN 代理/V 。 | While I'm on leave, Lin will cover my work. | id=Selama saya cuti, pekerjaan saya dipegang oleh Lin. | vi=Trong thời gian tôi nghỉ phép, anh Lâm sẽ làm thay.
+我 星期五 會 回 辦公室/N 。 | I'll be back in the office on Friday. | id=Hari Jumat saya kembali ke kantor. | vi=Thứ Sáu tôi sẽ quay lại văn phòng.
+年假/N 還 剩 幾 天 ？ | How many days of annual leave do I have left? | id=Cuti tahunan saya masih sisa berapa hari? | vi=Phép năm của tôi còn mấy ngày?
+
+## std | 辦公室 | 面試與新工作 | Job interviews & a new job
+請 先 自我 介紹/V 一下 。 | Please introduce yourself first. | id=Silakan perkenalkan diri dulu. | vi=Mời bạn giới thiệu bản thân trước.
+你 為什麼 想 來 我們 公司/N ？ | Why do you want to join our company? | id=Kenapa Anda ingin bekerja di perusahaan kami? | vi=Tại sao bạn muốn vào công ty chúng tôi?
+我 以前 做 過 業務/N 。 | I used to work in sales. | id=Dulu saya pernah kerja di bagian penjualan. | vi=Trước đây tôi từng làm kinh doanh.
+我 會 說 三 種 語言/N 。 | I speak three languages. | id=Saya bisa berbicara tiga bahasa. | vi=Tôi nói được ba thứ tiếng.
+薪水/N 大概 多少 ？ | Roughly what's the salary? | id=Gajinya kira-kira berapa? | vi=Lương khoảng bao nhiêu?
+什麼 時候 可以 開始 上班/V ？ | When can I start work? | id=Kapan saya bisa mulai kerja? | vi=Khi nào tôi có thể bắt đầu đi làm?
+這 是 我 的 履歷/N 。 | Here's my résumé. | id=Ini CV saya. | vi=Đây là sơ yếu lý lịch của tôi.
+今天 是 我 第一 天 上班 ， 請 多 指教/V 。 | It's my first day today. I look forward to working with you. | id=Hari ini hari pertama saya kerja, mohon bimbingannya. | vi=Hôm nay là ngày đầu tiên tôi đi làm, mong mọi người chỉ bảo.
+
+## std | 辦公室 | 電腦與印表機 | Computers & the printer
+印表機/N 又 卡紙/V 了 。 | The printer is jammed again. | id=Printernya macet kertas lagi. | vi=Máy in lại kẹt giấy rồi.
+網路/N 的 密碼/N 是 多少 ？ | What's the Wi-Fi password? | id=Password Wi-Fi-nya apa? | vi=Mật khẩu Wi-Fi là gì?
+我 的 電腦/N 當機/V 了 。 | My computer froze. | id=Komputer saya nge-hang. | vi=Máy tính của tôi bị treo rồi.
+這 個 檔案/N 要 存/V 在 哪裡 ？ | Where should I save this file? | id=Berkas ini harus disimpan di mana? | vi=File này phải lưu ở đâu?
+請 幫 我 印/V 五 份 。 | Please print five copies for me. | id=Tolong cetakkan lima rangkap. | vi=Làm ơn in giúp tôi năm bản.
+會議室 的 投影機/N 怎麼 開 ？ | How do you turn on the projector in the meeting room? | id=Proyektor di ruang rapat cara menyalakannya bagaimana? | vi=Máy chiếu trong phòng họp bật thế nào?
+我 忘記 密碼 了 ， 要 找 誰 ？ | I forgot my password. Who should I ask? | id=Saya lupa password, harus cari siapa? | vi=Tôi quên mật khẩu rồi, phải tìm ai?
+電腦 要 更新/V ， 等 我 一下 。 | My computer needs to update. Give me a second. | id=Komputernya harus update, tunggu sebentar. | vi=Máy tính đang cập nhật, chờ tôi một chút.
+
+## fun | 辦公室 | 開會開到睡著 | Meetings that put you to sleep
+這 個 會議/N 用 一 封 信/N 就 可以 解決/V 。 | This meeting could have been an email. | id=Rapat ini sebenarnya cukup diselesaikan dengan satu email. | vi=Cuộc họp này chỉ cần một email là xong.
+開會/V 兩 個 小時 ， 結論/N 是 再 開 一 次 會 。 | A two-hour meeting, and the conclusion was to have another meeting. | id=Rapat dua jam, kesimpulannya: rapat sekali lagi. | vi=Họp hai tiếng, kết luận là họp thêm lần nữa.
+主管/N 說 「 最後 一 點 」 ， 然後 又 說 了 十 點 。 | The boss said "one last point," then made ten more. | id=Atasan bilang "poin terakhir", lalu bicara sepuluh poin lagi. | vi=Sếp nói "ý cuối cùng", rồi nói thêm mười ý nữa.
+我 的 眼睛 睜 著{zhe} ， 可是 我 已經 睡著{shuìzháo}/V 了 。 | My eyes are open, but I'm already asleep. | id=Mata saya terbuka, tapi saya sudah tertidur. | vi=Mắt tôi vẫn mở, nhưng tôi đã ngủ rồi.
+線上 會議/N ， 我 的 鏡頭/N 關 著{zhe} ， 我 在 吃 早餐/N 。 | Online meeting: my camera's off and I'm eating breakfast. | id=Rapat online, kamera saya mati, saya sedang sarapan. | vi=Họp trực tuyến, camera tôi tắt, tôi đang ăn sáng.
+「 你 有 什麼 想法/N ？ 」 我 剛剛 沒 在 聽/V 。 | "What do you think?" I wasn't listening just now. | id="Apa pendapatmu?" Tadi saya tidak mendengarkan. | vi="Bạn có ý kiến gì?" Lúc nãy tôi không nghe.
+會議室/N 冷 得{de} 像 冰箱 。 | The meeting room is as cold as a fridge. | id=Ruang rapatnya dingin seperti kulkas. | vi=Phòng họp lạnh như tủ lạnh.
+開 完 會 ， 我 忘了 我們 在 討論/V 什麼 。 | After the meeting, I forgot what we were discussing. | id=Setelah rapat selesai, saya lupa tadi kita membahas apa. | vi=Họp xong, tôi quên mất mình vừa bàn chuyện gì.
+
+## fun | 辦公室 | 主管的訊息 | Messages from the boss
+晚上 十一 點 ， 主管/N 傳/V 了 「 在 嗎 ？ 」 | At 11 p.m., my boss sent "You there?" | id=Jam sebelas malam, atasan mengirim: "Ada?" | vi=Mười một giờ đêm, sếp nhắn: "Có đó không?"
+主管 說 「 不 急/A 」 ， 意思 是 「 現在 就 要 」 。 | When the boss says "no rush," it means "I need it now." | id=Atasan bilang "tidak buru-buru", artinya "harus sekarang". | vi=Sếp nói "không gấp", nghĩa là "cần ngay bây giờ".
+我 看到 主管 的 訊息/N ， 假裝/V 沒 看到 。 | I saw the boss's message and pretended I hadn't. | id=Saya lihat pesan atasan, lalu pura-pura tidak lihat. | vi=Tôi thấy tin nhắn của sếp, rồi giả vờ như chưa thấy.
+「 有空 嗎 ？ 」 是 世界 上 最 可怕/A 的 一 句 話 。 | "Got a minute?" is the scariest question in the world. | id="Ada waktu sebentar?" adalah kalimat paling menakutkan di dunia. | vi="Rảnh không?" là câu đáng sợ nhất trên đời.
+放假 的 時候 ， 主管 也 在 群組/N 裡 。 | Even on holiday, the boss is in the group chat. | id=Waktu libur pun, atasan tetap ada di grup. | vi=Ngày nghỉ mà sếp vẫn ở trong nhóm chat.
+主管 只 回 了 「 嗯 」 ， 我 研究/V 了 一 個 小時 。 | The boss only replied "Mm," and I spent an hour analysing it. | id=Atasan cuma membalas "hmm", saya analisis selama satu jam. | vi=Sếp chỉ trả lời "ừm", tôi nghiên cứu suốt một tiếng.
+我 的 手機 一 震動/V ， 我 的 心 也 一起 震動 。 | When my phone vibrates, my heart vibrates too. | id=Begitu HP saya bergetar, hati saya ikut bergetar. | vi=Điện thoại vừa rung, tim tôi cũng rung theo.
+主管 說 「 辛苦 了 」 ， 後面 一定 還 有 工作/N 。 | When the boss says "thanks for your hard work," there's always more work coming. | id=Kalau atasan bilang "terima kasih atas kerja kerasnya", pasti masih ada pekerjaan lagi. | vi=Sếp nói "vất vả rồi", phía sau chắc chắn còn việc nữa.
+
+## fun | 辦公室 | 辦公室生存術 | Office survival
+看起來 很 忙/A ， 是 一 種 技術/N 。 | Looking busy is a skill. | id=Kelihatan sibuk itu sebuah keahlian. | vi=Trông có vẻ bận rộn là một kỹ năng.
+我 的 抽屜/N 裡 有 零食 、 咖啡 和 止痛藥/N 。 | My drawer has snacks, coffee and painkillers. | id=Laci saya isinya camilan, kopi, dan obat pereda nyeri. | vi=Ngăn kéo của tôi có đồ ăn vặt, cà phê và thuốc giảm đau.
+冷氣/N 太 冷 ， 我 在 辦公室 穿 外套/N 。 | The AC is so cold that I wear a jacket in the office. | id=AC-nya terlalu dingin, saya pakai jaket di kantor. | vi=Máy lạnh lạnh quá, tôi mặc áo khoác trong văn phòng.
+同事 的 生日 蛋糕/N ， 是 我 一 天 最 快樂/A 的 時間 。 | A colleague's birthday cake is the happiest moment of my day. | id=Kue ulang tahun rekan kerja adalah saat paling bahagia dalam sehari. | vi=Bánh sinh nhật của đồng nghiệp là khoảnh khắc vui nhất trong ngày của tôi.
+只要 拿 著{zhe} 文件/N 走來走去 ， 大家 都 覺得 你 很 忙 。 | As long as you walk around carrying papers, everyone thinks you're busy. | id=Asal jalan mondar-mandir sambil bawa dokumen, semua orang mengira kamu sibuk. | vi=Chỉ cần cầm giấy tờ đi qua đi lại, ai cũng nghĩ bạn rất bận.
+午休/N 的 時候 ， 辦公室 安靜/A 得{de} 像 圖書館/N 。 | During the lunch break, the office is as quiet as a library. | id=Waktu istirahat siang, kantor sepi seperti perpustakaan. | vi=Giờ nghỉ trưa, văn phòng yên tĩnh như thư viện.
+我 不 是 在 玩/V 手機 ， 我 在 「 研究 市場 」 。 | I'm not playing on my phone. I'm "doing market research." | id=Saya bukan main HP, saya sedang "riset pasar". | vi=Tôi không chơi điện thoại, tôi đang "nghiên cứu thị trường".
+每 天 最 重要 的 決定/N ： 午餐/N 吃 什麼 。 | The most important decision every day: what to have for lunch. | id=Keputusan paling penting setiap hari: makan siang apa. | vi=Quyết định quan trọng nhất mỗi ngày: trưa nay ăn gì.
+
+## fun | 辦公室 | 印表機的脾氣 | The printer has moods
+印表機/N 只 在 我 很 急 的 時候 壞掉/V 。 | The printer only breaks when I'm in a hurry. | id=Printer hanya rusak waktu saya sedang buru-buru. | vi=Máy in chỉ hỏng đúng lúc tôi đang gấp.
+我 按 了 列印/V ， 印表機 開始 思考/V 人生/N 。 | I clicked print, and the printer started pondering life. | id=Saya klik cetak, printernya mulai merenungkan hidup. | vi=Tôi bấm in, máy in bắt đầu suy ngẫm về cuộc đời.
+我 印 一 張 ， 它 給 我 二十 張 。 | I printed one page and it gave me twenty. | id=Saya cetak satu lembar, dia kasih saya dua puluh. | vi=Tôi in một tờ, nó in cho tôi hai mươi tờ.
+卡紙/V 了 ， 我 跟 印表機 吵架/V 。 | Paper jam. Now I'm arguing with the printer. | id=Kertasnya macet, saya bertengkar dengan printer. | vi=Kẹt giấy rồi, tôi cãi nhau với máy in.
+沒有 人 知道 怎麼 換 墨水/N 。 | Nobody knows how to change the ink. | id=Tidak ada yang tahu cara ganti tinta. | vi=Không ai biết thay mực thế nào.
+電腦 說 「 已 列印 」 ， 印表機 說 「 我 不 知道 」 。 | The computer says "Printed." The printer says "No idea." | id=Komputer bilang "sudah dicetak", printer bilang "saya tidak tahu". | vi=Máy tính nói "đã in", máy in nói "tôi không biết".
+這 台 印表機 比 我 還 早 來 這 家 公司 。 | This printer has been at the company longer than I have. | id=Printer ini sudah lebih dulu ada di perusahaan ini daripada saya. | vi=Cái máy in này vào công ty còn sớm hơn tôi.
+修好/V 印表機 的 人 ， 是 辦公室 的 英雄/N 。 | Whoever fixes the printer is the office hero. | id=Orang yang bisa memperbaiki printer adalah pahlawan kantor. | vi=Người sửa được máy in là anh hùng của văn phòng.
+
+## fun | 辦公室 | 下班前五分鐘 | Five minutes before quitting time
+下班 前 五 分鐘 ， 主管 說 「 我們 聊 一下 」 。 | Five minutes before quitting time, the boss says, "Let's have a quick chat." | id=Lima menit sebelum pulang, atasan bilang "Kita ngobrol sebentar." | vi=Năm phút trước giờ tan làm, sếp nói "Mình nói chuyện chút nhé."
+五 點 五十九 分 ， 我 的 包包/N 已經 背{bēi}/V 好 了 。 | At 5:59, my bag is already on my shoulder. | id=Jam lima lewat lima puluh sembilan, tas saya sudah di punggung. | vi=Năm giờ năm mươi chín phút, tôi đã đeo cặp sẵn sàng.
+下班 的 時候 ， 我 走路 比 跑步/V 還 快 。 | At quitting time, I walk faster than I run. | id=Waktu pulang kerja, saya jalan lebih cepat daripada lari. | vi=Giờ tan làm, tôi đi bộ còn nhanh hơn chạy.
+電腦 關機/V 的 聲音/N ， 是 最 好聽/A 的 音樂/N 。 | The sound of the computer shutting down is the sweetest music. | id=Suara komputer dimatikan adalah musik paling merdu. | vi=Tiếng máy tính tắt là bản nhạc hay nhất.
+「 你 明天 可以 早 一點 來 嗎 ？ 」 我 假裝/V 沒 聽到 。 | "Can you come in a bit early tomorrow?" I pretended not to hear. | id="Besok bisa datang lebih pagi?" Saya pura-pura tidak dengar. | vi="Mai bạn đến sớm một chút được không?" Tôi giả vờ không nghe thấy.
+星期五 下午 ， 每 個 人 都 在 看 時間/N 。 | On Friday afternoons, everyone is watching the clock. | id=Jumat sore, semua orang sedang melihat jam. | vi=Chiều thứ Sáu, ai cũng nhìn đồng hồ.
+我 準時 下班 ， 同事 看 我 像 看 英雄/N 。 | I left on time, and my colleagues looked at me like a hero. | id=Saya pulang tepat waktu, rekan kerja memandang saya seperti pahlawan. | vi=Tôi tan làm đúng giờ, đồng nghiệp nhìn tôi như nhìn anh hùng.
+下班 後 ， 我 的 手機 自動 變成 「 請 勿 打擾/V 」 。 | After work, my phone switches itself to "Do not disturb." | id=Setelah pulang kerja, HP saya otomatis jadi "jangan ganggu". | vi=Sau giờ làm, điện thoại tôi tự động chuyển sang "Không làm phiền".
+
+## fun | 辦公室 | 面試大考驗 | The interview ordeal
+面試官/N 問 我 的 缺點/N ， 我 說 「 太 認真/A 」 。 | The interviewer asked about my weaknesses. I said, "I work too hard." | id=Pewawancara tanya kekurangan saya, saya jawab "terlalu rajin". | vi=Người phỏng vấn hỏi khuyết điểm của tôi, tôi nói "quá chăm chỉ".
+「 你 五 年 後 想 做 什麼 ？ 」 「 坐 你 的 位子/N 。 」 | "Where do you see yourself in five years?" "In your chair." | id="Lima tahun lagi kamu mau jadi apa?" "Duduk di kursi Anda." | vi="Năm năm nữa bạn muốn làm gì?" "Ngồi vào ghế của anh."
+我 練習/V 了 一 個 晚上 ， 一 緊張/A 就 全部 忘記 。 | I practised all night, and the moment I got nervous I forgot everything. | id=Saya latihan semalaman, begitu gugup langsung lupa semuanya. | vi=Tôi tập cả buổi tối, vừa căng thẳng là quên sạch.
+履歷/N 上 寫 「 電腦 很 好 」 ， 其實 我 只 會 開機/V 。 | My résumé says "great with computers." Actually, I can only turn one on. | id=Di CV tertulis "jago komputer", padahal saya cuma bisa menyalakannya. | vi=Trong sơ yếu lý lịch ghi "giỏi máy tính", thật ra tôi chỉ biết bật máy.
+面試 的 時候 ， 我 的 手 一直 流汗/V 。 | During the interview, my hands wouldn't stop sweating. | id=Waktu wawancara, tangan saya terus berkeringat. | vi=Lúc phỏng vấn, tay tôi cứ đổ mồ hôi.
+他們 說 「 我們 會 通知/V 你 」 ， 我 等 了 三 個 月 。 | They said, "We'll let you know." I've been waiting three months. | id=Mereka bilang "nanti kami kabari", saya sudah menunggu tiga bulan. | vi=Họ nói "chúng tôi sẽ thông báo", tôi đã chờ ba tháng rồi.
+視訊 面試/N ， 我 上面 穿 西裝/N ， 下面 穿 短褲/N 。 | Video interview: suit on top, shorts on the bottom. | id=Wawancara video: atasnya pakai jas, bawahnya pakai celana pendek. | vi=Phỏng vấn qua video: bên trên mặc vest, bên dưới mặc quần đùi.
+面試官 問 我 有 沒有 問題/N ， 我 問 「 午餐 吃 什麼 ？ 」 | The interviewer asked if I had any questions. I asked, "What's for lunch?" | id=Pewawancara tanya apa saya punya pertanyaan, saya tanya "Makan siangnya apa?" | vi=Người phỏng vấn hỏi tôi có câu hỏi gì không, tôi hỏi "Trưa nay ăn gì?"

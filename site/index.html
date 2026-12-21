@@ -217,6 +217,7 @@ header .wrap{padding-top:56px}
     <button class="tile" data-go="kids"><b data-t="tKids">Talking to kids</b><span class="zh">跟小孩說話</span><small data-t="tKidsD">Mornings, mealtimes, playing safely, bedtime</small></button>
     <button class="tile" data-go="complaining"><b data-t="tComplain">Complaining</b><span class="zh">抱怨</span><small data-t="tComplainD">Work, weather, traffic and everyday annoyances</small></button>
     <button class="tile" data-go="swearing"><b data-t="tSwear">Swear words</b><span class="zh">實用髒話</span><small data-t="tSwearD">What people really say — and when not to say it</small></button>
+    <button class="tile" data-go="office"><b data-t="tOffice">Office work</b><span class="zh">辦公室</span><small data-t="tOfficeD">Meetings, emails, your boss, colleagues, leave, interviews, the printer</small></button>
     <button class="tile" data-go="food"><b data-t="tFood">Food</b><span class="zh">食物</span><small data-t="tFoodD">Meat, vegetables, fruit, snacks, the market, ordering food and drinks</small></button>
     <button class="tile" data-go="motivation"><b data-t="tMotiv">Daily motivation</b><span class="zh">每日激勵</span><small data-t="tMotivD">Morning pep talks, not giving up, believing in yourself, work and study</small></button>
   </div>
@@ -583,7 +584,7 @@ footer p{margin:4px 0;max-width:110ch}
 {
 const $ = id => document.getElementById(id);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const CATS = [['日常生活','Daily life'],['工廠','Factory'],['金融','Finance'],['醫療','Health & medical'],['搭訕約會','Flirting & dating'],['朋友問候','Friends'],['阿嬤語錄','Things Grandma says'],['跟小孩說話','Talking to kids'],['抱怨','Complaining'],['實用髒話','Swear words'],['每日激勵','Daily motivation'],['食物','Food']];
+const CATS = [['日常生活','Daily life'],['工廠','Factory'],['金融','Finance'],['醫療','Health & medical'],['搭訕約會','Flirting & dating'],['朋友問候','Friends'],['阿嬤語錄','Things Grandma says'],['跟小孩說話','Talking to kids'],['抱怨','Complaining'],['實用髒話','Swear words'],['每日激勵','Daily motivation'],['食物','Food'],['辦公室','Office work']];
 const LEVELS = ['1','1*','2','2*','3','3*','4','4*','5','6','7','表外'];
 const LVN = l => l === '表外' ? 8 : parseInt(l) + (l.includes('*') ? .5 : 0);
 const LVNAME = l => l === '表外' ? T('beyond') : (LVN(l) < 4 ? T('lvBasic') : LVN(l) < 6 ? T('lvInter') : T('lvAdv')) + (st.lang === 'zh' ? ' 第' + l + '級' : '');
@@ -609,7 +610,7 @@ const I18N = {
   pos:{V:'verb', N:'noun', A:'adjective', '其他':'other', PN:'proper noun'},
   intQ:'What do you want to use Chinese for? Pick up to 3.', intGo:'Continue', intSkip:'Skip — surprise me', intEdit:'Edit', intClear:'Clear my interests',
   funT:'Make it funny', funD:'Every sentence becomes a joke', yourTopics:'Your topics:', allTopics:'All topics',
-  intNames:{daily:['Daily life','生活'], factory:['Work in a factory','工廠'], money:['Money & banking','金融'], health:['Health & doctors','醫療'], dating:['Dating & flirting','約會'], friends:['Making friends','朋友'], family:['Family','家人'], local:['Talk like a local','道地說法'], motivation:['Daily motivation','激勵']},
+  intNames:{daily:['Daily life','生活'], factory:['Work in a factory','工廠'], office:['Work in an office','辦公室'], money:['Money & banking','金融'], health:['Health & doctors','醫療'], dating:['Dating & flirting','約會'], friends:['Making friends','朋友'], family:['Family','家人'], local:['Talk like a local','道地說法'], motivation:['Daily motivation','激勵']},
   tabProg:'Progress', vaultTitle:'Saved sentences', vaultExport:'Make a worksheet from this list', vLikedD:'Sentences you loved', vSavedD:'Sentences to practise',
   vLikedN:n => `Liked (${n})`, vSavedN:n => `Saved (${n})`, likedEmpty:'Nothing liked yet. Tap the heart on a card to keep it here.',
   progTitle:'Your progress', pDays:'Last 14 days', pGot:'Understood', pAgain:'See again', pTopics:'By topic', pLevels:'By level', pType:'Typing practice', pBadges:'Milestones',
@@ -642,6 +643,7 @@ const I18N = {
   tKids:'Talking to kids', tKidsD:'Mornings, mealtimes, playing safely, bedtime',
   tMotiv:'Daily motivation', tMotivD:'Morning pep talks, not giving up, believing in yourself, work and study',
   tFood:'Food', tFoodD:'Meat, vegetables, fruit, snacks, the market, ordering food and drinks',
+  tOffice:'Office work', tOfficeD:'Meetings, emails, your boss, colleagues, leave, interviews, the printer',
   tComplain:'Complaining', tComplainD:'Work, weather, traffic and everyday annoyances', tSwear:'Swear words', tSwearD:'What people really say — and when not to say it',
   back:'← All topics', choose:'Choose what you want to practise:', shuffle:'Shuffle again', toExport:'Make a worksheet', randTitle:'Random',
   listen:'Listen (Chinese only)', speed:'Voice speed', sp1:'Normal', sp2:'Slow', sp3:'Very slow',
@@ -671,7 +673,7 @@ const I18N = {
   scan:'Scan to listen', tap:'Tap to listen', slowBtn:'Slow', notFound:'Sentence not found.',
   pyRow:'Pinyin above every practice cell', h_pyRow:'Prints the pinyin above each practice square, so learners see how to say every character while they write it, not only in the model sentence.',
   wsLang:'Translation line', wl_en:'English only', wl_id:'Bahasa Indonesia + English', wl_vi:'Tiếng Việt + English', soon:' (coming soon)',
-  cats:{'日常生活':'Daily life','工廠':'Factory','金融':'Finance','醫療':'Health & medical','搭訕約會':'Flirting & dating','朋友問候':'Friends','阿嬤語錄':'Things Grandma says','跟小孩說話':'Talking to kids','抱怨':'Complaining','實用髒話':'Swear words', '每日激勵':'Daily motivation', '食物':'Food'},
+  cats:{'日常生活':'Daily life','工廠':'Factory','金融':'Finance','醫療':'Health & medical','搭訕約會':'Flirting & dating','朋友問候':'Friends','阿嬤語錄':'Things Grandma says','跟小孩說話':'Talking to kids','抱怨':'Complaining','實用髒話':'Swear words', '每日激勵':'Daily motivation', '食物':'Food', '辦公室':'Office work'},
   lvWord:'Level', wsStrokes:n => `${n} strokes`, wsName:'Name', wsDate:'Date', wsBeyond:'Beyond TBCL', wsTitleDef:'Chinese Writing Practice', langName:'English',
   h_wsLang:'English is always printed. If you add a second language, it prints on the line directly above the English line, for sentences and for character meanings. The English line stays where it is.'},
  id:{vStd:'Standar', vFun:'Super lucu', topic:'Topik', subtopic:'Subtopik', level:'Level', selAll:'Pilih semua yang tampil', selNone:'Hapus pilihan',
@@ -692,7 +694,7 @@ const I18N = {
   pos:{V:'kata kerja', N:'kata benda', A:'kata sifat', '其他':'lainnya', PN:'nama diri'},
   intQ:'Mau pakai bahasa Mandarin untuk apa? Pilih maksimal 3.', intGo:'Lanjut', intSkip:'Lewati — kasih kejutan', intEdit:'Ubah', intClear:'Hapus minat saya',
   funT:'Bikin lucu', funD:'Setiap kalimat jadi lelucon', yourTopics:'Topik kamu:', allTopics:'Semua topik',
-  intNames:{daily:['Kehidupan sehari-hari','生活'], factory:['Kerja di pabrik','工廠'], money:['Uang & bank','金融'], health:['Kesehatan & dokter','醫療'], dating:['Kencan & rayuan','約會'], friends:['Berteman','朋友'], family:['Keluarga','家人'], local:['Bicara seperti orang lokal','道地說法'], motivation:['Motivasi harian','激勵']},
+  intNames:{daily:['Kehidupan sehari-hari','生活'], factory:['Kerja di pabrik','工廠'], office:['Kerja di kantor','辦公室'], money:['Uang & bank','金融'], health:['Kesehatan & dokter','醫療'], dating:['Kencan & rayuan','約會'], friends:['Berteman','朋友'], family:['Keluarga','家人'], local:['Bicara seperti orang lokal','道地說法'], motivation:['Motivasi harian','激勵']},
   tabProg:'Kemajuan', vaultTitle:'Kalimat tersimpan', vaultExport:'Buat lembar latihan dari daftar ini', vLikedD:'Kalimat yang kamu suka', vSavedD:'Kalimat untuk dilatih',
   vLikedN:n => `Disukai (${n})`, vSavedN:n => `Disimpan (${n})`, likedEmpty:'Belum ada yang disukai. Ketuk ikon hati di kartu untuk menyimpannya di sini.',
   progTitle:'Kemajuan kamu', pDays:'14 hari terakhir', pGot:'Paham', pAgain:'Lihat lagi', pTopics:'Per topik', pLevels:'Per level', pType:'Latihan mengetik', pBadges:'Pencapaian',
@@ -725,6 +727,7 @@ const I18N = {
   tKids:'Bicara dengan anak', tKidsD:'Pagi hari, waktu makan, bermain dengan aman, waktu tidur',
   tMotiv:'Motivasi harian', tMotivD:'Semangat pagi, pantang menyerah, percaya diri, kerja dan belajar',
   tFood:'Makanan', tFoodD:'Daging, sayur, buah, camilan, pasar, memesan makanan dan minuman',
+  tOffice:'Kerja kantoran', tOfficeD:'Rapat, email, atasan, rekan kerja, cuti, wawancara, printer',
   tComplain:'Mengeluh', tComplainD:'Kerja, cuaca, lalu lintas, dan kekesalan sehari-hari', tSwear:'Kata kasar', tSwearD:'Yang benar-benar diucapkan orang — dan kapan tidak boleh diucapkan',
   back:'← Semua topik', choose:'Pilih yang ingin kamu latih:', shuffle:'Acak lagi', toExport:'Buat lembar latihan', randTitle:'Acak',
   listen:'Dengarkan (hanya bahasa Mandarin)', speed:'Kecepatan suara', sp1:'Normal', sp2:'Pelan', sp3:'Sangat pelan',
@@ -755,7 +758,7 @@ const I18N = {
   pyRow:'Pinyin di atas setiap kotak latihan', h_pyRow:'Mencetak pinyin di atas setiap kotak latihan, jadi pelajar tahu cara mengucapkan setiap karakter saat menulisnya, bukan hanya di kalimat contoh.',
   wsLang:'Baris terjemahan', wl_en:'Hanya bahasa Inggris', wl_id:'Bahasa Indonesia + Inggris', wl_vi:'Bahasa Vietnam + Inggris', soon:' (segera hadir)',
   h_wsLang:'Bahasa Inggris selalu dicetak. Kalau kamu menambah bahasa kedua, bahasa itu dicetak tepat di atas baris bahasa Inggris, untuk kalimat maupun arti karakter. Baris bahasa Inggris tetap di tempatnya.',
-  cats:{'日常生活':'Kehidupan sehari-hari','工廠':'Pabrik','金融':'Keuangan','醫療':'Kesehatan & medis','搭訕約會':'Rayuan & kencan','朋友問候':'Teman','阿嬤語錄':'Kata-kata nenek','跟小孩說話':'Bicara dengan anak','抱怨':'Mengeluh','實用髒話':'Kata kasar', '每日激勵':'Motivasi harian', '食物':'Makanan'},
+  cats:{'日常生活':'Kehidupan sehari-hari','工廠':'Pabrik','金融':'Keuangan','醫療':'Kesehatan & medis','搭訕約會':'Rayuan & kencan','朋友問候':'Teman','阿嬤語錄':'Kata-kata nenek','跟小孩說話':'Bicara dengan anak','抱怨':'Mengeluh','實用髒話':'Kata kasar', '每日激勵':'Motivasi harian', '食物':'Makanan', '辦公室':'Kerja kantoran'},
   lvWord:'Level', wsStrokes:n => `${n} goresan`, wsName:'Nama', wsDate:'Tanggal', wsBeyond:'Di luar TBCL', wsTitleDef:'Latihan Menulis Mandarin', langName:'Bahasa Indonesia'},
  vi:{vStd:'Tiêu chuẩn', vFun:'Siêu vui', topic:'Chủ đề', subtopic:'Chủ đề con', level:'Cấp độ', selAll:'Chọn tất cả đang hiển thị', selNone:'Bỏ chọn',
   expTitle:'Xuất phiếu luyện tập', mode:'Chế độ', mChar:'Luyện chữ', mCharD:'Mỗi chữ một lần, chữ mẫu ở ô đầu tiên',
@@ -775,7 +778,7 @@ const I18N = {
   pos:{V:'động từ', N:'danh từ', A:'tính từ', '其他':'khác', PN:'danh từ riêng'},
   intQ:'Bạn muốn dùng tiếng Trung để làm gì? Chọn tối đa 3.', intGo:'Tiếp tục', intSkip:'Bỏ qua — cho tôi bất ngờ', intEdit:'Sửa', intClear:'Xóa sở thích của tôi',
   funT:'Làm cho vui', funD:'Câu nào cũng thành chuyện cười', yourTopics:'Chủ đề của bạn:', allTopics:'Tất cả chủ đề',
-  intNames:{daily:['Cuộc sống hằng ngày','生活'], factory:['Làm việc ở nhà máy','工廠'], money:['Tiền & ngân hàng','金融'], health:['Sức khỏe & bác sĩ','醫療'], dating:['Hẹn hò & tán tỉnh','約會'], friends:['Kết bạn','朋友'], family:['Gia đình','家人'], local:['Nói như người bản xứ','道地說法'], motivation:['Động lực mỗi ngày','激勵']},
+  intNames:{daily:['Cuộc sống hằng ngày','生活'], factory:['Làm việc ở nhà máy','工廠'], office:['Làm việc văn phòng','辦公室'], money:['Tiền & ngân hàng','金融'], health:['Sức khỏe & bác sĩ','醫療'], dating:['Hẹn hò & tán tỉnh','約會'], friends:['Kết bạn','朋友'], family:['Gia đình','家人'], local:['Nói như người bản xứ','道地說法'], motivation:['Động lực mỗi ngày','激勵']},
   tabProg:'Tiến độ', vaultTitle:'Câu đã lưu', vaultExport:'Tạo phiếu luyện tập từ danh sách này', vLikedD:'Những câu bạn thích', vSavedD:'Những câu cần luyện',
   vLikedN:n => `Đã thích (${n})`, vSavedN:n => `Đã lưu (${n})`, likedEmpty:'Chưa thích câu nào. Chạm vào trái tim trên thẻ để giữ câu đó ở đây.',
   progTitle:'Tiến độ của bạn', pDays:'14 ngày qua', pGot:'Đã hiểu', pAgain:'Xem lại', pTopics:'Theo chủ đề', pLevels:'Theo cấp độ', pType:'Luyện gõ', pBadges:'Cột mốc',
@@ -808,6 +811,7 @@ const I18N = {
   tKids:'Nói chuyện với trẻ', tKidsD:'Buổi sáng, giờ ăn, chơi an toàn, giờ đi ngủ',
   tMotiv:'Động lực mỗi ngày', tMotivD:'Tiếp năng lượng buổi sáng, không bỏ cuộc, tin vào bản thân, công việc và học tập',
   tFood:'Ẩm thực', tFoodD:'Thịt, rau, trái cây, đồ ăn vặt, đi chợ, gọi món và đồ uống',
+  tOffice:'Công việc văn phòng', tOfficeD:'Họp, email, sếp, đồng nghiệp, nghỉ phép, phỏng vấn, máy in',
   tComplain:'Than phiền', tComplainD:'Công việc, thời tiết, giao thông và những chuyện bực mình hằng ngày', tSwear:'Câu chửi thề', tSwearD:'Những gì người ta thật sự nói — và khi nào không nên nói',
   back:'← Tất cả chủ đề', choose:'Chọn nội dung bạn muốn luyện:', shuffle:'Xáo lại', toExport:'Tạo phiếu luyện tập', randTitle:'Ngẫu nhiên',
   listen:'Nghe (chỉ tiếng Trung)', speed:'Tốc độ giọng đọc', sp1:'Bình thường', sp2:'Chậm', sp3:'Rất chậm',
@@ -838,7 +842,7 @@ const I18N = {
   pyRow:'Pinyin trên mỗi ô luyện tập', h_pyRow:'In pinyin phía trên mỗi ô luyện tập, để người học biết cách đọc từng chữ khi đang viết, không chỉ ở câu mẫu.',
   wsLang:'Dòng bản dịch', wl_en:'Chỉ tiếng Anh', wl_id:'Tiếng Indonesia + tiếng Anh', wl_vi:'Tiếng Việt + tiếng Anh', soon:' (sắp có)',
   h_wsLang:'Tiếng Anh luôn được in. Nếu thêm ngôn ngữ thứ hai, ngôn ngữ đó được in ngay trên dòng tiếng Anh, cho cả câu và nghĩa của chữ. Dòng tiếng Anh vẫn giữ nguyên vị trí.',
-  cats:{'日常生活':'Cuộc sống hằng ngày','工廠':'Nhà máy','金融':'Tài chính','醫療':'Sức khỏe & y tế','搭訕約會':'Tán tỉnh & hẹn hò','朋友問候':'Bạn bè','阿嬤語錄':'Những câu bà hay nói','跟小孩說話':'Nói chuyện với trẻ','抱怨':'Than phiền','實用髒話':'Câu chửi thề', '每日激勵':'Động lực mỗi ngày', '食物':'Ẩm thực'},
+  cats:{'日常生活':'Cuộc sống hằng ngày','工廠':'Nhà máy','金融':'Tài chính','醫療':'Sức khỏe & y tế','搭訕約會':'Tán tỉnh & hẹn hò','朋友問候':'Bạn bè','阿嬤語錄':'Những câu bà hay nói','跟小孩說話':'Nói chuyện với trẻ','抱怨':'Than phiền','實用髒話':'Câu chửi thề', '每日激勵':'Động lực mỗi ngày', '食物':'Ẩm thực', '辦公室':'Công việc văn phòng'},
   lvWord:'Cấp', wsStrokes:n => `${n} nét`, wsName:'Họ tên', wsDate:'Ngày', wsBeyond:'Ngoài TBCL', wsTitleDef:'Luyện Viết Chữ Hán', langName:'Tiếng Việt'},
  zh:{vStd:'一般版', vFun:'爆笑版', topic:'主題', subtopic:'子題', level:'等級', selAll:'全選目前列表', selNone:'清除勾選',
   expTitle:'匯出練習頁', mode:'模式', mChar:'單字練習', mCharD:'每個字一次，不重複；範字在最左格',
@@ -857,7 +861,7 @@ const I18N = {
   pos:{V:'動詞', N:'名詞', A:'形容詞', '其他':'其他', PN:'專有名詞'},
   intQ:'你想用中文做什麼？最多選 3 個。', intGo:'開始', intSkip:'略過，隨便來', intEdit:'修改', intClear:'清空我的興趣',
   funT:'搞笑模式', funD:'每一句都變成笑話', yourTopics:'你的主題：', allTopics:'全部主題',
-  intNames:{daily:['生活','Daily life'], factory:['工廠','Work in a factory'], money:['金融','Money & banking'], health:['醫療','Health & doctors'], dating:['搭訕約會','Dating & flirting'], friends:['交朋友','Making friends'], family:['家人','Family'], local:['道地說法','Talk like a local'], motivation:['激勵','Daily motivation']},
+  intNames:{daily:['生活','Daily life'], factory:['工廠','Work in a factory'], office:['辦公室','Office work'], money:['金融','Money & banking'], health:['醫療','Health & doctors'], dating:['搭訕約會','Dating & flirting'], friends:['交朋友','Making friends'], family:['家人','Family'], local:['道地說法','Talk like a local'], motivation:['激勵','Daily motivation']},
   tabProg:'學習紀錄', vaultTitle:'收藏的句子', vaultExport:'把這個清單做成練習頁', vLikedD:'你喜歡的句子', vSavedD:'要練習的句子',
   vLikedN:n => `喜歡（${n}）`, vSavedN:n => `收藏（${n}）`, likedEmpty:'還沒有喜歡的句子。在卡片上按愛心就會出現在這裡。',
   progTitle:'學習紀錄', pDays:'最近 14 天', pGot:'看懂', pAgain:'再一次', pTopics:'各主題', pLevels:'各程度', pType:'打字練習', pBadges:'里程碑',
@@ -890,6 +894,7 @@ const I18N = {
   tKids:'跟小孩說話', tKidsD:'起床上學、吃飯、玩耍安全、睡前',
   tMotiv:'每日激勵', tMotivD:'早安打氣、努力堅持、相信自己、工作和學中文加油',
   tFood:'食物', tFoodD:'肉類、蔬菜、水果、點心、市場買菜、點餐和點飲料',
+  tOffice:'辦公室', tOfficeD:'開會、Email、跟主管報告、同事、請假出差、面試、印表機',
   tComplain:'抱怨', tComplainD:'工作、天氣、交通、生活小事', tSwear:'實用髒話', tSwearD:'大家真正會說的話，以及什麼時候不能說',
   back:'← 回首頁', choose:'選一個你想練習的子題：', shuffle:'再抽一次', toExport:'做成練習頁', randTitle:'隨機',
   listen:'朗讀（只念中文）', speed:'朗讀速度', sp1:'正常', sp2:'慢', sp3:'很慢',
@@ -970,11 +975,11 @@ let D = null, fontB64 = null, dlNs = null;
 const hasTr = l => !!D && (D.S.some(s => s.x && s.x[l]) || Object.values(D.C).some(c => c[5] && c[5][l]));
 
 const WSL = [['', 'wl_en'], ['id', 'wl_id'], ['vi', 'wl_vi']];
-const ROUTES = {'daily-life':'日常生活', factory:'工廠', finance:'金融', medical:'醫療', flirting:'搭訕約會', friends:'朋友問候', grandma:'阿嬤語錄', kids:'跟小孩說話', complaining:'抱怨', swearing:'實用髒話', motivation:'每日激勵', food:'食物'};
+const ROUTES = {'daily-life':'日常生活', factory:'工廠', finance:'金融', medical:'醫療', flirting:'搭訕約會', friends:'朋友問候', grandma:'阿嬤語錄', kids:'跟小孩說話', complaining:'抱怨', swearing:'實用髒話', motivation:'每日激勵', food:'食物', office:'辦公室'};
 const DEF_BASE = (/^https?:$/.test(location.protocol) && !window.claude && !/claude/.test(location.hostname)) ? location.origin + location.pathname : 'https://chinese-sentence-reader.pages.dev/';
 const BANDS = [[1, 2.5], [3, 3.5], [4, 4.5], [5, 9]];
-const INTS = {daily:['日常生活','食物'], factory:['工廠'], money:['金融'], health:['醫療'], dating:['搭訕約會'], friends:['朋友問候'], family:['阿嬤語錄','跟小孩說話'], local:['抱怨','實用髒話'], motivation:['每日激勵']};
-const INT_ICONS = {"daily": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><path d=\"M14 48L50 16l36 32\" fill=\"#e4572e\" stroke=\"#1b1a19\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"22\" y=\"46\" width=\"56\" height=\"40\" fill=\"#fff3d6\" stroke=\"#1b1a19\" stroke-width=\"3\"/><rect x=\"42\" y=\"60\" width=\"16\" height=\"26\" fill=\"#b9775a\" stroke=\"#1b1a19\" stroke-width=\"3\"/></svg>", "factory": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><path d=\"M10 86V46l20 12V46l20 12V46l20 12V22h12v64z\" fill=\"#9fb8d6\" stroke=\"#1b1a19\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"18\" y=\"66\" width=\"10\" height=\"10\" fill=\"#fff59d\"/><rect x=\"38\" y=\"66\" width=\"10\" height=\"10\" fill=\"#fff59d\"/><rect x=\"58\" y=\"66\" width=\"10\" height=\"10\" fill=\"#fff59d\"/><path d=\"M76 16c4-6 10 0 14-6\" stroke=\"#999\" stroke-width=\"3\" fill=\"none\"/></svg>", "money": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><rect x=\"10\" y=\"28\" width=\"80\" height=\"44\" rx=\"6\" fill=\"#7bc67e\" stroke=\"#1b1a19\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"50\" r=\"12\" fill=\"#bfe6c0\" stroke=\"#1b1a19\" stroke-width=\"3\"/><text x=\"50\" y=\"56\" font-size=\"16\" text-anchor=\"middle\" font-family=\"Arial\" font-weight=\"700\" fill=\"#1b1a19\">$</text></svg>", "health": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><rect x=\"16\" y=\"16\" width=\"68\" height=\"68\" rx=\"14\" fill=\"#fff\" stroke=\"#1b1a19\" stroke-width=\"3\"/><path d=\"M50 30v40M30 50h40\" stroke=\"#e53935\" stroke-width=\"12\"/></svg>", "dating": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><path d=\"M50 84S14 62 14 36a18 18 0 0 1 36-6 18 18 0 0 1 36 6c0 26-36 48-36 48z\" fill=\"#e53935\" stroke=\"#1b1a19\" stroke-width=\"3\"/></svg>", "friends": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><path d=\"M14 22h72v44H44L26 82V66H14z\" fill=\"#fff\" stroke=\"#1b1a19\" stroke-width=\"3\" stroke-linejoin=\"round\"/><circle cx=\"34\" cy=\"44\" r=\"4\" fill=\"#1b1a19\"/><circle cx=\"50\" cy=\"44\" r=\"4\" fill=\"#1b1a19\"/><circle cx=\"66\" cy=\"44\" r=\"4\" fill=\"#1b1a19\"/></svg>", "family": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><circle cx=\"50\" cy=\"30\" r=\"14\" fill=\"#f3d9b1\" stroke=\"#1b1a19\" stroke-width=\"3\"/><path d=\"M22 88c0-20 12-32 28-32s28 12 28 32z\" fill=\"#6fa8dc\" stroke=\"#1b1a19\" stroke-width=\"3\"/></svg>", "local": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><circle cx=\"50\" cy=\"50\" r=\"34\" fill=\"#f5c542\" stroke=\"#1b1a19\" stroke-width=\"3\"/><path d=\"M32 42h12M56 42h12\" stroke=\"#1b1a19\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M36 48v16M64 48v16\" stroke=\"#5bb4f0\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M38 70c8-8 16-8 24 0\" stroke=\"#1b1a19\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/></svg>", "motivation": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><circle cx=\"50\" cy=\"62\" r=\"20\" fill=\"#f5c542\" stroke=\"#1b1a19\" stroke-width=\"3\"/><path d=\"M50 22v12M22 62H10M90 62H78M28 40l-8-8M72 40l8-8\" stroke=\"#1b1a19\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M8 86h84\" stroke=\"#1b1a19\" stroke-width=\"4\" stroke-linecap=\"round\"/></svg>"};
+const INTS = {daily:['日常生活','食物'], factory:['工廠'], office:['辦公室'], money:['金融'], health:['醫療'], dating:['搭訕約會'], friends:['朋友問候'], family:['阿嬤語錄','跟小孩說話'], local:['抱怨','實用髒話'], motivation:['每日激勵']};
+const INT_ICONS = {"daily": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><path d=\"M14 48L50 16l36 32\" fill=\"#e4572e\" stroke=\"#1b1a19\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"22\" y=\"46\" width=\"56\" height=\"40\" fill=\"#fff3d6\" stroke=\"#1b1a19\" stroke-width=\"3\"/><rect x=\"42\" y=\"60\" width=\"16\" height=\"26\" fill=\"#b9775a\" stroke=\"#1b1a19\" stroke-width=\"3\"/></svg>", "factory": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><path d=\"M10 86V46l20 12V46l20 12V46l20 12V22h12v64z\" fill=\"#9fb8d6\" stroke=\"#1b1a19\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"18\" y=\"66\" width=\"10\" height=\"10\" fill=\"#fff59d\"/><rect x=\"38\" y=\"66\" width=\"10\" height=\"10\" fill=\"#fff59d\"/><rect x=\"58\" y=\"66\" width=\"10\" height=\"10\" fill=\"#fff59d\"/><path d=\"M76 16c4-6 10 0 14-6\" stroke=\"#999\" stroke-width=\"3\" fill=\"none\"/></svg>", "office": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><rect x=\"22\" y=\"26\" width=\"56\" height=\"38\" rx=\"4\" fill=\"#9cc3e6\" stroke=\"#1b1a19\" stroke-width=\"3\"/><path d=\"M12 72h76l-6 8H18z\" fill=\"#d8d2c8\" stroke=\"#1b1a19\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M32 38h24M32 48h36\" stroke=\"#fff\" stroke-width=\"4\" stroke-linecap=\"round\"/></svg>", "money": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><rect x=\"10\" y=\"28\" width=\"80\" height=\"44\" rx=\"6\" fill=\"#7bc67e\" stroke=\"#1b1a19\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"50\" r=\"12\" fill=\"#bfe6c0\" stroke=\"#1b1a19\" stroke-width=\"3\"/><text x=\"50\" y=\"56\" font-size=\"16\" text-anchor=\"middle\" font-family=\"Arial\" font-weight=\"700\" fill=\"#1b1a19\">$</text></svg>", "health": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><rect x=\"16\" y=\"16\" width=\"68\" height=\"68\" rx=\"14\" fill=\"#fff\" stroke=\"#1b1a19\" stroke-width=\"3\"/><path d=\"M50 30v40M30 50h40\" stroke=\"#e53935\" stroke-width=\"12\"/></svg>", "dating": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><path d=\"M50 84S14 62 14 36a18 18 0 0 1 36-6 18 18 0 0 1 36 6c0 26-36 48-36 48z\" fill=\"#e53935\" stroke=\"#1b1a19\" stroke-width=\"3\"/></svg>", "friends": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><path d=\"M14 22h72v44H44L26 82V66H14z\" fill=\"#fff\" stroke=\"#1b1a19\" stroke-width=\"3\" stroke-linejoin=\"round\"/><circle cx=\"34\" cy=\"44\" r=\"4\" fill=\"#1b1a19\"/><circle cx=\"50\" cy=\"44\" r=\"4\" fill=\"#1b1a19\"/><circle cx=\"66\" cy=\"44\" r=\"4\" fill=\"#1b1a19\"/></svg>", "family": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><circle cx=\"50\" cy=\"30\" r=\"14\" fill=\"#f3d9b1\" stroke=\"#1b1a19\" stroke-width=\"3\"/><path d=\"M22 88c0-20 12-32 28-32s28 12 28 32z\" fill=\"#6fa8dc\" stroke=\"#1b1a19\" stroke-width=\"3\"/></svg>", "local": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><circle cx=\"50\" cy=\"50\" r=\"34\" fill=\"#f5c542\" stroke=\"#1b1a19\" stroke-width=\"3\"/><circle cx=\"38\" cy=\"44\" r=\"4.5\" fill=\"#1b1a19\"/><circle cx=\"62\" cy=\"44\" r=\"4.5\" fill=\"#1b1a19\"/><path d=\"M37 64h26\" stroke=\"#1b1a19\" stroke-width=\"4\" stroke-linecap=\"round\"/></svg>", "motivation": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><circle cx=\"50\" cy=\"62\" r=\"20\" fill=\"#f5c542\" stroke=\"#1b1a19\" stroke-width=\"3\"/><path d=\"M50 22v12M22 62H10M90 62H78M28 40l-8-8M72 40l8-8\" stroke=\"#1b1a19\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M8 86h84\" stroke=\"#1b1a19\" stroke-width=\"4\" stroke-linecap=\"round\"/></svg>"};
 const catInt = c => Object.keys(INTS).find(k => INTS[k].includes(c));
 const st = {seen:{}, log:{}, tst:{beg:{n:0, c:0}, int:{n:0, c:0}}, vTab:'liked', interests:null, boost:{}, tMode:'beg', tTone:true, myLv:-1, liked:[], saved:[], known:{}, again:[], shown:0, qrOn:true, qrBase:'', pyRow:true, lang:'en', rate:'1', lsubs:{}, rand:[], wsLang:'', v:'std', cats:['日常生活'], subs:null, lvMin:'1', lvMax:'表外', sel:[], mode:'char',
   grid:'tian', trace:'4', rows:'1', showSeq:true, showEn:true, traceRow:true, copies:'2',

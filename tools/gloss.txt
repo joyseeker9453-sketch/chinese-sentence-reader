@@ -980,3 +980,42 @@
 解 to untie; understand | id=membuka; memahami | vi=cởi; hiểu
 肺 lung | id=paru-paru | vi=phổi
 正 straight; correct; regular | id=lurus; benar; biasa | vi=thẳng; đúng; bình thường
+議 to discuss | id=membahas | vi=bàn bạc
+論 to discuss; theory | id=membahas; teori | vi=bàn luận; lý luận
+錄 to record | id=mencatat; merekam | vi=ghi chép; ghi
+郵 post; mail | id=pos; surat | vi=bưu điện; thư
+盡 to use up; as … as possible | id=menghabiskan; sebisa mungkin | vi=hết; hết mức
+覆 to reply; cover | id=membalas; menutupi | vi=trả lời; che phủ
+確 certain; true | id=pasti; benar | vi=chắc chắn; đúng
+檔 file | id=berkas | vi=tệp; hồ sơ
+聯 to connect; unite | id=menghubungkan | vi=liên kết
+絡 to connect; net | id=menghubungi; jaringan | vi=liên lạc; mạng
+報 report; newspaper | id=laporan; koran | vi=báo cáo; báo
+您 you (polite) | id=Anda (sopan) | vi=ngài; anh/chị (lịch sự)
+負 to bear; carry | id=memikul; menanggung | vi=gánh; chịu
+責 duty; responsibility | id=tanggung jawab | vi=trách nhiệm
+代 to replace; generation | id=menggantikan; generasi | vi=thay thế; thế hệ
+介 between; to introduce | id=di antara; memperkenalkan | vi=giữa; giới thiệu
+紹 to introduce | id=memperkenalkan | vi=giới thiệu
+概 general; roughly | id=umum; kira-kira | vi=chung; khoảng
+履 shoe; to carry out; (in "résumé") | id=sepatu; menjalankan; (dalam "CV") | vi=giày; thực hiện; (trong "sơ yếu lý lịch")
+歷 history; to experience | id=sejarah; mengalami | vi=lịch sử; trải qua
+紙 paper | id=kertas | vi=giấy
+封 to seal; (for letters) | id=menyegel; (bilangan surat) | vi=niêm phong; (lượng từ thư)
+睜 to open (the eyes) | id=membuka (mata) | vi=mở (mắt)
+裝 to pretend; to install | id=pura-pura; memasang | vi=giả vờ; lắp
+嗯 mm; uh-huh | id=hmm; iya | vi=ừm
+震 to shake; vibrate | id=bergetar | vi=rung
+止 to stop | id=berhenti | vi=dừng; ngừng
+館 building; hall | id=gedung; balai | vi=tòa nhà; quán
+列 row; to list | id=baris; mendaftar | vi=hàng; liệt kê
+架 frame; to quarrel | id=rangka; bertengkar | vi=khung; cãi nhau
+墨 ink | id=tinta | vi=mực
+修 to repair | id=memperbaiki | vi=sửa
+勿 do not | id=jangan | vi=chớ; đừng
+擾 to disturb | id=mengganggu | vi=làm phiền
+官 official; officer | id=pejabat; petugas | vi=quan chức; viên chức
+缺 lacking; short of | id=kurang | vi=thiếu
+其 its; that | id=-nya; itu | vi=của nó; đó
+通 to go through; to notify | id=melewati; memberi tahu | vi=thông qua; thông báo
+視 to look at; video | id=melihat; video | vi=nhìn; video
