@@ -20,5 +20,5 @@
 `site/strokes/*.json` is derived from hanzi-writer-data 2.0.1, which comes from the
 Make Me a Hanzi project (https://github.com/skishore/makemeahanzi) and the Arphic PL
 KaitiM / UKai fonts. Licensed under the Arphic Public License (see `ARPHICPL.TXT`).
-Only characters whose stroke count and stroke directions match the Taiwan (CNS 11643)
-stroke order are included; the rest show the CNS stroke list instead.
+Strokes are reordered to the Taiwan (CNS 11643) stroke order where that can be done without guessing.
+Characters that cannot be matched show the CNS stroke list instead.

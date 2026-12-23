@@ -1678,7 +1678,6 @@ async function renderTeacher(){
       <div class="tinfo">
         <div class="tpy">${esc(K[0])}<button class="say" id="tSayC" aria-label="${esc(T('listen'))}">${spkSVG}</button></div>
         ${gl ? `<div class="tgl">${esc(gl)}</div>` : ''}
-        ${K[1].length ? `<div class="talt"><b>${esc(T('tAlso'))}:</b> ${esc(K[1].join(' · '))}</div>` : ''}
         ${K[5] && K[5].length ? `<div class="talt"><b>${esc(T('tVar'))}:</b> <span class="zh">${esc(K[5].join(' '))}</span></div>` : ''}
         <div class="tmeta"><span>${esc(T('tStrokes')(K[2]))}</span><span>TBCL L${esc(K[4])}</span><span>${esc(TD.B[bi][0])} · ${esc(T('tLessonN')(off + li + 1))} / 365</span></div>
         <div class="tso" id="tSo"${TD.SO && TD.SO.includes(c) ? ' hidden' : ''}><h4>${esc(T('tStrokeOrder'))}</h4><div class="tseq">${seq}</div></div>
@@ -2153,7 +2152,7 @@ $('list').addEventListener('change', e => {
   const i = +e.target.dataset.i; if(isNaN(i)) return;
   st.sel = e.target.checked ? [...st.sel, i] : st.sel.filter(x => x !== i); updateCount(); syncForm(); save(); snap();
 });
-for(const [id, v] of [['vStd','std'],['vFun','fun']]) $(id).onclick = () => { if(st.v !== v){ st.v = v; st.subs = null; st.sel = []; st.rand = []; sess.cur = -1; renderAll(); if(!$('learn').classList.contains('hide')) renderLearn(); if(!$('swipeView').classList.contains('hide')) renderSwipe(); if(!$('typeView').classList.contains('hide')){ tsess.cur = -1; renderTyping(); } snap(); } };
+for(const [id, v] of [['vStd','std'],['vFun','fun']]) $(id).onclick = () => { if(st.v !== v){ st.v = v; st.subs = null; st.sel = []; st.rand = []; sess.cur = -1; renderAll(); if(!$('learn').classList.contains('hide')) renderLearn(); if(!$('swipeView').classList.contains('hide')) renderSwipe(); if(!$('typeView').classList.contains('hide')){ tsess.cur = -1; renderTyping(); } if(!$('teachView').classList.contains('hide')) renderTeacher(); snap(); } };
 // never persist the in-progress picker state
 const _save0 = save;
 $('aShare').onclick = () => openShare(sess.cur);
