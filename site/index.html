@@ -39,6 +39,18 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Source Sans 
 .tgl{font-size:15px;color:var(--mute);margin-top:6px}
 .talt{font-size:20px;margin-top:8px}
 .talt b{font-weight:700}
+.tals summary{cursor:pointer;display:inline-block;font-size:15px;color:var(--mute);list-style-position:inside}
+.tals[open] summary{color:var(--ink)}
+.tals[open] summary b::after{content:':'}
+.tread{font:inherit;font-size:20px;padding:4px 12px;margin:4px 4px 0 0;border:1.5px solid var(--line);border-radius:999px;background:var(--card);cursor:pointer}
+.tread small{font-size:12px;color:var(--mute)}
+.tread[aria-pressed=true]{border-color:var(--acc);color:var(--acc)}
+.treadx{font-size:20px;color:var(--mute);margin-right:8px}
+.treadl{margin:10px 0 0;padding-left:0;list-style:none}
+.treadl .tsent::before{content:none}
+.treadl li{display:flex;align-items:center;gap:10px;margin:6px 0}
+.treadl .tsent{font-size:30px}
+.treadl .tsent rt{font-size:13px}
 .tmeta{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
 .tmeta span{border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:15px}
 .tso h4{margin:6px 0 8px;font-size:15px;color:var(--mute)}
@@ -1632,6 +1644,17 @@ function tSentHTML(s, forms, lno){
   return out.join('');
 }
 const tKey = c => st.v + c;
+// sentences where character c is read as r (current version, within the lesson's length limit)
+function tReadSents(c, r, lno){
+  const forms = tForms(c), ix = tIndex(), cap = tLenCap(lno), out = [], seen = new Set();
+  for(const f of forms) for(const i of (ix[f] || [])){
+    if(seen.has(i)) continue; seen.add(i);
+    const s = D.S[i]; if(s.v !== st.v || tHz(i) > cap) continue;
+    if(s.t.some(t => t.length > 1 && [...t[0]].some((ch, k) => forms.includes(ch) && (t[1].split(' ')[k] || '').toLowerCase() === r.toLowerCase()))) out.push(i);
+  }
+  return out.sort((a, b) => (tNew(a, lno) - tNew(b, lno)) || (tLen(a) - tLen(b)));
+}
+let tRead = null;
 function tIds(c){ const k = tKey(c), lno = tLno(), cap = tLenCap(lno); return (st.tPick[k] || tDefault(c)).filter(id => IDX[id] !== undefined && tHz(IDX[id]) <= cap && (!st.tStrict || !tNew(IDX[id], lno))).slice(0, tMax(lno)); }
 function speakText(text, btn){
   stopAll(); if(!TTS){ voiceNote(); return; }
@@ -1659,6 +1682,9 @@ async function renderTeacher(){
   $('tPos').textContent = T('tPosTxt')(pos + 1, TD.flat.length);
   const gl = D.C[c] ? ((D.C[c][5] && D.C[c][5][TL()]) || D.C[c][4]) : '';
   const seq = [...(K[3] || '')].map((d, k) => `<div><b class="zh">${SEQG[d] || d}</b><i>${k + 1}</i></div>`).join('');
+  if(tRead && tRead[0] !== c) tRead = null;
+  const readN = {}; for(const r of K[1]){ const x = tReadSents(c, r, off + li + 1).slice(0, 6); if(x.length) readN[r] = x; }
+  if(tRead && !readN[tRead[1]]) tRead = null;
   const ids = tIds(c), all = tCands(c), lno = off + li + 1, hw = (st.tHw[lno] || []).filter(id => IDX[id] !== undefined);
   const rest = all.filter(i => !ids.includes(D.S[i].id)).sort((a, b) => (tNew(a, lno) - tNew(b, lno)) || (D.S[a].n - D.S[b].n) || (tLen(a) - tLen(b)));
   const tops = [...new Set(rest.map(i => D.S[i].c))];
@@ -1678,6 +1704,7 @@ async function renderTeacher(){
       <div class="tinfo">
         <div class="tpy">${esc(K[0])}<button class="say" id="tSayC" aria-label="${esc(T('listen'))}">${spkSVG}</button></div>
         ${gl ? `<div class="tgl">${esc(gl)}</div>` : ''}
+        ${K[1].length ? `<details class="talt tals"${tRead && tRead[0] === c ? ' open' : ''}><summary><b>${esc(T('tAlso'))}</b></summary> ${K[1].map(r => readN[r] ? `<button class="tread" data-tread="${esc(r)}" aria-pressed="${!!(tRead && tRead[0] === c && tRead[1] === r)}">${esc(r)} <small>(${readN[r].length})</small></button>` : `<span class="treadx">${esc(r)}</span>`).join(' ')}${tRead && tRead[0] === c ? `<ol class="treadl">${readN[tRead[1]].map(i => `<li><span class="tsent zh">${tSentHTML(D.S[i], forms, lno)}</span><button class="say" data-say="${i}" aria-label="${esc(T('listen'))}">${spkSVG}</button></li>`).join('')}</ol>` : ''}</details>` : ''}
         ${K[5] && K[5].length ? `<div class="talt"><b>${esc(T('tVar'))}:</b> <span class="zh">${esc(K[5].join(' '))}</span></div>` : ''}
         <div class="tmeta"><span>${esc(T('tStrokes')(K[2]))}</span><span>TBCL L${esc(K[4])}</span><span>${esc(TD.B[bi][0])} · ${esc(T('tLessonN')(off + li + 1))} / 365</span></div>
         <div class="tso" id="tSo"${TD.SO && TD.SO.includes(c) ? ' hidden' : ''}><h4>${esc(T('tStrokeOrder'))}</h4><div class="tseq">${seq}</div></div>
@@ -1702,6 +1729,7 @@ async function renderTeacher(){
   };
   for(const sel of document.querySelectorAll('[data-trep]')) sel.onchange = e => {
     if(e.target.value === '') return; const ids2 = tIds(c); ids2[+e.target.dataset.trep] = D.S[+e.target.value].id; st.tPick[tKey(c)] = ids2; save(); snap(); renderTeacher(); };
+  for(const b of document.querySelectorAll('[data-tread]')) b.onclick = () => { const r = b.dataset.tread; tRead = tRead && tRead[1] === r ? null : [c, r]; renderTeacher(); if(tRead) document.querySelector('.tals').open = true; };
   $('tStrict').onclick = () => { st.tStrict = !st.tStrict; save(); snap(); renderTeacher(); };
   if($('tTopic')) $('tTopic').onchange = e => { tTopic = e.target.value; renderTeacher(); };
   if($('tAddSel')) $('tAddSel').onchange = e => {
