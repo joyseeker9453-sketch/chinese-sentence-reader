@@ -77,3 +77,9 @@
 - 產生方式：`tools/teacher_build.py`（需要 chars.xlsx、lex.json、data.json 和全字庫 Properties），輸出 `site/teacher.json`
 - 字型：`site/kaiT.woff2` 收錄全部 3,100 字，只有打開老師版才會下載
 
+
+### 教學用（For teaching）補充
+- 大字上的筆順數字：資料來自 Make Me a Hanzi（Arphic Public License，見 licenses/）。只收筆畫數和每一筆方向都符合台灣（全字庫）筆順的字，共 1,798/3,100 字；其餘字顯示全字庫的筆順清單。重建：`cd tools && python3 strokes_build.py`。
+- 例句：每句旁邊有「替換成…」下拉選單，可先選主題再挑句子；底部可以加句。句長上限在所有地方都會套用。
+- 灰色字＝到這一課還沒教過的字；還沒教的字越少的句子排越前面。「只用已教過的字」開關打開後只留全部字都教過的句子。
+- 點句子裡任何一個字會跳出：拼音、發音、意思（依網站語言）、所在的詞、第幾課教。
