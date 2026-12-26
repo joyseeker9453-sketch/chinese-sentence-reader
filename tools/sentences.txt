@@ -3,69 +3,69 @@
 # 詞性: V 動詞, N 名詞, A 形容詞（含狀態動詞）; 未標 = 功能詞
 
 ## std | 日常生活 | 打招呼與自我介紹 | Greetings & introductions
-你好 ！ 我 叫/V Maria 。 | Hello! My name is Maria. | id=Halo! Nama saya Maria. | vi=Xin chào! Tôi tên là Maria.
-我 是/V [菲律賓人/PN;印尼人/PN;越南人/PN;泰國人/PN;馬來西亞人/PN;日本人/PN;美國人/PN;緬甸人/PN;印度人/PN;韓國人/PN] 。 | I am [Filipino;Indonesian;Vietnamese;Thai;Malaysian;Japanese;American;Burmese;Indian;Korean]. | id=Saya orang [Filipina;Indonesia;Vietnam;Thailand;Malaysia;Jepang;Amerika;Myanmar;India;Korea]. | vi=Tôi là người [Philippines;Indonesia;Việt Nam;Thái Lan;Malaysia;Nhật Bản;Mỹ;Myanmar;Ấn Độ;Hàn Quốc].
-很 高興/A 認識/V 你 。 | Nice to meet you. | id=Senang berkenalan dengan Anda. | vi=Rất vui được làm quen với bạn.
-你 是/V 哪 國/N 人/N ？ | Which country are you from? | id=Anda dari negara mana? | vi=Bạn là người nước nào?
-我 在 [工廠/N;辦公室/N;餐廳/N;醫院/N] 工作/V 。 | I work in [a factory;an office;a restaurant;a hospital]. | id=Saya bekerja di [pabrik;kantor;restoran;rumah sakit]. | vi=Tôi làm việc ở [nhà máy;văn phòng;nhà hàng;bệnh viện].
-我 來/V 臺灣/PN 兩 年/N 了 。 | I have been in Taiwan for two years. | id=Saya sudah dua tahun di Taiwan. | vi=Tôi đến Đài Loan được hai năm rồi.
-你 會 說/V 中文/N 嗎 ？ | Can you speak Chinese? | id=Anda bisa berbahasa Mandarin? | vi=Bạn biết nói tiếng Trung không?
-我 的 中文/N 不 太 好/A ， 請 說/V 慢/A 一點 。 | My Chinese isn't very good. Please speak a little slower. | id=Bahasa Mandarin saya kurang bagus. Tolong bicara lebih pelan. | vi=Tiếng Trung của tôi không giỏi lắm. Làm ơn nói chậm một chút.
+你好 ！ 我 叫/V Maria 。 | Hello! My name is Maria. | id=Halo! Nama saya Maria. | vi=Xin chào! Tôi tên là Maria. | al=Hello=你好 / My=我 / name is=叫 / Maria=Maria
+我 是/V [菲律賓人/PN;印尼人/PN;越南人/PN;泰國人/PN;馬來西亞人/PN;日本人/PN;美國人/PN;緬甸人/PN;印度人/PN;韓國人/PN] 。 | I am [Filipino;Indonesian;Vietnamese;Thai;Malaysian;Japanese;American;Burmese;Indian;Korean]. | id=Saya orang [Filipina;Indonesia;Vietnam;Thailand;Malaysia;Jepang;Amerika;Myanmar;India;Korea]. | vi=Tôi là người [Philippines;Indonesia;Việt Nam;Thái Lan;Malaysia;Nhật Bản;Mỹ;Myanmar;Ấn Độ;Hàn Quốc]. | al=I=我 / am=是 / [Filipino;Indonesian;Vietnamese;Thai;Malaysian;Japanese;American;Burmese;Indian;Korean]=[菲律賓人;印尼人;越南人;泰國人;馬來西亞人;日本人;美國人;緬甸人;印度人;韓國人]
+很 高興/A 認識/V 你 。 | Nice to meet you. | id=Senang berkenalan dengan Anda. | vi=Rất vui được làm quen với bạn. | al=Nice=很高興 / meet=認識 / you=你
+你 是/V 哪 國/N 人/N ？ | Which country are you from? | id=Anda dari negara mana? | vi=Bạn là người nước nào? | al=Which country=哪國 / are=是 / you=你 / from=人
+我 在 [工廠/N;辦公室/N;餐廳/N;醫院/N] 工作/V 。 | I work in [a factory;an office;a restaurant;a hospital]. | id=Saya bekerja di [pabrik;kantor;restoran;rumah sakit]. | vi=Tôi làm việc ở [nhà máy;văn phòng;nhà hàng;bệnh viện]. | al=I=我 / work=工作 / in=在 / [factory;office;restaurant;hospital]=[工廠;辦公室;餐廳;醫院]
+我 來/V 臺灣/PN 兩 年/N 了 。 | I have been in Taiwan for two years. | id=Saya sudah dua tahun di Taiwan. | vi=Tôi đến Đài Loan được hai năm rồi. | al=I=我 / been in=來 / Taiwan=臺灣 / two=兩 / years=年
+你 會 說/V 中文/N 嗎 ？ | Can you speak Chinese? | id=Anda bisa berbahasa Mandarin? | vi=Bạn biết nói tiếng Trung không? | al=Can=會 / you=你 / speak=說 / Chinese=中文
+我 的 中文/N 不 太 好/A ， 請 說/V 慢/A 一點 。 | My Chinese isn't very good. Please speak a little slower. | id=Bahasa Mandarin saya kurang bagus. Tolong bicara lebih pelan. | vi=Tiếng Trung của tôi không giỏi lắm. Làm ơn nói chậm một chút. | al=My=我的 / Chinese=中文 / isn't very=不太 / good=好 / Please=請 / speak=說 / slower=慢 / a little=一點
 
 ## std | 日常生活 | 買東西 | Shopping
-這個{zhège} 多少 錢/N ？ | How much is this? | id=Ini berapa harganya? | vi=Cái này bao nhiêu tiền?
-太 貴/A 了 ， 可以 便宜/A 一點 嗎 ？ | That's too expensive. Can you make it a bit cheaper? | id=Terlalu mahal. Bisa lebih murah sedikit? | vi=Đắt quá. Có thể rẻ hơn một chút không?
-我 要 買/V 兩 瓶 水/N 。 | I want to buy two bottles of water. | id=Saya mau beli dua botol air. | vi=Tôi muốn mua hai chai nước.
-請問 ， 超市/N 在 哪裡 ？ | Excuse me, where is the supermarket? | id=Permisi, supermarketnya di mana? | vi=Xin hỏi, siêu thị ở đâu?
-可以 刷卡/V 嗎 ？ | Can I pay by card? | id=Bisa bayar pakai kartu? | vi=Có thể quẹt thẻ không?
-我 要 一 個 袋子/N 。 | I need a bag. (at the checkout) | id=Saya perlu satu kantong. (di kasir) | vi=Cho tôi một cái túi. (ở quầy thu ngân)
-這 件 衣服/N 有 大/A 一點 的 嗎 ？ | Do you have this in a bigger size? | id=Baju ini ada ukuran yang lebih besar? | vi=Cái áo này có cỡ lớn hơn không?
-請 給/V 我 收據/N 。 | Please give me a receipt. | id=Tolong berikan saya struknya. | vi=Làm ơn đưa tôi hóa đơn.
-這個{zhège} 買一送一{mǎiyīsòngyī}/V 嗎 ？ | Is this buy one, get one free? | id=Ini beli satu gratis satu? | vi=Cái này mua một tặng một phải không?
-這 件 打/V 八 折{zhé}/N 。 | This one is 20% off. (you pay 80%) | id=Yang ini diskon 20%. (bayar 80%) | vi=Cái này giảm 20%. (trả 80%)
-有 會員/N 嗎 ？ | Do you have a membership? (the cashier asking) | id=Punya kartu member? (kasir bertanya) | vi=Có thẻ thành viên không? (thu ngân hỏi)
-刷卡/V 還是 付現{fùxiàn}/V ？ | Card or cash? (the cashier asking) | id=Pakai kartu atau tunai? (kasir bertanya) | vi=Quẹt thẻ hay trả tiền mặt? (thu ngân hỏi)
-我 要 付現{fùxiàn}/V 。 | I'll pay in cash. | id=Saya bayar tunai. | vi=Tôi trả tiền mặt.
+這個{zhège} 多少 錢/N ？ | How much is this? | id=Ini berapa harganya? | vi=Cái này bao nhiêu tiền? | al=How much=多少錢 / this=這個
+太 貴/A 了 ， 可以 便宜/A 一點 嗎 ？ | That's too expensive. Can you make it a bit cheaper? | id=Terlalu mahal. Bisa lebih murah sedikit? | vi=Đắt quá. Có thể rẻ hơn một chút không? | al=too=太 / expensive=貴 / Can you=可以 / cheaper=便宜 / a bit=一點
+我 要 買/V 兩 瓶 水/N 。 | I want to buy two bottles of water. | id=Saya mau beli dua botol air. | vi=Tôi muốn mua hai chai nước. | al=I=我 / want to=要 / buy=買 / two=兩 / bottles=瓶 / water=水
+請問 ， 超市/N 在 哪裡 ？ | Excuse me, where is the supermarket? | id=Permisi, supermarketnya di mana? | vi=Xin hỏi, siêu thị ở đâu? | al=Excuse me=請問 / where=哪裡 / is=在 / supermarket=超市
+可以 刷卡/V 嗎 ？ | Can I pay by card? | id=Bisa bayar pakai kartu? | vi=Có thể quẹt thẻ không? | al=Can I=可以 / pay by card=刷卡
+我 要 一 個 袋子/N 。 | I need a bag. (at the checkout) | id=Saya perlu satu kantong. (di kasir) | vi=Cho tôi một cái túi. (ở quầy thu ngân) | al=I=我 / need=要 / a=一個 / bag=袋子
+這 件 衣服/N 有 大/A 一點 的 嗎 ？ | Do you have this in a bigger size? | id=Baju ini ada ukuran yang lebih besar? | vi=Cái áo này có cỡ lớn hơn không? | al=have=有 / this=這件衣服 / bigger=大一點
+請 給/V 我 收據/N 。 | Please give me a receipt. | id=Tolong berikan saya struknya. | vi=Làm ơn đưa tôi hóa đơn. | al=Please=請 / give=給 / me=我 / receipt=收據
+這個{zhège} 買一送一{mǎiyīsòngyī}/V 嗎 ？ | Is this buy one, get one free? | id=Ini beli satu gratis satu? | vi=Cái này mua một tặng một phải không? | al=this=這個 / buy one, get one free=買一送一
+這 件 打/V 八 折{zhé}/N 。 | This one is 20% off. (you pay 80%) | id=Yang ini diskon 20%. (bayar 80%) | vi=Cái này giảm 20%. (trả 80%) | al=This one=這件 / 20% off=打八折
+有 會員/N 嗎 ？ | Do you have a membership? (the cashier asking) | id=Punya kartu member? (kasir bertanya) | vi=Có thẻ thành viên không? (thu ngân hỏi) | al=have=有 / membership=會員
+刷卡/V 還是 付現{fùxiàn}/V ？ | Card or cash? (the cashier asking) | id=Pakai kartu atau tunai? (kasir bertanya) | vi=Quẹt thẻ hay trả tiền mặt? (thu ngân hỏi) | al=Card=刷卡 / or=還是 / cash=付現
+我 要 付現{fùxiàn}/V 。 | I'll pay in cash. | id=Saya bayar tunai. | vi=Tôi trả tiền mặt. | al=I'll=我要 / pay in cash=付現
 
 ## std | 日常生活 | 吃飯點餐 | Eating out
-我 餓/A 了 。 | I'm hungry. | id=Saya lapar. | vi=Tôi đói rồi.
-我 要 一 碗 [牛肉麵/N;陽春麵/N;滷肉飯/N] 。 | I'd like a bowl of [beef noodles;plain noodle soup;braised pork rice]. | id=Saya mau satu mangkuk [mi daging sapi;mi kuah polos;nasi babi kecap]. | vi=Cho tôi một [tô mì bò;tô mì nước;chén cơm thịt kho].
-不要 辣/A ， 謝謝 。 | Not spicy, thank you. (when ordering food) | id=Jangan pedas, terima kasih. (saat memesan makanan) | vi=Đừng cay, cảm ơn. (khi gọi món)
-這 道 菜/N 很 好吃/A 。 | This dish is delicious. | id=Masakan ini enak sekali. | vi=Món này ngon lắm.
-內用/V 還是 外帶/V ？ | For here or to go? | id=Makan di sini atau dibawa pulang? | vi=Ăn ở đây hay mang về?
-請 給/V 我 菜單/N 。 | Please give me the menu. | id=Tolong berikan saya menunya. | vi=Làm ơn đưa tôi thực đơn.
-我 不 吃/V 豬肉/N 。 | I don't eat pork. | id=Saya tidak makan daging babi. | vi=Tôi không ăn thịt heo.
-老闆/N ， 我 要 結帳/V 。 | Excuse me, I'd like to pay the bill. (at a restaurant) | id=Permisi, saya mau bayar. (di restoran) | vi=Chủ quán ơi, tôi muốn tính tiền. (ở nhà hàng)
+我 餓/A 了 。 | I'm hungry. | id=Saya lapar. | vi=Tôi đói rồi. | al=I'm=我 / hungry=餓
+我 要 一 碗 [牛肉麵/N;陽春麵/N;滷肉飯/N] 。 | I'd like a bowl of [beef noodles;plain noodle soup;braised pork rice]. | id=Saya mau satu mangkuk [mi daging sapi;mi kuah polos;nasi babi kecap]. | vi=Cho tôi một [tô mì bò;tô mì nước;chén cơm thịt kho]. | al=I'd like=我要 / a bowl of=一碗 / [beef noodles;plain noodle soup;braised pork rice]=[牛肉麵;陽春麵;滷肉飯]
+不要 辣/A ， 謝謝 。 | Not spicy, thank you. (when ordering food) | id=Jangan pedas, terima kasih. (saat memesan makanan) | vi=Đừng cay, cảm ơn. (khi gọi món) | al=Not=不要 / spicy=辣 / thank you=謝謝
+這 道 菜/N 很 好吃/A 。 | This dish is delicious. | id=Masakan ini enak sekali. | vi=Món này ngon lắm. | al=This=這道 / dish=菜 / delicious=好吃
+內用/V 還是 外帶/V ？ | For here or to go? | id=Makan di sini atau dibawa pulang? | vi=Ăn ở đây hay mang về? | al=For here=內用 / or=還是 / to go=外帶
+請 給/V 我 菜單/N 。 | Please give me the menu. | id=Tolong berikan saya menunya. | vi=Làm ơn đưa tôi thực đơn. | al=Please=請 / give=給 / me=我 / menu=菜單
+我 不 吃/V 豬肉/N 。 | I don't eat pork. | id=Saya tidak makan daging babi. | vi=Tôi không ăn thịt heo. | al=I=我 / don't=不 / eat=吃 / pork=豬肉
+老闆/N ， 我 要 結帳/V 。 | Excuse me, I'd like to pay the bill. (at a restaurant) | id=Permisi, saya mau bayar. (di restoran) | vi=Chủ quán ơi, tôi muốn tính tiền. (ở nhà hàng) | al=Excuse me=老闆 / I'd like to=我要 / pay the bill=結帳
 
 ## std | 日常生活 | 交通 | Getting around
-我 坐/V [捷運/N;公車/N;火車/N] 上班/V 。 | I take [the MRT;the bus;the train] to work. | id=Saya naik [MRT;bus;kereta] ke tempat kerja. | vi=Tôi đi [tàu điện ngầm;xe buýt;tàu hỏa] đi làm.
-公車站/N 在 哪裡 ？ | Where is the bus stop? | id=Halte busnya di mana? | vi=Trạm xe buýt ở đâu?
-這 班 車/N 到/V 火車站/N 嗎 ？ | Does this bus go to the train station? | id=Bus ini ke stasiun kereta? | vi=Chuyến xe này có đến ga tàu không?
-請 在 前面/N 停/V 車/N 。 | Please stop up ahead. (to a taxi driver) | id=Tolong berhenti di depan. (kepada sopir taksi) | vi=Làm ơn dừng xe ở phía trước. (nói với tài xế taxi)
-我 迷路/V 了 。 | I'm lost. | id=Saya tersesat. | vi=Tôi bị lạc đường rồi.
-騎/V 機車/N 要 戴/V 安全帽/N 。 | You must wear a helmet when riding a scooter. | id=Naik motor harus pakai helm. | vi=Đi xe máy phải đội mũ bảo hiểm.
-從 這裡 走/V 過去 要 多久 ？ | How long does it take to walk there from here? | id=Jalan kaki dari sini ke sana berapa lama? | vi=Từ đây đi bộ đến đó mất bao lâu?
-我 的 悠遊卡/N 沒有 錢/N 了 。 | My EasyCard has run out of money. | id=Saldo EasyCard saya sudah habis. | vi=Thẻ EasyCard của tôi hết tiền rồi.
+我 坐/V [捷運/N;公車/N;火車/N] 上班/V 。 | I take [the MRT;the bus;the train] to work. | id=Saya naik [MRT;bus;kereta] ke tempat kerja. | vi=Tôi đi [tàu điện ngầm;xe buýt;tàu hỏa] đi làm. | al=I=我 / take=坐 / [MRT;bus;train]=[捷運;公車;火車] / to work=上班
+公車站/N 在 哪裡 ？ | Where is the bus stop? | id=Halte busnya di mana? | vi=Trạm xe buýt ở đâu? | al=Where=哪裡 / is=在 / bus stop=公車站
+這 班 車/N 到/V 火車站/N 嗎 ？ | Does this bus go to the train station? | id=Bus ini ke stasiun kereta? | vi=Chuyến xe này có đến ga tàu không? | al=this=這 / bus=班車 / go to=到 / train station=火車站
+請 在 前面/N 停/V 車/N 。 | Please stop up ahead. (to a taxi driver) | id=Tolong berhenti di depan. (kepada sopir taksi) | vi=Làm ơn dừng xe ở phía trước. (nói với tài xế taxi) | al=Please=請 / stop=停車 / up ahead=在前面
+我 迷路/V 了 。 | I'm lost. | id=Saya tersesat. | vi=Tôi bị lạc đường rồi. | al=I'm=我 / lost=迷路
+騎/V 機車/N 要 戴/V 安全帽/N 。 | You must wear a helmet when riding a scooter. | id=Naik motor harus pakai helm. | vi=Đi xe máy phải đội mũ bảo hiểm. | al=must=要 / wear=戴 / helmet=安全帽 / riding=騎 / scooter=機車
+從 這裡 走/V 過去 要 多久 ？ | How long does it take to walk there from here? | id=Jalan kaki dari sini ke sana berapa lama? | vi=Từ đây đi bộ đến đó mất bao lâu? | al=How long=多久 / walk there=走過去 / from here=從這裡
+我 的 悠遊卡/N 沒有 錢/N 了 。 | My EasyCard has run out of money. | id=Saldo EasyCard saya sudah habis. | vi=Thẻ EasyCard của tôi hết tiền rồi. | al=My=我的 / EasyCard=悠遊卡 / run out of=沒有 / money=錢
 
 ## std | 日常生活 | 租房子與住家 | Housing
-我 想 租/V 房子/N 。 | I want to rent a place. | id=Saya mau menyewa tempat tinggal. | vi=Tôi muốn thuê nhà.
-一 個 月 的 房租/N 是 多少 ？ | How much is the rent per month? | id=Sewa sebulan berapa? | vi=Tiền thuê một tháng là bao nhiêu?
-押金/N 是 兩 個 月 。 | The deposit is two months' rent. | id=Uang jaminannya dua bulan sewa. | vi=Tiền cọc là hai tháng.
-房間/N 很 乾淨/A 。 | The room is very clean. | id=Kamarnya sangat bersih. | vi=Căn phòng rất sạch sẽ.
-冷氣/N 壞/A 了 。 | The air conditioner is broken. | id=AC-nya rusak. | vi=Máy lạnh bị hỏng rồi.
-垃圾車/N 幾 點 來/V ？ | What time does the garbage truck come? | id=Truk sampah datang jam berapa? | vi=Mấy giờ xe rác đến?
-晚上 不要 太 吵/A 。 | Don't be too noisy at night. | id=Malam hari jangan terlalu berisik. | vi=Buổi tối đừng ồn ào quá.
-水電費/N 要 另外 付/V 嗎 ？ | Do I pay for water and electricity separately? | id=Biaya air dan listrik dibayar terpisah? | vi=Tiền điện nước có phải trả riêng không?
+我 想 租/V 房子/N 。 | I want to rent a place. | id=Saya mau menyewa tempat tinggal. | vi=Tôi muốn thuê nhà. | al=I=我 / want to=想 / rent=租 / place=房子
+一 個 月 的 房租/N 是 多少 ？ | How much is the rent per month? | id=Sewa sebulan berapa? | vi=Tiền thuê một tháng là bao nhiêu? | al=How much=多少 / rent=房租 / per month=一個月
+押金/N 是 兩 個 月 。 | The deposit is two months' rent. | id=Uang jaminannya dua bulan sewa. | vi=Tiền cọc là hai tháng. | al=deposit=押金 / is=是 / two months=兩個月
+房間/N 很 乾淨/A 。 | The room is very clean. | id=Kamarnya sangat bersih. | vi=Căn phòng rất sạch sẽ. | al=room=房間 / very=很 / clean=乾淨
+冷氣/N 壞/A 了 。 | The air conditioner is broken. | id=AC-nya rusak. | vi=Máy lạnh bị hỏng rồi. | al=air conditioner=冷氣 / broken=壞
+垃圾車/N 幾 點 來/V ？ | What time does the garbage truck come? | id=Truk sampah datang jam berapa? | vi=Mấy giờ xe rác đến? | al=What time=幾點 / garbage truck=垃圾車 / come=來
+晚上 不要 太 吵/A 。 | Don't be too noisy at night. | id=Malam hari jangan terlalu berisik. | vi=Buổi tối đừng ồn ào quá. | al=Don't=不要 / too=太 / noisy=吵 / at night=晚上
+水電費/N 要 另外 付/V 嗎 ？ | Do I pay for water and electricity separately? | id=Biaya air dan listrik dibayar terpisah? | vi=Tiền điện nước có phải trả riêng không? | al=pay=付 / water and electricity=水電費 / separately=另外
 
 ## std | 日常生活 | 看醫生 | Seeing a doctor
-我 頭痛/V 。 | I have a headache. | id=Saya sakit kepala. | vi=Tôi bị đau đầu.
-我 發燒/V 了 。 | I have a fever. | id=Saya demam. | vi=Tôi bị sốt rồi.
-我 要 掛號/V 。 | I'd like to register to see a doctor. | id=Saya mau mendaftar untuk periksa ke dokter. | vi=Tôi muốn đăng ký khám bệnh.
-這 個 藥/N 一 天 吃/V 三 次 。 | Take this medicine three times a day. | id=Obat ini diminum tiga kali sehari. | vi=Thuốc này uống ba lần một ngày.
-飯後 吃/V 藥/N 。 | Take the medicine after meals. | id=Minum obat sesudah makan. | vi=Uống thuốc sau bữa ăn.
-你 有 健保卡/N 嗎 ？ | Do you have an NHI card? | id=Anda punya kartu NHI? | vi=Bạn có thẻ bảo hiểm y tế không?
-我 對 [海鮮/N;花生/N;牛奶/N;雞蛋/N] 過敏/V 。 | I'm allergic to [seafood;peanuts;milk;eggs]. | id=Saya alergi [makanan laut;kacang tanah;susu;telur]. | vi=Tôi bị dị ứng [hải sản;đậu phộng;sữa;trứng].
-多 喝/V 水/N ， 好好 休息/V 。 | Drink plenty of water and get some rest. | id=Banyak minum air dan istirahat yang cukup. | vi=Uống nhiều nước, nghỉ ngơi cho tốt.
+我 頭痛/V 。 | I have a headache. | id=Saya sakit kepala. | vi=Tôi bị đau đầu. | al=I=我 / headache=頭痛
+我 發燒/V 了 。 | I have a fever. | id=Saya demam. | vi=Tôi bị sốt rồi. | al=I=我 / fever=發燒
+我 要 掛號/V 。 | I'd like to register to see a doctor. | id=Saya mau mendaftar untuk periksa ke dokter. | vi=Tôi muốn đăng ký khám bệnh. | al=I'd like to=我要 / register to see a doctor=掛號
+這 個 藥/N 一 天 吃/V 三 次 。 | Take this medicine three times a day. | id=Obat ini diminum tiga kali sehari. | vi=Thuốc này uống ba lần một ngày. | al=Take=吃 / this=這個 / medicine=藥 / three times=三次 / a day=一天
+飯後 吃/V 藥/N 。 | Take the medicine after meals. | id=Minum obat sesudah makan. | vi=Uống thuốc sau bữa ăn. | al=Take=吃 / medicine=藥 / after meals=飯後
+你 有 健保卡/N 嗎 ？ | Do you have an NHI card? | id=Anda punya kartu NHI? | vi=Bạn có thẻ bảo hiểm y tế không? | al=you=你 / have=有 / NHI card=健保卡
+我 對 [海鮮/N;花生/N;牛奶/N;雞蛋/N] 過敏/V 。 | I'm allergic to [seafood;peanuts;milk;eggs]. | id=Saya alergi [makanan laut;kacang tanah;susu;telur]. | vi=Tôi bị dị ứng [hải sản;đậu phộng;sữa;trứng]. | al=I'm=我 / allergic=過敏 / to=對 / [seafood;peanuts;milk;eggs]=[海鮮;花生;牛奶;雞蛋]
+多 喝/V 水/N ， 好好 休息/V 。 | Drink plenty of water and get some rest. | id=Banyak minum air dan istirahat yang cukup. | vi=Uống nhiều nước, nghỉ ngơi cho tốt. | al=Drink=喝 / plenty of=多 / water=水 / get some rest=好好休息
 
 ## std | 工廠 | 上下班與打卡 | Clocking in & out
 我 八 點 上班/V 。 | I start work at eight. | id=Saya mulai kerja jam delapan. | vi=Tôi vào làm lúc tám giờ.
@@ -188,58 +188,58 @@
 每 個 月 存 一點 錢/N ， 很 重要/A 。 | Saving a little money every month is important. | id=Menabung sedikit setiap bulan itu penting. | vi=Mỗi tháng tiết kiệm một ít tiền rất quan trọng.
 
 ## fun | 日常生活 | 尷尬打招呼 | Awkward hellos
-你好 ！ 我 叫/V Maria ， 不 叫 「 喂 」 。 | Hi! My name is Maria, not "Hey you." | id=Halo! Nama saya Maria, bukan "Hei". | vi=Xin chào! Tôi tên Maria, không phải tên "Ê".
-我 的 中文/N 很 好/A ， 只是 你們 說/V 太 快/A 。 | My Chinese is great. You all just talk too fast. | id=Bahasa Mandarin saya bagus kok, kalian saja yang bicara terlalu cepat. | vi=Tiếng Trung của tôi giỏi lắm, chỉ là mọi người nói nhanh quá thôi.
-我 說 「 你好 」 ， 他 說 「 吃 飽/A 了 嗎 」 。 | I said "hello," and he said "have you eaten?" | id=Saya bilang "halo", dia bilang "sudah makan belum?" | vi=Tôi nói "xin chào", anh ấy nói "ăn cơm chưa?"
-認識/V 你 很 高興/A ， 認識 你 的 狗/N 更 高興 。 | Nice to meet you. Even nicer to meet your dog. | id=Senang berkenalan denganmu, lebih senang lagi berkenalan dengan anjingmu. | vi=Rất vui được quen bạn, quen con chó của bạn còn vui hơn.
-我 來/V 臺灣/PN 兩 年 ， 胖/A 了 五 公斤/N 。 | I've been in Taiwan for two years and gained five kilos. | id=Dua tahun di Taiwan, berat badan saya naik lima kilo. | vi=Đến Đài Loan hai năm, tôi tăng năm ký.
-他 問/V 我 幾 歲 ， 我 說 「 永遠/A 十八 歲 」 。 | He asked how old I am. I said, "Forever eighteen." | id=Dia tanya umur saya, saya jawab "selamanya delapan belas". | vi=Anh ấy hỏi tôi bao nhiêu tuổi, tôi nói "mãi mãi mười tám".
-我 會 說/V 三 句 中文/N ： 你好 、 謝謝 、 好吃 。 | I can say three things in Chinese: hello, thank you, delicious. | id=Saya bisa tiga kalimat bahasa Mandarin: halo, terima kasih, enak. | vi=Tôi biết nói ba câu tiếng Trung: xin chào, cảm ơn, ngon quá.
+你好 ！ 我 叫/V Maria ， 不 叫 「 喂 」 。 | Hi! My name is Maria, not "Hey you." | id=Halo! Nama saya Maria, bukan "Hei". | vi=Xin chào! Tôi tên Maria, không phải tên "Ê". | al=Hi=你好 / My=我 / name is=叫 / Maria=Maria / not=不叫 / Hey you=喂
+我 的 中文/N 很 好/A ， 只是 你們 說/V 太 快/A 。 | My Chinese is great. You all just talk too fast. | id=Bahasa Mandarin saya bagus kok, kalian saja yang bicara terlalu cepat. | vi=Tiếng Trung của tôi giỏi lắm, chỉ là mọi người nói nhanh quá thôi. | al=My=我的 / Chinese=中文 / great=很好 / You all=你們 / just=只是 / talk=說 / too=太 / fast=快
+我 說 「 你好 」 ， 他 說 「 吃 飽/A 了 嗎 」 。 | I said "hello," and he said "have you eaten?" | id=Saya bilang "halo", dia bilang "sudah makan belum?" | vi=Tôi nói "xin chào", anh ấy nói "ăn cơm chưa?" | al=I=我 / said=說 / hello=你好 / he=他 / said=說 / have you eaten=吃飽了嗎
+認識/V 你 很 高興/A ， 認識 你 的 狗/N 更 高興 。 | Nice to meet you. Even nicer to meet your dog. | id=Senang berkenalan denganmu, lebih senang lagi berkenalan dengan anjingmu. | vi=Rất vui được quen bạn, quen con chó của bạn còn vui hơn. | al=Nice=很高興 / meet=認識 / you=你 / Even nicer=更高興 / meet=認識 / your dog=你的狗
+我 來/V 臺灣/PN 兩 年 ， 胖/A 了 五 公斤/N 。 | I've been in Taiwan for two years and gained five kilos. | id=Dua tahun di Taiwan, berat badan saya naik lima kilo. | vi=Đến Đài Loan hai năm, tôi tăng năm ký. | al=I've=我 / been in=來 / Taiwan=臺灣 / two years=兩年 / gained=胖了 / five kilos=五公斤
+他 問/V 我 幾 歲 ， 我 說 「 永遠/A 十八 歲 」 。 | He asked how old I am. I said, "Forever eighteen." | id=Dia tanya umur saya, saya jawab "selamanya delapan belas". | vi=Anh ấy hỏi tôi bao nhiêu tuổi, tôi nói "mãi mãi mười tám". | al=He=他 / asked=問 / how old=幾歲 / I=我 / I=我 / said=說 / Forever=永遠 / eighteen=十八歲
+我 會 說/V 三 句 中文/N ： 你好 、 謝謝 、 好吃 。 | I can say three things in Chinese: hello, thank you, delicious. | id=Saya bisa tiga kalimat bahasa Mandarin: halo, terima kasih, enak. | vi=Tôi biết nói ba câu tiếng Trung: xin chào, cảm ơn, ngon quá. | al=I=我 / can=會 / say=說 / three=三句 / Chinese=中文 / hello=你好 / thank you=謝謝 / delicious=好吃
 
 ## fun | 日常生活 | 我的錢包在哭 | My wallet is crying
-太 貴/A 了 ！ 我 的 錢包/N 在 哭/V 。 | Too expensive! My wallet is crying. | id=Terlalu mahal! Dompet saya menangis. | vi=Đắt quá! Ví tiền của tôi đang khóc.
-老闆/N ， 可以 便宜/A 一點 嗎 ？ 我 很 帥/A 。 | Boss, can you make it cheaper? I'm very handsome. | id=Bos, bisa lebih murah sedikit? Saya ganteng, lho. | vi=Chủ quán ơi, rẻ hơn chút được không? Tôi đẹp trai lắm.
-我 只是 看看/V ， 我 的 錢/N 在 睡覺/V 。 | I'm just looking. My money is asleep. | id=Saya cuma lihat-lihat. Uang saya lagi tidur. | vi=Tôi chỉ xem thôi. Tiền của tôi đang ngủ.
-買 一{yī} 送 一{yī} ？ 那 我 買 零 個 ， 你 送/V 我 一 個 。 | Buy one, get one free? Then I'll buy zero and you give me one. | id=Beli satu gratis satu? Kalau begitu saya beli nol, kamu kasih saya satu. | vi=Mua một tặng một à? Vậy tôi mua không cái, anh tặng tôi một cái.
-這 件 衣服/N 很 漂亮/A ， 可是 我 的 肚子/N 不 同意/V 。 | This shirt is beautiful, but my belly disagrees. | id=Baju ini cantik sekali, tapi perut saya tidak setuju. | vi=Cái áo này đẹp lắm, nhưng cái bụng tôi không đồng ý.
-我 去 超市/N 買/V 水/N ， 回來 帶 了 三 包 零食/N 。 | I went to the supermarket for water and came back with three bags of snacks. | id=Saya ke supermarket beli air, pulangnya bawa tiga bungkus camilan. | vi=Tôi đi siêu thị mua nước, về lại xách ba bịch đồ ăn vặt.
-收據/N 給 我 ， 我 要 給 太太/N 看 我 很 省/A 。 | Give me the receipt. I want to show my wife how thrifty I am. | id=Minta struknya, saya mau tunjukkan ke istri kalau saya hemat. | vi=Đưa tôi hóa đơn, tôi muốn cho vợ thấy tôi tiết kiệm.
+太 貴/A 了 ！ 我 的 錢包/N 在 哭/V 。 | Too expensive! My wallet is crying. | id=Terlalu mahal! Dompet saya menangis. | vi=Đắt quá! Ví tiền của tôi đang khóc. | al=Too=太 / expensive=貴 / My wallet=我的錢包 / crying=哭
+老闆/N ， 可以 便宜/A 一點 嗎 ？ 我 很 帥/A 。 | Boss, can you make it cheaper? I'm very handsome. | id=Bos, bisa lebih murah sedikit? Saya ganteng, lho. | vi=Chủ quán ơi, rẻ hơn chút được không? Tôi đẹp trai lắm. | al=Boss=老闆 / can you=可以 / cheaper=便宜一點 / I'm=我 / very=很 / handsome=帥
+我 只是 看看/V ， 我 的 錢/N 在 睡覺/V 。 | I'm just looking. My money is asleep. | id=Saya cuma lihat-lihat. Uang saya lagi tidur. | vi=Tôi chỉ xem thôi. Tiền của tôi đang ngủ. | al=I'm=我 / just=只是 / looking=看看 / My money=我的錢 / asleep=睡覺
+買 一{yī} 送 一{yī} ？ 那 我 買 零 個 ， 你 送/V 我 一 個 。 | Buy one, get one free? Then I'll buy zero and you give me one. | id=Beli satu gratis satu? Kalau begitu saya beli nol, kamu kasih saya satu. | vi=Mua một tặng một à? Vậy tôi mua không cái, anh tặng tôi một cái. | al=Buy one, get one free=買一送一 / Then=那 / I'll buy=我買 / zero=零個 / you=你 / give=送 / me=我 / one=一個
+這 件 衣服/N 很 漂亮/A ， 可是 我 的 肚子/N 不 同意/V 。 | This shirt is beautiful, but my belly disagrees. | id=Baju ini cantik sekali, tapi perut saya tidak setuju. | vi=Cái áo này đẹp lắm, nhưng cái bụng tôi không đồng ý. | al=This shirt=這件衣服 / beautiful=很漂亮 / but=可是 / my belly=我的肚子 / disagrees=不同意
+我 去 超市/N 買/V 水/N ， 回來 帶 了 三 包 零食/N 。 | I went to the supermarket for water and came back with three bags of snacks. | id=Saya ke supermarket beli air, pulangnya bawa tiga bungkus camilan. | vi=Tôi đi siêu thị mua nước, về lại xách ba bịch đồ ăn vặt. | al=I=我 / went to=去 / supermarket=超市 / for water=買水 / came back=回來 / with=帶了 / three bags=三包 / snacks=零食
+收據/N 給 我 ， 我 要 給 太太/N 看 我 很 省/A 。 | Give me the receipt. I want to show my wife how thrifty I am. | id=Minta struknya, saya mau tunjukkan ke istri kalau saya hemat. | vi=Đưa tôi hóa đơn, tôi muốn cho vợ thấy tôi tiết kiệm. | al=Give me=給我 / receipt=收據 / I want to=我要 / show=給+看 / my wife=太太 / thrifty=很省 / I am=我
 
 ## fun | 日常生活 | 吃貨日記 | Diary of a foodie
-我 不 餓/A ， 我 只是 嘴巴/N 很 無聊/A 。 | I'm not hungry. My mouth is just bored. | id=Saya tidak lapar, mulut saya cuma bosan. | vi=Tôi không đói, chỉ là cái miệng buồn quá.
-老闆 說 「 小 辣 」 ， 我 的 嘴巴/N 說 「 救命/V 」 。 | The boss said "mildly spicy." My mouth said "Help!" | id=Bosnya bilang "sedikit pedas", mulut saya bilang "tolong!" | vi=Chủ quán nói "cay ít", cái miệng tôi nói "cứu với!"
-我 在 減肥/V ， 所以 只 吃 一 碗 飯/N …… 和 兩 個 便當/N 。 | I'm on a diet, so I only eat one bowl of rice... and two lunch boxes. | id=Saya lagi diet, jadi cuma makan satu mangkuk nasi... dan dua nasi kotak. | vi=Tôi đang giảm cân nên chỉ ăn một chén cơm... và hai hộp cơm.
-臭豆腐/N 很 臭/A ， 可是 很 好吃/A 。 | Stinky tofu stinks, but it's delicious. | id=Tahu busuk baunya busuk, tapi enak sekali. | vi=Đậu hũ thối thì thối thật, nhưng ngon lắm.
-珍珠奶茶/N 是 飲料/N ， 也 是 一 餐/N 。 | Bubble tea is a drink and also a meal. | id=Bubble tea itu minuman, juga satu kali makan. | vi=Trà sữa trân châu vừa là đồ uống, vừa là một bữa ăn.
-我 點/V 了 沙拉/N ， 我 的 心/N 想 吃 炸雞/N 。 | I ordered a salad, but my heart wants fried chicken. | id=Saya pesan salad, tapi hati saya mau ayam goreng. | vi=Tôi gọi salad, nhưng trái tim tôi muốn gà rán.
-吃到飽/N 的 意思/N 是 吃 到 走 不 動/V 。 | "All you can eat" means eating until you can't walk. | id="Makan sepuasnya" artinya makan sampai tidak bisa jalan. | vi="Ăn thả ga" nghĩa là ăn tới khi đi không nổi.
+我 不 餓/A ， 我 只是 嘴巴/N 很 無聊/A 。 | I'm not hungry. My mouth is just bored. | id=Saya tidak lapar, mulut saya cuma bosan. | vi=Tôi không đói, chỉ là cái miệng buồn quá. | al=I'm=我 / not=不 / hungry=餓 / My mouth=嘴巴 / just=只是 / bored=很無聊
+老闆 說 「 小 辣 」 ， 我 的 嘴巴/N 說 「 救命/V 」 。 | The boss said "mildly spicy." My mouth said "Help!" | id=Bosnya bilang "sedikit pedas", mulut saya bilang "tolong!" | vi=Chủ quán nói "cay ít", cái miệng tôi nói "cứu với!" | al=boss=老闆 / said=說 / mildly spicy=小辣 / My mouth=我的嘴巴 / said=說 / Help=救命
+我 在 減肥/V ， 所以 只 吃 一 碗 飯/N …… 和 兩 個 便當/N 。 | I'm on a diet, so I only eat one bowl of rice... and two lunch boxes. | id=Saya lagi diet, jadi cuma makan satu mangkuk nasi... dan dua nasi kotak. | vi=Tôi đang giảm cân nên chỉ ăn một chén cơm... và hai hộp cơm. | al=I'm on a diet=我在減肥 / so=所以 / only=只 / eat=吃 / one bowl of rice=一碗飯 / and=和 / two lunch boxes=兩個便當
+臭豆腐/N 很 臭/A ， 可是 很 好吃/A 。 | Stinky tofu stinks, but it's delicious. | id=Tahu busuk baunya busuk, tapi enak sekali. | vi=Đậu hũ thối thì thối thật, nhưng ngon lắm. | al=Stinky tofu=臭豆腐 / stinks=很臭 / but=可是 / delicious=很好吃
+珍珠奶茶/N 是 飲料/N ， 也 是 一 餐/N 。 | Bubble tea is a drink and also a meal. | id=Bubble tea itu minuman, juga satu kali makan. | vi=Trà sữa trân châu vừa là đồ uống, vừa là một bữa ăn. | al=Bubble tea=珍珠奶茶 / is=是 / drink=飲料 / also=也是 / a meal=一餐
+我 點/V 了 沙拉/N ， 我 的 心/N 想 吃 炸雞/N 。 | I ordered a salad, but my heart wants fried chicken. | id=Saya pesan salad, tapi hati saya mau ayam goreng. | vi=Tôi gọi salad, nhưng trái tim tôi muốn gà rán. | al=I=我 / ordered=點了 / salad=沙拉 / my heart=我的心 / wants=想吃 / fried chicken=炸雞
+吃到飽/N 的 意思/N 是 吃 到 走 不 動/V 。 | "All you can eat" means eating until you can't walk. | id="Makan sepuasnya" artinya makan sampai tidak bisa jalan. | vi="Ăn thả ga" nghĩa là ăn tới khi đi không nổi. | al=All you can eat=吃到飽 / means=的意思是 / eating until=吃到 / can't walk=走不動
 
 ## fun | 日常生活 | 迷路大師 | Master of getting lost
-我 迷路/V 了 ， 可是 找到/V 一 家 好吃 的 店/N 。 | I got lost, but I found a delicious restaurant. | id=Saya tersesat, tapi menemukan restoran yang enak. | vi=Tôi bị lạc, nhưng lại tìm được một quán ngon.
-捷運/N 上 很 安靜/A ， 大家 都 在 看 手機/N 。 | It's quiet on the MRT. Everyone is looking at their phone. | id=Di MRT sangat sepi, semua orang lihat HP. | vi=Trên tàu điện rất yên tĩnh, ai cũng đang nhìn điện thoại.
-公車/N 司機/N 開/V 得{de} 比 賽車手/N 還 快/A 。 | The bus driver drives faster than a race car driver. | id=Sopir bus nyetirnya lebih cepat dari pembalap. | vi=Tài xế xe buýt chạy còn nhanh hơn tay đua.
-我 的 機車/N 比 我 還 累/A 。 | My scooter is more tired than I am. | id=Motor saya lebih capek daripada saya. | vi=Chiếc xe máy của tôi còn mệt hơn tôi.
-地圖/N 說 走路/V 五 分鐘/N ， 我 走 了 三十 分鐘 。 | The map said a five-minute walk. I walked for thirty minutes. | id=Kata peta jalan kaki lima menit, saya jalan tiga puluh menit. | vi=Bản đồ nói đi bộ năm phút, tôi đi mất ba mươi phút.
-我 戴/V 安全帽/N ， 因為 我 的 頭/N 很 貴/A 。 | I wear a helmet because my head is expensive. | id=Saya pakai helm karena kepala saya mahal. | vi=Tôi đội mũ bảo hiểm vì cái đầu tôi đắt lắm.
-下雨天/N 騎/V 機車/N ， 我 變成/V 落湯雞/N 。 | Riding a scooter on a rainy day, I turned into a drowned chicken. | id=Naik motor waktu hujan, saya jadi basah kuyup seperti ayam kecebur. | vi=Đi xe máy ngày mưa, tôi thành con gà mắc mưa.
+我 迷路/V 了 ， 可是 找到/V 一 家 好吃 的 店/N 。 | I got lost, but I found a delicious restaurant. | id=Saya tersesat, tapi menemukan restoran yang enak. | vi=Tôi bị lạc, nhưng lại tìm được một quán ngon. | al=I=我 / got lost=迷路了 / but=可是 / found=找到 / a=一家 / delicious=好吃 / restaurant=店
+捷運/N 上 很 安靜/A ， 大家 都 在 看 手機/N 。 | It's quiet on the MRT. Everyone is looking at their phone. | id=Di MRT sangat sepi, semua orang lihat HP. | vi=Trên tàu điện rất yên tĩnh, ai cũng đang nhìn điện thoại. | al=quiet=很安靜 / MRT=捷運 / Everyone=大家 / looking at=看 / phone=手機
+公車/N 司機/N 開/V 得{de} 比 賽車手/N 還 快/A 。 | The bus driver drives faster than a race car driver. | id=Sopir bus nyetirnya lebih cepat dari pembalap. | vi=Tài xế xe buýt chạy còn nhanh hơn tay đua. | al=bus driver=公車司機 / drives=開 / faster=快 / than=比 / race car driver=賽車手
+我 的 機車/N 比 我 還 累/A 。 | My scooter is more tired than I am. | id=Motor saya lebih capek daripada saya. | vi=Chiếc xe máy của tôi còn mệt hơn tôi. | al=My scooter=我的機車 / more=還 / tired=累 / than=比 / I am=我
+地圖/N 說 走路/V 五 分鐘/N ， 我 走 了 三十 分鐘 。 | The map said a five-minute walk. I walked for thirty minutes. | id=Kata peta jalan kaki lima menit, saya jalan tiga puluh menit. | vi=Bản đồ nói đi bộ năm phút, tôi đi mất ba mươi phút. | al=map=地圖 / said=說 / five-minute=五分鐘 / walk=走路 / I=我 / walked=走了 / thirty minutes=三十分鐘
+我 戴/V 安全帽/N ， 因為 我 的 頭/N 很 貴/A 。 | I wear a helmet because my head is expensive. | id=Saya pakai helm karena kepala saya mahal. | vi=Tôi đội mũ bảo hiểm vì cái đầu tôi đắt lắm. | al=I=我 / wear=戴 / helmet=安全帽 / because=因為 / my head=我的頭 / expensive=很貴
+下雨天/N 騎/V 機車/N ， 我 變成/V 落湯雞/N 。 | Riding a scooter on a rainy day, I turned into a drowned chicken. | id=Naik motor waktu hujan, saya jadi basah kuyup seperti ayam kecebur. | vi=Đi xe máy ngày mưa, tôi thành con gà mắc mưa. | al=Riding=騎 / scooter=機車 / rainy day=下雨天 / I=我 / turned into=變成 / drowned chicken=落湯雞
 
 ## fun | 日常生活 | 室友與蟑螂 | Roommates & cockroaches
-我 的 房間/N 很 小/A ， 我 的 貓/N 要 排隊/V 。 | My room is so small that my cat has to wait in line. | id=Kamar saya kecil sekali, kucing saya harus antre. | vi=Phòng tôi nhỏ đến mức con mèo phải xếp hàng.
-房租/N 很 貴/A ， 蟑螂/N 住/V 免費/A 。 | The rent is expensive, but the cockroaches live for free. | id=Sewanya mahal, kecoaknya tinggal gratis. | vi=Tiền thuê nhà đắt, gián thì ở miễn phí.
-冷氣/N 壞/A 了 ， 我 變成/V 一 個 包子/N 。 | The AC broke, and I turned into a steamed bun. | id=AC-nya rusak, saya jadi bakpao kukus. | vi=Máy lạnh hỏng, tôi biến thành cái bánh bao hấp.
-垃圾車/N 一 唱歌/V ， 大家 都 開始 跑/V 。 | As soon as the garbage truck starts singing, everyone starts running. | id=Begitu truk sampah bernyanyi, semua orang mulai lari. | vi=Xe rác vừa hát lên là ai cũng bắt đầu chạy.
-我 的 室友/N 打呼/V 像 打雷/V 。 | My roommate snores like thunder. | id=Teman sekamar saya mendengkur seperti petir. | vi=Bạn cùng phòng tôi ngáy như sấm.
-房東/N 說 很 安靜/A ， 可是 隔壁/N 天天 唱歌/V 。 | The landlord said it's quiet, but next door sings every day. | id=Kata pemilik rumah tempatnya tenang, tapi tetangga sebelah nyanyi setiap hari. | vi=Chủ nhà nói yên tĩnh lắm, nhưng nhà bên ngày nào cũng hát.
-我 的 衣服/N 三 天 都 曬/V 不 乾/A 。 | My clothes haven't dried in three days. | id=Baju saya dijemur tiga hari belum kering juga. | vi=Quần áo tôi phơi ba ngày vẫn chưa khô.
+我 的 房間/N 很 小/A ， 我 的 貓/N 要 排隊/V 。 | My room is so small that my cat has to wait in line. | id=Kamar saya kecil sekali, kucing saya harus antre. | vi=Phòng tôi nhỏ đến mức con mèo phải xếp hàng. | al=My room=我的房間 / so small=很小 / my cat=我的貓 / has to=要 / wait in line=排隊
+房租/N 很 貴/A ， 蟑螂/N 住/V 免費/A 。 | The rent is expensive, but the cockroaches live for free. | id=Sewanya mahal, kecoaknya tinggal gratis. | vi=Tiền thuê nhà đắt, gián thì ở miễn phí. | al=rent=房租 / expensive=很貴 / cockroaches=蟑螂 / live=住 / for free=免費
+冷氣/N 壞/A 了 ， 我 變成/V 一 個 包子/N 。 | The AC broke, and I turned into a steamed bun. | id=AC-nya rusak, saya jadi bakpao kukus. | vi=Máy lạnh hỏng, tôi biến thành cái bánh bao hấp. | al=AC=冷氣 / broke=壞了 / I=我 / turned into=變成 / steamed bun=包子
+垃圾車/N 一 唱歌/V ， 大家 都 開始 跑/V 。 | As soon as the garbage truck starts singing, everyone starts running. | id=Begitu truk sampah bernyanyi, semua orang mulai lari. | vi=Xe rác vừa hát lên là ai cũng bắt đầu chạy. | al=As soon as=一 / garbage truck=垃圾車 / singing=唱歌 / everyone=大家 / starts running=開始跑
+我 的 室友/N 打呼/V 像 打雷/V 。 | My roommate snores like thunder. | id=Teman sekamar saya mendengkur seperti petir. | vi=Bạn cùng phòng tôi ngáy như sấm. | al=My roommate=我的室友 / snores=打呼 / like=像 / thunder=打雷
+房東/N 說 很 安靜/A ， 可是 隔壁/N 天天 唱歌/V 。 | The landlord said it's quiet, but next door sings every day. | id=Kata pemilik rumah tempatnya tenang, tapi tetangga sebelah nyanyi setiap hari. | vi=Chủ nhà nói yên tĩnh lắm, nhưng nhà bên ngày nào cũng hát. | al=landlord=房東 / said=說 / quiet=很安靜 / but=可是 / next door=隔壁 / sings=唱歌 / every day=天天
+我 的 衣服/N 三 天 都 曬/V 不 乾/A 。 | My clothes haven't dried in three days. | id=Baju saya dijemur tiga hari belum kering juga. | vi=Quần áo tôi phơi ba ngày vẫn chưa khô. | al=My clothes=我的衣服 / haven't dried=曬不乾 / three days=三天
 
 ## fun | 日常生活 | 醫生我沒事吧 | Doctor, am I OK?
-醫生/N 叫 我 多 運動/V ， 我 的 沙發/N 很 難過/A 。 | The doctor told me to exercise more. My sofa is very sad. | id=Dokter suruh saya banyak olahraga, sofa saya sedih sekali. | vi=Bác sĩ bảo tôi tập thể dục nhiều hơn, cái sofa của tôi buồn lắm.
-我 頭痛/V ， 因為 老闆/N 說話/V 太 多/A 。 | I have a headache because my boss talks too much. | id=Saya sakit kepala karena bos terlalu banyak bicara. | vi=Tôi đau đầu vì sếp nói nhiều quá.
-護士/N 說 「 一點點 痛/A 」 ， 那 是 騙人/V 的 。 | The nurse said "just a tiny bit of pain." That was a lie. | id=Kata suster "sakit sedikit saja", itu bohong. | vi=Y tá nói "đau một chút xíu thôi", đó là nói dối.
-醫生/N 叫 我 早點 睡覺/V ， 我 的 手機/N 不 同意/V 。 | The doctor told me to sleep early. My phone disagrees. | id=Dokter suruh saya tidur lebih awal, HP saya tidak setuju. | vi=Bác sĩ bảo tôi ngủ sớm, cái điện thoại không đồng ý.
-我 發燒/V 了 ， 現在 我 是 一 個 暖爐/N 。 | I have a fever. Now I'm a space heater. | id=Saya demam, sekarang saya jadi penghangat ruangan. | vi=Tôi bị sốt, giờ tôi là cái lò sưởi.
-藥/N 很 苦/A ， 可是 帳單/N 更 苦 。 | The medicine is bitter, but the bill is even more bitter. | id=Obatnya pahit, tapi tagihannya lebih pahit. | vi=Thuốc đắng, nhưng hóa đơn còn đắng hơn.
-「 多 喝 水 」 是 醫生/N 的 萬用/A 答案/N 。 | "Drink more water" is the doctor's answer to everything. | id="Banyak minum air" adalah jawaban serba bisa dokter. | vi="Uống nhiều nước vào" là câu trả lời vạn năng của bác sĩ.
+醫生/N 叫 我 多 運動/V ， 我 的 沙發/N 很 難過/A 。 | The doctor told me to exercise more. My sofa is very sad. | id=Dokter suruh saya banyak olahraga, sofa saya sedih sekali. | vi=Bác sĩ bảo tôi tập thể dục nhiều hơn, cái sofa của tôi buồn lắm. | al=doctor=醫生 / told=叫 / me=我 / exercise=運動 / more=多 / My sofa=我的沙發 / very sad=很難過
+我 頭痛/V ， 因為 老闆/N 說話/V 太 多/A 。 | I have a headache because my boss talks too much. | id=Saya sakit kepala karena bos terlalu banyak bicara. | vi=Tôi đau đầu vì sếp nói nhiều quá. | al=I=我 / headache=頭痛 / because=因為 / my boss=老闆 / talks=說話 / too much=太多
+護士/N 說 「 一點點 痛/A 」 ， 那 是 騙人/V 的 。 | The nurse said "just a tiny bit of pain." That was a lie. | id=Kata suster "sakit sedikit saja", itu bohong. | vi=Y tá nói "đau một chút xíu thôi", đó là nói dối. | al=nurse=護士 / said=說 / a tiny bit=一點點 / pain=痛 / That=那 / a lie=騙人的
+醫生/N 叫 我 早點 睡覺/V ， 我 的 手機/N 不 同意/V 。 | The doctor told me to sleep early. My phone disagrees. | id=Dokter suruh saya tidur lebih awal, HP saya tidak setuju. | vi=Bác sĩ bảo tôi ngủ sớm, cái điện thoại không đồng ý. | al=doctor=醫生 / told=叫 / me=我 / sleep=睡覺 / early=早點 / My phone=我的手機 / disagrees=不同意
+我 發燒/V 了 ， 現在 我 是 一 個 暖爐/N 。 | I have a fever. Now I'm a space heater. | id=Saya demam, sekarang saya jadi penghangat ruangan. | vi=Tôi bị sốt, giờ tôi là cái lò sưởi. | al=I=我 / fever=發燒了 / Now=現在 / I'm=我 / space heater=暖爐
+藥/N 很 苦/A ， 可是 帳單/N 更 苦 。 | The medicine is bitter, but the bill is even more bitter. | id=Obatnya pahit, tapi tagihannya lebih pahit. | vi=Thuốc đắng, nhưng hóa đơn còn đắng hơn. | al=medicine=藥 / bitter=很苦 / but=可是 / bill=帳單 / even more bitter=更苦
+「 多 喝 水 」 是 醫生/N 的 萬用/A 答案/N 。 | "Drink more water" is the doctor's answer to everything. | id="Banyak minum air" adalah jawaban serba bisa dokter. | vi="Uống nhiều nước vào" là câu trả lời vạn năng của bác sĩ. | al=Drink=喝 / more=多 / water=水 / is=是 / doctor's=醫生的 / answer to everything=萬用答案
 
 ## fun | 工廠 | 打卡人生 | Punch-card life
 我 的 身體/N 在 上班/V ， 我 的 心/N 在 放假/V 。 | My body is at work. My heart is on vacation. | id=Badan saya sedang kerja, hati saya sedang libur. | vi=Thân tôi đang đi làm, tim tôi đang đi nghỉ.

@@ -196,11 +196,39 @@ def parse_one(line, meta):
             else:
                 toks.append({'w': w, 'pos': '', 'punct': w in PUNCT or all(ch in PUNCT for ch in w)})
         sandhi(toks)
+        al = align(tr.pop('al', None), en, toks)
         han = [t for t in toks if 'py' in t and t['pos'] != 'PN'] or [t for t in toks if 'py' in t]
         focus = max(han, key=lambda t: (t['n'], -POSRANK.get(t['pos'], 3)))
         return {'v': meta[0], 'cat': meta[1], 'sub': meta[2], 'subEn': meta[3],
                 'en': en, 'tr': tr, 'toks': toks, 'n': focus['n'], 'lv': focus['lv'],
-                'focus': focus['w'], 'fpos': focus['pos'] or '其他'}
+                'focus': focus['w'], 'fpos': focus['pos'] or '其他', 'al': al}
+
+# English words ↔ Chinese characters: "al=Good night=晚安 / I=我 / show=給+看" after the translations.
+# Each English phrase and each Chinese piece takes its first occurrence not already used, so a repeated
+# word ("said … said") lines up in order. Stored as [phrase, [character positions in the sentence]].
+def align(src, en, toks):
+    if not src: return None
+    chars = ''.join(t['w'] for t in toks); used_z = set(); used_e = set(); out = []
+    def find(text, piece, used, word):
+        start = 0
+        while True:
+            j = text.lower().find(piece.lower(), start) if word else text.find(piece, start)
+            if j < 0: return None
+            r = range(j, j + len(piece))
+            k = j + len(piece)   # whole words only: "I" never matches inside "I'm", but "months'" still counts as "months"
+            edge = not word or ((j == 0 or not re.match(r"[A-Za-z0-9']", text[j - 1])) and (k == len(text) or not (re.match(r"[A-Za-z0-9]", text[k]) or (text[k] == "'" and k + 1 < len(text) and text[k + 1].isalpha()))))
+            if edge and not any(i in used for i in r): return r
+            start = j + 1
+    for pair in src.split(' / '):
+        e, _, z = pair.partition('=')
+        e, z = e.strip(), z.strip()
+        er = find(en, e, used_e, True); assert er, ('english not found', e, en)
+        used_e.update(er); idx = []
+        for piece in z.split('+'):
+            zr = find(chars, piece.strip(), used_z, False); assert zr, ('chinese not found', piece, chars, src)
+            used_z.update(zr); idx += list(zr)
+        out.append([e, idx])
+    return out
 
 S = parse('sentences.txt')
 
@@ -258,7 +286,8 @@ for s_ in S:
     rec = {'id': sid, 'v': s_['v'], 'c': s_['cat'], 's': s_['sub'], 'se': s_['subEn'], 't': toks,
            'en': s_['en'], 'lv': s_['lv'], 'n': s_['n'], 'f': s_['focus'], 'fp': s_['fpos']}
     if s_['tr']: rec['x'] = s_['tr']
-    if s_.get('alt'): rec['a'] = [[lab, ctoks(r), r['en'], r['tr']] for lab, r in s_['alt']]   # word choices
+    if s_.get('al'): rec['al'] = s_['al']
+    if s_.get('alt'): rec['a'] = [[lab, ctoks(r), r['en'], r['tr']] + ([r['al']] if r.get('al') else []) for lab, r in s_['alt']]   # word choices
     out_s.append(rec)
 out_c = {c: [' / '.join(u['py']), u['lv'], u['sc'], u['seq'], u['en']] + ([GX[c]] if c in GX else []) for c, u in used.items()}
 # Subtopic names in other site languages (subtopics.txt: 子題 | id | vi)

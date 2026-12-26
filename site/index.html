@@ -79,6 +79,9 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Source Sans 
 .tsent rt{font-family:system-ui,sans-serif;font-size:clamp(17px,1.9vw,22px);color:var(--ink);padding-top:4px}
 .tsent .hit{color:var(--acc)}
 .tsent .unk{color:#9a948c}
+.alw{border-bottom:2px dotted var(--acc);cursor:help;border-radius:3px}
+.alw.alon,ruby.alon,.lat.alon{background:#ffe08a}
+ruby.alon{border-radius:4px}
 .tres{flex:1;margin:0;padding:12px 18px;border-radius:12px;font-size:22px;font-weight:800;text-align:left}
 .tres.ok{background:#1f8a5b;color:#fff}
 .tres.no{background:#fdecea;color:#b42318;border:2px solid #b42318;font-size:18px}
@@ -1209,17 +1212,17 @@ function renderFilters(){
 }
 
 function sentHTML(s){
-  const out = [];
+  const out = []; let ci = 0;
   for(const t of s.t){
-    if(t.length === 1){
-      if(/[A-Za-z0-9]/.test(t[0])){ out.push(`<span class="lat">${esc(t[0])}</span>`); continue; }
+    if(t.length === 1){ const c0 = ci; ci += [...t[0]].length;
+      if(/[A-Za-z0-9]/.test(t[0])){ out.push(`<span class="lat" data-ci="${c0}">${esc(t[0])}</span>`); continue; }
       const p = `<span>${esc(t[0])}</span>`;
       // closing punctuation never starts a line: glue it to the word before it
       if(out.length && !/[「（『]/.test(t[0])) out[out.length - 1] = `<span class="nw">${out[out.length - 1]}${p}</span>`; else out.push(p);
       continue;
     }
     const py = t[1].split(' ');
-    const rb = [...t[0]].map((c,k) => `<ruby>${esc(c)}<rt>${esc(py[k] || '')}</rt></ruby>`).join('');
+    const rb = [...t[0]].map((c,k) => `<ruby data-ci="${ci++}">${esc(c)}<rt>${esc(py[k] || '')}</rt></ruby>`).join('');
     out.push(t[0] === s.f ? `<span class="fw">${rb}</span>` : rb);
   }
   return out.join('');
@@ -1234,9 +1237,9 @@ function listHTML(L, check){
       html += `<div class="lvh"><b>${cur === '表外' ? esc(T('beyond')) : (st.lang === 'zh' ? '第 ' + esc(cur) + ' 級' : esc(T('lvWord')) + ' ' + esc(cur))}</b><span>${esc(LVNAME(cur))} · ${esc(T('nSent')(n))}</span></div>`;
     }
     const on = st.sel.includes(s.i);
-    html += `<${check ? 'label' : 'div'} class="card">${check ? `<input type="checkbox" data-i="${s.i}"${on ? ' checked' : ''} aria-label="${esc(T('select'))}">` : ''}
+    html += `<${check ? 'label' : 'div'} class="card" data-sid="${esc(s.id)}">${check ? `<input type="checkbox" data-i="${s.i}"${on ? ' checked' : ''} aria-label="${esc(T('select'))}">` : ''}
       <div class="sent zh"><span class="snum">${num}</span>${sentHTML(s)}<button class="say" data-say="${s.i}" aria-label="${esc(T('listen'))}" title="${esc(T('listen'))}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16 8.5a4.5 4.5 0 0 1 0 7M18.5 6a8 8 0 0 1 0 12" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg></button>${altSel(s)}</div>
-      <div class="en">${esc(trS(s))}</div>
+      <div class="en">${trHTML(s)}</div>
       <div class="meta"><span class="tag lv">${s.lv === '表外' ? esc(T('beyond')) : 'L' + esc(s.lv)}</span><span class="tag pos">${esc(T('target'))} <span class="zh">${esc(s.f)}</span> · ${esc(POSNAME(s.fp))}</span><span class="tag">${st.lang !== 'zh' ? esc(subName(s.s, s.se)) : `<span class="zh">${esc(s.s)}</span>`}</span></div>
     </${check ? 'label' : 'div'}>`;
   }
@@ -1825,15 +1828,15 @@ function tDefault(c, all){
   return pick.map(i => D.S[i].id);
 }
 function tSentHTML(s, forms, lno){
-  const out = [];
+  const out = []; let ci = 0;
   for(const t of s.t){
-    if(t.length === 1){
-      const p = /[A-Za-z0-9]/.test(t[0]) ? `<span class="lat">${esc(t[0])}</span>` : `<span>${esc(t[0])}</span>`;
+    if(t.length === 1){ const c0 = ci; ci += [...t[0]].length;
+      const p = /[A-Za-z0-9]/.test(t[0]) ? `<span class="lat" data-ci="${c0}">${esc(t[0])}</span>` : `<span>${esc(t[0])}</span>`;
       if(out.length && !/[「（『A-Za-z0-9]/.test(t[0])) out[out.length - 1] = `<span class="nw">${out[out.length - 1]}${p}</span>`; else out.push(p);
       continue;
     }
     const py = t[1].split(' ');
-    for(const [k, ch] of [...t[0]].entries()) out.push(`<ruby tabindex="0" data-tch="${esc(ch)}" data-tpy="${esc(py[k] || '')}" data-tw="${esc(t[0])}" data-twpy="${esc(t[1])}"${forms.includes(ch) ? ' class="hit"' : (lno && !(TD.LS[ch] <= lno)) ? ' class="unk"' : ''}>${esc(ch)}<rt>${esc(py[k] || '')}</rt></ruby>`);
+    for(const [k, ch] of [...t[0]].entries()) out.push(`<ruby data-ci="${ci++}" tabindex="0" data-tch="${esc(ch)}" data-tpy="${esc(py[k] || '')}" data-tw="${esc(t[0])}" data-twpy="${esc(t[1])}"${forms.includes(ch) ? ' class="hit"' : (lno && !(TD.LS[ch] <= lno)) ? ' class="unk"' : ''}>${esc(ch)}<rt>${esc(py[k] || '')}</rt></ruby>`);
   }
   return out.join('');
 }
@@ -1946,8 +1949,8 @@ async function renderTeacher(){
   const topicSel = tops.length > 1 ? `<label class="fl ttopic"><span class="lab">${esc(T('topic'))}</span><select id="tTopic"><option value="">${esc(T('allTopics'))} (${rest.length})</option>${tops.map(z => `<option value="${esc(z)}"${z === tTopic ? ' selected' : ''}>${esc(catName(z))} (${rest.filter(i => D.S[i].c === z).length})</option>`).join('')}</select></label>` : '';
   const rows = ids.map((id, j) => {
     const i = IDX[id], s = D.S[i], show = st.tAllTr || tTr.has(id);
-    return `<li${tSlot === j ? ' class="sel"' : ''}><div class="tsent zh">${tSentHTML(s, forms, tTM() ? 0 : lno)}<button class="say" data-say="${i}" aria-label="${esc(T('listen'))}">${spkSVG}</button>${altSel(s)}</div>
-      <div class="trow">${show ? `<span class="trtxt">${esc(trS(s))}</span>` : ''}<button class="ghost sm2" data-ttr="${esc(id)}">${esc(T(show ? 'hideTr' : 'showTr'))}</button>${opts ? `<select class="trep" data-trep="${j}" aria-label="${esc(T('tSwapWith'))}"><option value="">⇄ ${esc(T('tSwapWith'))}</option>${opts}</select>` : `<button class="ghost sm2 trepx" data-tnoswap="1">⇄ ${esc(T('tSwapWith'))}</button>`}<button class="ghost sm2 hwb" data-thw="${esc(id)}" aria-pressed="${hw.includes(id)}">📌 ${esc(T(hw.includes(id) ? 'tHwOn' : 'tHw'))}</button><button class="ghost sm2 tfbb" data-tfbs="${esc(id)}">⚑ ${esc(T('fbSent'))}</button><button class="ghost sm2" data-tdel="${j}" aria-label="${esc(T('remove'))}">✕</button></div></li>`;
+    return `<li data-sid="${esc(id)}"${tSlot === j ? ' class="sel"' : ''}><div class="tsent zh">${tSentHTML(s, forms, tTM() ? 0 : lno)}<button class="say" data-say="${i}" aria-label="${esc(T('listen'))}">${spkSVG}</button>${altSel(s)}</div>
+      <div class="trow">${show ? `<span class="trtxt">${trHTML(s)}</span>` : ''}<button class="ghost sm2" data-ttr="${esc(id)}">${esc(T(show ? 'hideTr' : 'showTr'))}</button>${opts ? `<select class="trep" data-trep="${j}" aria-label="${esc(T('tSwapWith'))}"><option value="">⇄ ${esc(T('tSwapWith'))}</option>${opts}</select>` : `<button class="ghost sm2 trepx" data-tnoswap="1">⇄ ${esc(T('tSwapWith'))}</button>`}<button class="ghost sm2 hwb" data-thw="${esc(id)}" aria-pressed="${hw.includes(id)}">📌 ${esc(T(hw.includes(id) ? 'tHwOn' : 'tHw'))}</button><button class="ghost sm2 tfbb" data-tfbs="${esc(id)}">⚑ ${esc(T('fbSent'))}</button><button class="ghost sm2" data-tdel="${j}" aria-label="${esc(T('remove'))}">✕</button></div></li>`;
   }).join('');
   $('tPage').innerHTML = `
     <div class="ttop">
@@ -2129,13 +2132,39 @@ function pickCard(exclude){
 }
 const spkSVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16 8.5a4.5 4.5 0 0 1 0 7M18.5 6a8 8 0 0 1 0 12" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>';
 // word choices: some sentences let you pick a word (country, food, job…); the pick replaces the words and translations
-function applyAlt(s, k){ const a = s.a[k] || s.a[0]; s.t = a[1]; s.en = a[2]; if(a[3] && Object.keys(a[3]).length) s.x = a[3]; else delete s.x; s.ak = k; }
+function applyAlt(s, k){ const a = s.a[k] || s.a[0]; s.t = a[1]; s.en = a[2]; if(a[4]) s.al = a[4]; else delete s.al; if(a[3] && Object.keys(a[3]).length) s.x = a[3]; else delete s.x; s.ak = k; }
 function applyAlts(){ for(const s of D.S) if(s.a){ const k = +(st.alt || {})[s.id] || 0; applyAlt(s, k); } }
 function altSel(s){
   if(!s.a) return '';
   return `<select class="altsel zh" data-alt="${esc(s.id)}" aria-label="${esc(T('altPick'))}" title="${esc(T('altPick'))}">${s.a.map((o, k) => `<option value="${k}"${k === (s.ak || 0) ? ' selected' : ''}>${esc(o[0])}</option>`).join('')}</select>`;
 }
-const cmainHTML = i => { const s = D.S[i]; return `<div class="sent zh">${sentHTML(s)}<button class="say" data-say="${i}" aria-label="${esc(T('listen'))}">${spkSVG}</button>${altSel(s)}</div><div class="en">${esc(trS(s))}</div>`; };
+// English words that point at Chinese characters: hover one and its characters light up (and the reverse)
+function trHTML(s){
+  const text = trS(s);
+  if(!s.al || TL() !== 'en') return esc(text);
+  const used = new Set(), spans = [];
+  s.al.forEach(([e], k) => {
+    const re = new RegExp(`(?<![A-Za-z0-9'])${e.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?![A-Za-z0-9]|'[A-Za-z])`, 'gi');
+    let m; while((m = re.exec(text))){ const a = m.index, b = a + m[0].length; let free = true; for(let i = a; i < b; i++) if(used.has(i)) free = false; if(free){ for(let i = a; i < b; i++) used.add(i); spans.push([a, b, k]); break; } }
+  });
+  spans.sort((x, y) => x[0] - y[0]);
+  let out = '', at = 0;
+  for(const [a, b, k] of spans){ out += esc(text.slice(at, a)) + `<span class="alw" data-al="${k}">${esc(text.slice(a, b))}</span>`; at = b; }
+  return out + esc(text.slice(at));
+}
+function alLight(el, on){
+  const box = el.closest('[data-sid]'); if(!box) return;
+  const s = D.S.find(x => x.id === box.dataset.sid); if(!s || !s.al) return;
+  let ks = [];
+  if(el.dataset.al !== undefined) ks = [+el.dataset.al];
+  else { const ci = +el.dataset.ci; s.al.forEach(([, ix], k) => { if(ix.includes(ci)) ks.push(k); }); }
+  const cis = new Set(ks.flatMap(k => s.al[k][1]));
+  box.querySelectorAll('[data-ci]').forEach(r => r.classList.toggle('alon', on && cis.has(+r.dataset.ci)));
+  box.querySelectorAll('[data-al]').forEach(w => w.classList.toggle('alon', on && ks.includes(+w.dataset.al)));
+}
+document.addEventListener('mouseover', e => { const el = e.target.closest && e.target.closest('[data-sid] [data-al], [data-sid] [data-ci]'); if(el) alLight(el, true); });
+document.addEventListener('mouseout', e => { const el = e.target.closest && e.target.closest('[data-sid] [data-al], [data-sid] [data-ci]'); if(el) alLight(el, false); });
+const cmainHTML = i => { const s = D.S[i]; return `<div data-sid="${esc(s.id)}"><div class="sent zh">${sentHTML(s)}<button class="say" data-say="${i}" aria-label="${esc(T('listen'))}">${spkSVG}</button>${altSel(s)}</div><div class="en">${trHTML(s)}</div></div>`; };
 document.addEventListener('change', e => {
   const el = e.target.closest && e.target.closest('[data-alt]'); if(!el || !D) return;
   const s = D.S.find(x => x.id === el.dataset.alt); if(!s) return;
