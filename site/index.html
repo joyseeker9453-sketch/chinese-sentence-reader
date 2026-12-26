@@ -105,7 +105,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Source Sans 
 .tfind .fl{display:flex;flex-direction:row;align-items:center;gap:10px}
 .tfind input{font-size:22px;width:6em;padding:4px 10px;border:2px solid var(--ink);border-radius:10px;background:var(--card)}
 .tfmsg{font-size:14px;color:var(--acc);align-self:center}
-.tfbb{color:var(--mute)}
+.tfbb{color:#b45309!important;border-color:#f0c48a!important;background:#fff8ec!important;font-weight:700}
 .tfbc{display:block;margin-top:10px}
 .tfbp{margin-top:26px;border-top:2px dashed var(--line);padding-top:12px}
 .tfbp p{font-size:14px;color:var(--mute)}
@@ -1890,7 +1890,7 @@ async function renderTeacher(){
   const rows = ids.map((id, j) => {
     const i = IDX[id], s = D.S[i], show = st.tAllTr || tTr.has(id);
     return `<li${tSlot === j ? ' class="sel"' : ''}><div class="tsent zh">${tSentHTML(s, forms, tTM() ? 0 : lno)}<button class="say" data-say="${i}" aria-label="${esc(T('listen'))}">${spkSVG}</button>${altSel(s)}</div>
-      <div class="trow">${show ? `<span class="trtxt">${esc(trS(s))}</span>` : ''}<button class="ghost sm2" data-ttr="${esc(id)}">${esc(T(show ? 'hideTr' : 'showTr'))}</button>${opts ? `<select class="trep" data-trep="${j}" aria-label="${esc(T('tSwapWith'))}"><option value="">⇄ ${esc(T('tSwapWith'))}</option>${opts}</select>` : ''}<button class="ghost sm2 hwb" data-thw="${esc(id)}" aria-pressed="${hw.includes(id)}">📌 ${esc(T(hw.includes(id) ? 'tHwOn' : 'tHw'))}</button><button class="ghost sm2" data-tdel="${j}" aria-label="${esc(T('remove'))}">✕</button><button class="ghost sm2 tfbb" data-tfbs="${esc(id)}">⚑ ${esc(T('fbSent'))}</button></div></li>`;
+      <div class="trow">${show ? `<span class="trtxt">${esc(trS(s))}</span>` : ''}<button class="ghost sm2" data-ttr="${esc(id)}">${esc(T(show ? 'hideTr' : 'showTr'))}</button>${opts ? `<select class="trep" data-trep="${j}" aria-label="${esc(T('tSwapWith'))}"><option value="">⇄ ${esc(T('tSwapWith'))}</option>${opts}</select>` : ''}<button class="ghost sm2 hwb" data-thw="${esc(id)}" aria-pressed="${hw.includes(id)}">📌 ${esc(T(hw.includes(id) ? 'tHwOn' : 'tHw'))}</button><button class="ghost sm2 tfbb" data-tfbs="${esc(id)}">⚑ ${esc(T('fbSent'))}</button><button class="ghost sm2" data-tdel="${j}" aria-label="${esc(T('remove'))}">✕</button></div></li>`;
   }).join('');
   $('tPage').innerHTML = `
     <div class="ttop">
