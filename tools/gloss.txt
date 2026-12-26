@@ -1028,3 +1028,4 @@
 韓 Korea | id=Korea | vi=Hàn Quốc
 春 spring (season) | id=musim semi | vi=mùa xuân
 程 journey; procedure | id=perjalanan; prosedur | vi=hành trình; quy trình
+折 to fold; discount (八折 = 20% off) | id=melipat; diskon (八折 = diskon 20%) | vi=gấp; giảm giá (八折 = giảm 20%)

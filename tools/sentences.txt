@@ -21,6 +21,11 @@
 我 要 一 個 袋子/N 。 | I need a bag. (at the checkout) | id=Saya perlu satu kantong. (di kasir) | vi=Cho tôi một cái túi. (ở quầy thu ngân)
 這 件 衣服/N 有 大/A 一點 的 嗎 ？ | Do you have this in a bigger size? | id=Baju ini ada ukuran yang lebih besar? | vi=Cái áo này có cỡ lớn hơn không?
 請 給/V 我 收據/N 。 | Please give me a receipt. | id=Tolong berikan saya struknya. | vi=Làm ơn đưa tôi hóa đơn.
+這個{zhège} 買一送一{mǎiyīsòngyī}/V 嗎 ？ | Is this buy one, get one free? | id=Ini beli satu gratis satu? | vi=Cái này mua một tặng một phải không?
+這 件 打/V 八 折{zhé}/N 。 | This one is 20% off. (you pay 80%) | id=Yang ini diskon 20%. (bayar 80%) | vi=Cái này giảm 20%. (trả 80%)
+有 會員/N 嗎 ？ | Do you have a membership? (the cashier asking) | id=Punya kartu member? (kasir bertanya) | vi=Có thẻ thành viên không? (thu ngân hỏi)
+刷卡/V 還是 付現{fùxiàn}/V ？ | Card or cash? (the cashier asking) | id=Pakai kartu atau tunai? (kasir bertanya) | vi=Quẹt thẻ hay trả tiền mặt? (thu ngân hỏi)
+我 要 付現{fùxiàn}/V 。 | I'll pay in cash. | id=Saya bayar tunai. | vi=Tôi trả tiền mặt.
 
 ## std | 日常生活 | 吃飯點餐 | Eating out
 我 餓/A 了 。 | I'm hungry. | id=Saya lapar. | vi=Tôi đói rồi.
