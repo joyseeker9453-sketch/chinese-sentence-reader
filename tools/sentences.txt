@@ -4,10 +4,10 @@
 
 ## std | 日常生活 | 打招呼與自我介紹 | Greetings & introductions
 你好 ！ 我 叫/V Maria 。 | Hello! My name is Maria. | id=Halo! Nama saya Maria. | vi=Xin chào! Tôi tên là Maria.
-我 是/V 菲律賓人/PN 。 | I am Filipino. | id=Saya orang Filipina. | vi=Tôi là người Philippines.
+我 是/V [菲律賓人/PN;印尼人/PN;越南人/PN;泰國人/PN;馬來西亞人/PN;日本人/PN;美國人/PN;緬甸人/PN;印度人/PN;韓國人/PN] 。 | I am [Filipino;Indonesian;Vietnamese;Thai;Malaysian;Japanese;American;Burmese;Indian;Korean]. | id=Saya orang [Filipina;Indonesia;Vietnam;Thailand;Malaysia;Jepang;Amerika;Myanmar;India;Korea]. | vi=Tôi là người [Philippines;Indonesia;Việt Nam;Thái Lan;Malaysia;Nhật Bản;Mỹ;Myanmar;Ấn Độ;Hàn Quốc].
 很 高興/A 認識/V 你 。 | Nice to meet you. | id=Senang berkenalan dengan Anda. | vi=Rất vui được làm quen với bạn.
 你 是/V 哪 國/N 人/N ？ | Which country are you from? | id=Anda dari negara mana? | vi=Bạn là người nước nào?
-我 在 工廠/N 工作/V 。 | I work in a factory. | id=Saya bekerja di pabrik. | vi=Tôi làm việc ở nhà máy.
+我 在 [工廠/N;辦公室/N;餐廳/N;醫院/N] 工作/V 。 | I work in [a factory;an office;a restaurant;a hospital]. | id=Saya bekerja di [pabrik;kantor;restoran;rumah sakit]. | vi=Tôi làm việc ở [nhà máy;văn phòng;nhà hàng;bệnh viện].
 我 來/V 臺灣/PN 兩 年/N 了 。 | I have been in Taiwan for two years. | id=Saya sudah dua tahun di Taiwan. | vi=Tôi đến Đài Loan được hai năm rồi.
 你 會 說/V 中文/N 嗎 ？ | Can you speak Chinese? | id=Anda bisa berbahasa Mandarin? | vi=Bạn biết nói tiếng Trung không?
 我 的 中文/N 不 太 好/A ， 請 說/V 慢/A 一點 。 | My Chinese isn't very good. Please speak a little slower. | id=Bahasa Mandarin saya kurang bagus. Tolong bicara lebih pelan. | vi=Tiếng Trung của tôi không giỏi lắm. Làm ơn nói chậm một chút.
@@ -24,7 +24,7 @@
 
 ## std | 日常生活 | 吃飯點餐 | Eating out
 我 餓/A 了 。 | I'm hungry. | id=Saya lapar. | vi=Tôi đói rồi.
-我 要 一 碗 牛肉麵/N 。 | I'd like a bowl of beef noodles. | id=Saya mau satu mangkuk mi daging sapi. | vi=Cho tôi một tô mì bò.
+我 要 一 碗 [牛肉麵/N;陽春麵/N;滷肉飯/N] 。 | I'd like a bowl of [beef noodles;plain noodle soup;braised pork rice]. | id=Saya mau satu mangkuk [mi daging sapi;mi kuah polos;nasi babi kecap]. | vi=Cho tôi một [tô mì bò;tô mì nước;chén cơm thịt kho].
 不要 辣/A ， 謝謝 。 | Not spicy, thank you. (when ordering food) | id=Jangan pedas, terima kasih. (saat memesan makanan) | vi=Đừng cay, cảm ơn. (khi gọi món)
 這 道 菜/N 很 好吃/A 。 | This dish is delicious. | id=Masakan ini enak sekali. | vi=Món này ngon lắm.
 內用/V 還是 外帶/V ？ | For here or to go? | id=Makan di sini atau dibawa pulang? | vi=Ăn ở đây hay mang về?
@@ -33,7 +33,7 @@
 老闆/N ， 我 要 結帳/V 。 | Excuse me, I'd like to pay the bill. (at a restaurant) | id=Permisi, saya mau bayar. (di restoran) | vi=Chủ quán ơi, tôi muốn tính tiền. (ở nhà hàng)
 
 ## std | 日常生活 | 交通 | Getting around
-我 坐/V 捷運/N 上班/V 。 | I take the MRT to work. | id=Saya naik MRT ke tempat kerja. | vi=Tôi đi tàu điện ngầm đi làm.
+我 坐/V [捷運/N;公車/N;火車/N] 上班/V 。 | I take [the MRT;the bus;the train] to work. | id=Saya naik [MRT;bus;kereta] ke tempat kerja. | vi=Tôi đi [tàu điện ngầm;xe buýt;tàu hỏa] đi làm.
 公車站/N 在 哪裡 ？ | Where is the bus stop? | id=Halte busnya di mana? | vi=Trạm xe buýt ở đâu?
 這 班 車/N 到/V 火車站/N 嗎 ？ | Does this bus go to the train station? | id=Bus ini ke stasiun kereta? | vi=Chuyến xe này có đến ga tàu không?
 請 在 前面/N 停/V 車/N 。 | Please stop up ahead. (to a taxi driver) | id=Tolong berhenti di depan. (kepada sopir taksi) | vi=Làm ơn dừng xe ở phía trước. (nói với tài xế taxi)
@@ -59,7 +59,7 @@
 這 個 藥/N 一 天 吃/V 三 次 。 | Take this medicine three times a day. | id=Obat ini diminum tiga kali sehari. | vi=Thuốc này uống ba lần một ngày.
 飯後 吃/V 藥/N 。 | Take the medicine after meals. | id=Minum obat sesudah makan. | vi=Uống thuốc sau bữa ăn.
 你 有 健保卡/N 嗎 ？ | Do you have an NHI card? | id=Anda punya kartu NHI? | vi=Bạn có thẻ bảo hiểm y tế không?
-我 對 海鮮/N 過敏/V 。 | I'm allergic to seafood. | id=Saya alergi makanan laut. | vi=Tôi bị dị ứng hải sản.
+我 對 [海鮮/N;花生/N;牛奶/N;雞蛋/N] 過敏/V 。 | I'm allergic to [seafood;peanuts;milk;eggs]. | id=Saya alergi [makanan laut;kacang tanah;susu;telur]. | vi=Tôi bị dị ứng [hải sản;đậu phộng;sữa;trứng].
 多 喝/V 水/N ， 好好 休息/V 。 | Drink plenty of water and get some rest. | id=Banyak minum air dan istirahat yang cukup. | vi=Uống nhiều nước, nghỉ ngơi cho tốt.
 
 ## std | 工廠 | 上下班與打卡 | Clocking in & out
@@ -125,7 +125,7 @@
 ## std | 金融 | 匯款 | Sending money
 我 想 匯款/V 。 | I want to send money. | id=Saya mau kirim uang. | vi=Tôi muốn chuyển tiền.
 我 要 寄/V 錢/N 回 家/N 。 | I want to send money home. | id=Saya mau kirim uang ke rumah. | vi=Tôi muốn gửi tiền về nhà.
-我 要 匯/V 錢/N 到 菲律賓/PN 。 | I want to send money to the Philippines. | id=Saya mau kirim uang ke Filipina. | vi=Tôi muốn chuyển tiền về Philippines.
+我 要 匯/V 錢/N 到 [菲律賓/PN;印尼/PN;越南/PN;泰國/PN;馬來西亞/PN;日本/PN;美國/PN;緬甸/PN;印度/PN;韓國/PN] 。 | I want to send money to [the Philippines;Indonesia;Vietnam;Thailand;Malaysia;Japan;the US;Myanmar;India;South Korea]. | id=Saya mau kirim uang ke [Filipina;Indonesia;Vietnam;Thailand;Malaysia;Jepang;Amerika Serikat;Myanmar;India;Korea Selatan]. | vi=Tôi muốn chuyển tiền về [Philippines;Indonesia;Việt Nam;Thái Lan;Malaysia;Nhật Bản;Mỹ;Myanmar;Ấn Độ;Hàn Quốc].
 匯款/V 要 多少 手續費/N ？ | How much is the fee to send money? | id=Biaya kirim uang berapa? | vi=Chuyển tiền mất bao nhiêu phí?
 對方/N 的 帳號/N 是 多少 ？ | What is the recipient's account number? | id=Nomor rekening penerimanya berapa? | vi=Số tài khoản của người nhận là bao nhiêu?
 請 填/V 收款人/N 的 名字/N 。 | Please fill in the recipient's name. | id=Tolong isi nama penerima. | vi=Vui lòng điền tên người nhận.
@@ -1093,7 +1093,7 @@ Wi-Fi 太 慢 ， 我 可以 先 去 煮 一 碗 麵/N 。 | The Wi-Fi is so slo
 我 的 中文 老師/N 需要 很 多 耐心/N 。 | My Chinese teacher needs a lot of patience. | id=Guru bahasa Mandarin saya butuh banyak kesabaran. | vi=Giáo viên tiếng Trung của tôi cần rất nhiều kiên nhẫn.
 
 ## std | 食物 | 肉類和海鮮 | Meat & seafood
-我 想 買 一 斤 豬肉/N 。 | I'd like to buy one jin (600 g) of pork. | id=Saya mau beli satu kati (600 gram) daging babi. | vi=Tôi muốn mua một cân (600 gam) thịt heo.
+我 想 買 一 斤 [豬肉/N;牛肉/N;雞肉/N] 。 | I'd like to buy one jin (600 g) of [pork;beef;chicken]. | id=Saya mau beli satu kati (600 gram) [daging babi;daging sapi;daging ayam]. | vi=Tôi muốn mua một cân (600 gam) [thịt heo;thịt bò;thịt gà].
 這 塊 牛肉/N 多少 錢 ？ | How much is this piece of beef? | id=Daging sapi yang ini berapa harganya? | vi=Miếng thịt bò này bao nhiêu tiền?
 請 幫 我 切/V 成 小 塊 。 | Please cut it into small pieces for me. (at the meat stall) | id=Tolong potongkan jadi potongan kecil. (di lapak daging) | vi=Làm ơn cắt giúp tôi thành miếng nhỏ. (ở quầy thịt)
 雞肉/N 要 煮/V 熟{shú} 才 能 吃 。 | Chicken must be cooked through before you eat it. | id=Daging ayam harus dimasak sampai matang baru boleh dimakan. | vi=Thịt gà phải nấu chín mới ăn được.
@@ -1158,9 +1158,9 @@ Wi-Fi 太 慢 ， 我 可以 先 去 煮 一 碗 麵/N 。 | The Wi-Fi is so slo
 
 ## std | 食物 | 點飲料 | Ordering drinks
 我 要 一 杯 珍珠奶茶/N ， 大 杯 。 | A large bubble milk tea, please. | id=Saya mau satu gelas bubble milk tea, ukuran besar. | vi=Cho tôi một ly trà sữa trân châu, ly lớn.
-甜度/N 要 半糖/N 。 | Half sugar, please. (ordering a drink) | id=Tingkat manisnya setengah gula. (saat memesan minuman) | vi=Độ ngọt lấy nửa đường. (khi gọi đồ uống)
+甜度/N 要 [半糖/N;微糖/N;少糖{shǎotáng}/N;無糖/N;全糖/N] 。 | [Half sugar;A little sugar (about 30%);Less sugar (about 70%);No sugar;Full sugar], please. (ordering a drink) | id=Tingkat manisnya [setengah gula;sedikit gula (sekitar 30%);kurang gula (sekitar 70%);tanpa gula;gula penuh]. (saat memesan minuman) | vi=Độ ngọt lấy [nửa đường;ít đường (khoảng 30%);bớt đường (khoảng 70%);không đường;đủ đường]. (khi gọi đồ uống)
 我 要 無糖/A 的 綠茶/N 。 | I'd like unsweetened green tea. | id=Saya mau teh hijau tanpa gula. | vi=Tôi muốn trà xanh không đường.
-冰塊/N 要 少冰/N 。 | Light ice, please. (ordering a drink) | id=Esnya sedikit saja. (saat memesan minuman) | vi=Đá thì ít đá. (khi gọi đồ uống)
+冰塊/N 要 [少冰{shǎobīng}/N;微冰/N;去冰/N;正常冰{zhèngchángbīng}/N] 。 | [Light ice;Very little ice;No ice;Regular ice], please. (ordering a drink) | id=Esnya [sedikit saja;sedikit sekali;tidak usah;normal]. (saat memesan minuman) | vi=Đá thì [ít đá;rất ít đá;không đá;đá bình thường]. (khi gọi đồ uống)
 去冰/V ， 微糖/N ， 謝謝 。 | No ice, a little sugar, thanks. (ordering a drink) | id=Tanpa es, gula sedikit, terima kasih. (saat memesan minuman) | vi=Không đá, ít đường, cảm ơn. (khi gọi đồ uống)
 可以 做 熱/A 的 嗎 ？ | Can you make it hot? (ordering a drink) | id=Bisa dibuat yang panas? (saat memesan minuman) | vi=Có thể làm nóng không? (khi gọi đồ uống)
 全糖/N 太 甜 了 ， 我 要 三分糖/N 。 | Full sugar is too sweet. I'll have 30% sugar. | id=Gula penuh terlalu manis, saya mau gula tiga puluh persen. | vi=Đường bình thường ngọt quá, tôi lấy ba mươi phần trăm đường.
@@ -1303,7 +1303,7 @@ Wi-Fi 太 慢 ， 我 可以 先 去 煮 一 碗 麵/N 。 | The Wi-Fi is so slo
 ## std | 辦公室 | 面試與新工作 | Job interviews & a new job
 請 先 自我 介紹/V 一下 。 | Please introduce yourself first. | id=Silakan perkenalkan diri dulu. | vi=Mời bạn giới thiệu bản thân trước.
 你 為什麼 想 來 我們 公司/N ？ | Why do you want to join our company? | id=Kenapa Anda ingin bekerja di perusahaan kami? | vi=Tại sao bạn muốn vào công ty chúng tôi?
-我 以前 做 過 業務/N 。 | I used to work in sales. | id=Dulu saya pernah kerja di bagian penjualan. | vi=Trước đây tôi từng làm kinh doanh.
+我 以前 做 過 [業務/N;工程師/N;會計{kuàijì}/N;護理師/N] 。 | I used to work [in sales;as an engineer;as an accountant;as a nurse]. | id=Dulu saya pernah kerja [di bagian penjualan;sebagai insinyur;sebagai akuntan;sebagai perawat]. | vi=Trước đây tôi từng làm [kinh doanh;kỹ sư;kế toán;y tá].
 我 會 說 三 種 語言/N 。 | I speak three languages. | id=Saya bisa berbicara tiga bahasa. | vi=Tôi nói được ba thứ tiếng.
 薪水/N 大概 多少 ？ | Roughly what's the salary? | id=Gajinya kira-kira berapa? | vi=Lương khoảng bao nhiêu?
 什麼 時候 可以 開始 上班/V ？ | When can I start work? | id=Kapan saya bisa mulai kerja? | vi=Khi nào tôi có thể bắt đầu đi làm?

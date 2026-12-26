@@ -144,6 +144,18 @@ def sandhi(toks):
 
 POSRANK = {'V': 0, 'N': 1, 'A': 2}
 
+# A sentence can offer a choice of words: [菲律賓人/PN;印尼人/PN] in the Chinese and [Filipino;Indonesian]
+# at the same place in each translation. The first option is the sentence as it is normally shown.
+GRP = re.compile(r'\[([^\[\]]*;[^\[\]]*)\]')
+def expand(line):
+    groups = GRP.findall(line)
+    if not groups: return [line], []
+    n = len(groups[0].split(';'))
+    assert all(len(g.split(';')) == n for g in groups), line
+    zh_groups = GRP.findall(line.split('|')[0])
+    labels = ['·'.join(re.sub(r'\{.*?\}|/.*$', '', g.split(';')[k]) for g in zh_groups) for k in range(n)]
+    return [GRP.sub(lambda m: m.group(1).split(';')[k], line) for k in range(n)], labels
+
 def parse(path):
     out, meta = [], None
     for raw in open(path, encoding='utf-8'):
@@ -153,6 +165,14 @@ def parse(path):
         if line.startswith('## '):
             meta = [x.strip() for x in line[3:].split('|')]
             continue
+        lines, labels = expand(line)
+        recs = [parse_one(l, meta) for l in lines]
+        if labels: recs[0]['alt'] = [(labels[0], dict(recs[0]))] + list(zip(labels[1:], recs[1:]))
+        out.append(recs[0])
+    return out
+
+def parse_one(line, meta):
+    if True:
         parts = [x.strip() for x in line.split('|')]
         zh, en = parts[0], parts[1]
         tr = {}
@@ -178,17 +198,16 @@ def parse(path):
         sandhi(toks)
         han = [t for t in toks if 'py' in t and t['pos'] != 'PN'] or [t for t in toks if 'py' in t]
         focus = max(han, key=lambda t: (t['n'], -POSRANK.get(t['pos'], 3)))
-        out.append({'v': meta[0], 'cat': meta[1], 'sub': meta[2], 'subEn': meta[3],
-                    'en': en, 'tr': tr, 'toks': toks, 'n': focus['n'], 'lv': focus['lv'],
-                    'focus': focus['w'], 'fpos': focus['pos'] or '其他'})
-    return out
+        return {'v': meta[0], 'cat': meta[1], 'sub': meta[2], 'subEn': meta[3],
+                'en': en, 'tr': tr, 'toks': toks, 'n': focus['n'], 'lv': focus['lv'],
+                'focus': focus['w'], 'fpos': focus['pos'] or '其他'}
 
 S = parse('sentences.txt')
 
 # character table (only chars used)
 used = collections.OrderedDict()
 for s in S:
-    for t in s['toks']:
+    for t in [t for r in ([s] + [r for _, r in s.get('alt', [])[1:]]) for t in r['toks']]:
         for k, c in enumerate(t['w']):
             if 'py' in t and HAN.match(c):
                 u = used.setdefault(c, {'py': [], 'lv': char_level(c)['lv'], 'n': char_level(c)['n'],
@@ -212,8 +231,9 @@ if missing:
     print('MISSING GLOSS:', ''.join(missing)); raise SystemExit(1)
 for c in used: used[c]['en'] = G[c]
 for s_ in S:
-    for t in s_['toks']:
-        for k in ('tbcl', 'ov'): t.pop(k, None)
+    for r in [s_] + [r for _, r in s_.get('alt', [])[1:]]:
+        for t in r['toks']:
+            for k in ('tbcl', 'ov'): t.pop(k, None)
 json.dump({'sentences': S, 'chars': used}, open('data_raw.json', 'w'), ensure_ascii=False)
 print(len(S), 'sentences;', len(used), 'unique chars')
 
@@ -221,13 +241,10 @@ print(len(S), 'sentences;', len(used), 'unique chars')
 POSL = {'V': 'V', 'N': 'N', 'A': 'A', 'PN': 'PN'}
 out_s = []
 SEEN = set()
+def ctoks(r):
+    return [[t['w'], ' '.join(t['py']), t['lv'], t['pos']] if 'py' in t else [t['w']] for t in r['toks']]
 for s_ in S:
-    toks = []
-    for t in s_['toks']:
-        if 'py' in t:
-            toks.append([t['w'], ' '.join(t['py']), t['lv'], t['pos']])
-        else:
-            toks.append([t['w']])
+    toks = ctoks(s_)
     key = s_['v'] + '|' + ''.join(t['w'] for t in s_['toks'])
     h = 0x811c9dc5
     for ch in key.encode('utf-8'):
@@ -241,6 +258,7 @@ for s_ in S:
     rec = {'id': sid, 'v': s_['v'], 'c': s_['cat'], 's': s_['sub'], 'se': s_['subEn'], 't': toks,
            'en': s_['en'], 'lv': s_['lv'], 'n': s_['n'], 'f': s_['focus'], 'fp': s_['fpos']}
     if s_['tr']: rec['x'] = s_['tr']
+    if s_.get('alt'): rec['a'] = [[lab, ctoks(r), r['en'], r['tr']] for lab, r in s_['alt']]   # word choices
     out_s.append(rec)
 out_c = {c: [' / '.join(u['py']), u['lv'], u['sc'], u['seq'], u['en']] + ([GX[c]] if c in GX else []) for c, u in used.items()}
 # Subtopic names in other site languages (subtopics.txt: 子題 | id | vi)

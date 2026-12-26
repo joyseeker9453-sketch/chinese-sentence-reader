@@ -1019,3 +1019,12 @@
 其 its; that | id=-nya; itu | vi=của nó; đó
 通 to go through; to notify | id=melewati; memberi tahu | vi=thông qua; thông báo
 視 to look at; video | id=melihat; video | vi=nhìn; video
+尼 nun; used in names (印尼 Indonesia) | id=biksuni; dipakai dalam nama (印尼 Indonesia) | vi=ni cô; dùng trong tên riêng (印尼 Indonesia)
+南 south | id=selatan | vi=phía nam
+泰 peaceful; Thai | id=damai; Thailand | vi=yên ổn; Thái
+亞 Asia; second | id=Asia; kedua | vi=châu Á; thứ hai
+緬 distant; used in 緬甸 (Myanmar) | id=jauh; dipakai dalam 緬甸 (Myanmar) | vi=xa xôi; dùng trong 緬甸 (Myanmar)
+甸 suburbs; used in 緬甸 (Myanmar) | id=pinggiran kota; dipakai dalam 緬甸 (Myanmar) | vi=vùng ngoại ô; dùng trong 緬甸 (Myanmar)
+韓 Korea | id=Korea | vi=Hàn Quốc
+春 spring (season) | id=musim semi | vi=mùa xuân
+程 journey; procedure | id=perjalanan; prosedur | vi=hành trình; quy trình
