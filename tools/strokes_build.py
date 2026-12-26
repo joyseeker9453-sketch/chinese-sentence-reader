@@ -12,7 +12,8 @@ Make Me a Hanzi stroke whose direction fits its type:
   * a 橫/提 drawn leftward in the mainland form (撇 there, e.g. 比 北 老 化 反) is numbered at its
     other end, where the Taiwan stroke starts.
 Characters with a different stroke count (艹 辶 者 以 …) keep the stroke list instead.
-Writes site/strokes/<hex>.json = {"s": [svg paths], "m": [[x, y] start of each stroke]} and
+Writes site/strokes/<hex>.json = {"s": [svg paths], "m": [[x, y] start of each stroke],
+"d": [stroke centre lines, used to animate each stroke being written]} and
 adds the covered characters to site/teacher.json as "SO".
 """
 import json, math, os
@@ -64,7 +65,8 @@ for c, k in t['K'].items():
     if len(d['strokes']) != len(k[3]): continue
     m = match(k[3], d['medians'])
     if not m: continue
-    json.dump({'s': [d['strokes'][j] for j, _ in m], 'm': [d['medians'][j][-1 if o else 0] for j, o in m]},
+    json.dump({'s': [d['strokes'][j] for j, _ in m], 'm': [d['medians'][j][-1 if o else 0] for j, o in m],
+               'd': [d['medians'][j][::-1] if o else d['medians'][j] for j, o in m]},
               open(os.path.join(OUT, '%x.json' % ord(c)), 'w'), separators=(',', ':'))
     ok.append(c)
 t['SO'] = ''.join(ok)
