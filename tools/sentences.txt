@@ -18,25 +18,25 @@
 我 要 買/V 兩 瓶 水/N 。 | I want to buy two bottles of water. | id=Saya mau beli dua botol air. | vi=Tôi muốn mua hai chai nước.
 請問 ， 超市/N 在 哪裡 ？ | Excuse me, where is the supermarket? | id=Permisi, supermarketnya di mana? | vi=Xin hỏi, siêu thị ở đâu?
 可以 刷卡/V 嗎 ？ | Can I pay by card? | id=Bisa bayar pakai kartu? | vi=Có thể quẹt thẻ không?
-我 要 一 個 袋子/N 。 | I need a bag. | id=Saya perlu satu kantong. | vi=Cho tôi một cái túi.
+我 要 一 個 袋子/N 。 | I need a bag. (at the checkout) | id=Saya perlu satu kantong. (di kasir) | vi=Cho tôi một cái túi. (ở quầy thu ngân)
 這 件 衣服/N 有 大/A 一點 的 嗎 ？ | Do you have this in a bigger size? | id=Baju ini ada ukuran yang lebih besar? | vi=Cái áo này có cỡ lớn hơn không?
 請 給/V 我 收據/N 。 | Please give me a receipt. | id=Tolong berikan saya struknya. | vi=Làm ơn đưa tôi hóa đơn.
 
 ## std | 日常生活 | 吃飯點餐 | Eating out
 我 餓/A 了 。 | I'm hungry. | id=Saya lapar. | vi=Tôi đói rồi.
 我 要 一 碗 牛肉麵/N 。 | I'd like a bowl of beef noodles. | id=Saya mau satu mangkuk mi daging sapi. | vi=Cho tôi một tô mì bò.
-不要 辣/A ， 謝謝 。 | Not spicy, thank you. | id=Jangan pedas, terima kasih. | vi=Đừng cay, cảm ơn.
+不要 辣/A ， 謝謝 。 | Not spicy, thank you. (when ordering food) | id=Jangan pedas, terima kasih. (saat memesan makanan) | vi=Đừng cay, cảm ơn. (khi gọi món)
 這 道 菜/N 很 好吃/A 。 | This dish is delicious. | id=Masakan ini enak sekali. | vi=Món này ngon lắm.
 內用/V 還是 外帶/V ？ | For here or to go? | id=Makan di sini atau dibawa pulang? | vi=Ăn ở đây hay mang về?
 請 給/V 我 菜單/N 。 | Please give me the menu. | id=Tolong berikan saya menunya. | vi=Làm ơn đưa tôi thực đơn.
 我 不 吃/V 豬肉/N 。 | I don't eat pork. | id=Saya tidak makan daging babi. | vi=Tôi không ăn thịt heo.
-老闆/N ， 我 要 結帳/V 。 | Excuse me, I'd like to pay the bill. | id=Permisi, saya mau bayar. | vi=Chủ quán ơi, tôi muốn tính tiền.
+老闆/N ， 我 要 結帳/V 。 | Excuse me, I'd like to pay the bill. (at a restaurant) | id=Permisi, saya mau bayar. (di restoran) | vi=Chủ quán ơi, tôi muốn tính tiền. (ở nhà hàng)
 
 ## std | 日常生活 | 交通 | Getting around
 我 坐/V 捷運/N 上班/V 。 | I take the MRT to work. | id=Saya naik MRT ke tempat kerja. | vi=Tôi đi tàu điện ngầm đi làm.
 公車站/N 在 哪裡 ？ | Where is the bus stop? | id=Halte busnya di mana? | vi=Trạm xe buýt ở đâu?
 這 班 車/N 到/V 火車站/N 嗎 ？ | Does this bus go to the train station? | id=Bus ini ke stasiun kereta? | vi=Chuyến xe này có đến ga tàu không?
-請 在 前面/N 停/V 車/N 。 | Please stop up ahead. | id=Tolong berhenti di depan. | vi=Làm ơn dừng xe ở phía trước.
+請 在 前面/N 停/V 車/N 。 | Please stop up ahead. (to a taxi driver) | id=Tolong berhenti di depan. (kepada sopir taksi) | vi=Làm ơn dừng xe ở phía trước. (nói với tài xế taxi)
 我 迷路/V 了 。 | I'm lost. | id=Saya tersesat. | vi=Tôi bị lạc đường rồi.
 騎/V 機車/N 要 戴/V 安全帽/N 。 | You must wear a helmet when riding a scooter. | id=Naik motor harus pakai helm. | vi=Đi xe máy phải đội mũ bảo hiểm.
 從 這裡 走/V 過去 要 多久 ？ | How long does it take to walk there from here? | id=Jalan kaki dari sini ke sana berapa lama? | vi=Từ đây đi bộ đến đó mất bao lâu?
@@ -83,23 +83,23 @@
 搬/V 重/A 的 東西/N 要 兩 個 人/N 。 | It takes two people to carry heavy things. | id=Barang berat harus diangkat dua orang. | vi=Đồ nặng phải hai người khiêng.
 
 ## std | 工廠 | 機器操作 | Operating machines
-先 按/V 這 個 按鈕/N 。 | First press this button. | id=Tekan tombol ini dulu. | vi=Bấm nút này trước.
+先 按/V 這 個 按鈕/N 。 | First press this button. (operating a machine) | id=Tekan tombol ini dulu. (saat mengoperasikan mesin) | vi=Bấm nút này trước. (khi vận hành máy)
 紅燈/N 亮/V 了 就 停/V 機器/N 。 | When the red light comes on, stop the machine. | id=Kalau lampu merah menyala, matikan mesinnya. | vi=Đèn đỏ sáng thì dừng máy.
 機器/N 壞/A 了 ， 怎麼辦 ？ | The machine is broken. What should we do? | id=Mesinnya rusak. Bagaimana ini? | vi=Máy hỏng rồi, làm sao bây giờ?
-請 教/V 我 怎麼 用/V 。 | Please teach me how to use it. | id=Tolong ajari saya cara memakainya. | vi=Làm ơn chỉ tôi cách dùng.
+請 教/V 我 怎麼 用/V 。 | Please teach me how to use it. (operating a machine) | id=Tolong ajari saya cara memakainya. (saat mengoperasikan mesin) | vi=Làm ơn chỉ tôi cách dùng. (khi vận hành máy)
 用/V 完 要 關/V 電源/N 。 | Turn off the power when you're done. | id=Setelah selesai, matikan listriknya. | vi=Dùng xong phải tắt nguồn điện.
 這 台 機器/N 要 每天 清潔/V 。 | This machine needs to be cleaned every day. | id=Mesin ini harus dibersihkan setiap hari. | vi=Máy này phải vệ sinh mỗi ngày.
-溫度/N 不可以 太 高/A 。 | The temperature must not be too high. | id=Suhunya tidak boleh terlalu tinggi. | vi=Nhiệt độ không được quá cao.
+溫度/N 不可以 太 高/A 。 | The temperature must not be too high. (operating a machine) | id=Suhunya tidak boleh terlalu tinggi. (saat mengoperasikan mesin) | vi=Nhiệt độ không được quá cao. (khi vận hành máy)
 有 問題/N 就 叫/V 師傅/N 。 | If there's a problem, call the technician. | id=Kalau ada masalah, panggil teknisi. | vi=Có vấn đề thì gọi thợ kỹ thuật.
 
 ## std | 工廠 | 品質檢查 | Quality check
 這 個 產品/N 有 問題/N 。 | This product has a problem. | id=Produk ini bermasalah. | vi=Sản phẩm này có vấn đề.
-請 檢查/V 一下 。 | Please check it. | id=Tolong diperiksa. | vi=Làm ơn kiểm tra một chút.
+請 檢查/V 一下 。 | Please check it. (quality check) | id=Tolong diperiksa. (pemeriksaan kualitas) | vi=Làm ơn kiểm tra một chút. (kiểm tra chất lượng)
 這些 是 不良品/N 。 | These are defective products. | id=Ini barang cacat. | vi=Đây là hàng lỗi.
-尺寸/N 不 對/A 。 | The size is wrong. | id=Ukurannya salah. | vi=Kích thước không đúng.
+尺寸/N 不 對/A 。 | The size is wrong. (quality check) | id=Ukurannya salah. (pemeriksaan kualitas) | vi=Kích thước không đúng. (kiểm tra chất lượng)
 好/A 的 放/V 左邊/N ， 壞/A 的 放/V 右邊/N 。 | Put the good ones on the left and the bad ones on the right. | id=Yang bagus taruh di kiri, yang rusak taruh di kanan. | vi=Hàng tốt để bên trái, hàng hỏng để bên phải.
 每 一 箱 都 要 貼/V 標籤/N 。 | Every box needs a label. | id=Setiap kardus harus ditempel label. | vi=Mỗi thùng đều phải dán nhãn.
-今天 要 做/V 五百 個 。 | We need to make five hundred today. | id=Hari ini harus membuat lima ratus buah. | vi=Hôm nay phải làm năm trăm cái.
+今天 要 做/V 五百 個 。 | We need to make five hundred today. (production target) | id=Hari ini harus membuat lima ratus buah. (target produksi) | vi=Hôm nay phải làm năm trăm cái. (chỉ tiêu sản xuất)
 數量/N 要 算/V 清楚/A 。 | Count the quantity carefully. | id=Jumlahnya harus dihitung dengan teliti. | vi=Số lượng phải đếm cho kỹ.
 
 ## std | 工廠 | 請假 | Asking for leave
@@ -107,9 +107,9 @@
 我 生病/V 了 。 | I'm sick. | id=Saya sakit. | vi=Tôi bị bệnh rồi.
 我 要 請 病假/N 。 | I want to take sick leave. | id=Saya mau ambil cuti sakit. | vi=Tôi muốn xin nghỉ ốm.
 請假/V 要 先 填/V 請假單/N 。 | To take leave, fill in a leave form first. | id=Mau cuti harus isi formulir cuti dulu. | vi=Xin nghỉ phải điền đơn xin nghỉ trước.
-我 家裡/N 有 事/N 。 | I have a family matter. | id=Ada urusan keluarga. | vi=Nhà tôi có việc.
+我 家裡/N 有 事/N 。 | I have a family matter. (when asking for leave) | id=Ada urusan keluarga. (saat minta izin cuti) | vi=Nhà tôi có việc. (khi xin nghỉ phép)
 我 要 回/V 國/N 一 個 星期/N 。 | I'm going back to my country for a week. | id=Saya mau pulang kampung satu minggu. | vi=Tôi muốn về nước một tuần.
-請 你 幫/V 我 跟 組長{zǔzhǎng}/N 說/V 。 | Please tell the team leader for me. | id=Tolong bantu sampaikan ke ketua tim. | vi=Nhờ bạn nói giúp tôi với tổ trưởng.
+請 你 幫/V 我 跟 組長{zǔzhǎng}/N 說/V 。 | Please tell the team leader for me. (when asking for leave) | id=Tolong bantu sampaikan ke ketua tim. (saat minta izin cuti) | vi=Nhờ bạn nói giúp tôi với tổ trưởng. (khi xin nghỉ phép)
 醫生/N 說 我 要 休息/V 兩 天 。 | The doctor says I need two days of rest. | id=Kata dokter saya harus istirahat dua hari. | vi=Bác sĩ nói tôi phải nghỉ hai ngày.
 
 ## std | 工廠 | 薪水與加班 | Pay & overtime
@@ -130,14 +130,14 @@
 對方/N 的 帳號/N 是 多少 ？ | What is the recipient's account number? | id=Nomor rekening penerimanya berapa? | vi=Số tài khoản của người nhận là bao nhiêu?
 請 填/V 收款人/N 的 名字/N 。 | Please fill in the recipient's name. | id=Tolong isi nama penerima. | vi=Vui lòng điền tên người nhận.
 錢/N 什麼 時候 會 到/V ？ | When will the money arrive? | id=Uangnya kapan sampai? | vi=Khi nào tiền đến?
-請 帶/V 護照/N 和 居留證/N 。 | Please bring your passport and ARC. | id=Tolong bawa paspor dan ARC. | vi=Vui lòng mang hộ chiếu và thẻ cư trú.
+請 帶/V 護照/N 和 居留證/N 。 | Please bring your passport and ARC. (to send money) | id=Tolong bawa paspor dan ARC. (untuk mengirim uang) | vi=Vui lòng mang hộ chiếu và thẻ cư trú. (để gửi tiền)
 
 ## std | 金融 | 換錢 | Exchanging money
 我 想 換/V 錢/N 。 | I'd like to exchange money. | id=Saya mau tukar uang. | vi=Tôi muốn đổi tiền.
 我 要 把 美金/N 換成/V 臺幣/N 。 | I want to change US dollars into NT dollars. | id=Saya mau menukar dolar AS ke dolar Taiwan. | vi=Tôi muốn đổi đô la Mỹ sang Đài tệ.
 這裡 可以 換/V 外幣/N 嗎 ？ | Can I exchange foreign currency here? | id=Di sini bisa tukar mata uang asing? | vi=Ở đây có đổi ngoại tệ không?
 你 要 換/V 多少 ？ | How much do you want to exchange? | id=Mau tukar berapa? | vi=Bạn muốn đổi bao nhiêu?
-我 要 換/V 一萬 塊 。 | I want to exchange ten thousand dollars. | id=Saya mau tukar sepuluh ribu. | vi=Tôi muốn đổi mười nghìn.
+我 要 換/V 一萬 塊 。 | I want to exchange NT$10,000. | id=Saya mau tukar NT$10.000. | vi=Tôi muốn đổi 10.000 Đài tệ.
 機場/N 也 可以 換/V 錢/N 。 | You can also exchange money at the airport. | id=Di bandara juga bisa tukar uang. | vi=Ở sân bay cũng đổi tiền được.
 換/V 錢/N 要 帶/V 護照/N 。 | Bring your passport to exchange money. | id=Tukar uang harus bawa paspor. | vi=Đổi tiền phải mang hộ chiếu.
 請 給/V 我 小鈔/N 。 | Please give me small bills. | id=Tolong berikan saya uang pecahan kecil. | vi=Làm ơn đưa tôi tiền lẻ.
@@ -153,12 +153,12 @@
 你 可以 在 手機/N 上 查/V 匯率{huìlǜ}/N 。 | You can check the exchange rate on your phone. | id=Anda bisa cek kurs di HP. | vi=Bạn có thể xem tỷ giá trên điện thoại.
 
 ## std | 金融 | ATM 操作 | Using the ATM
-請 插入/V 卡片/N 。 | Please insert your card. | id=Silakan masukkan kartu. | vi=Vui lòng đưa thẻ vào.
+請 插入/V 卡片/N 。 | Please insert your card. (ATM screen) | id=Silakan masukkan kartu. (layar ATM) | vi=Vui lòng đưa thẻ vào. (màn hình ATM)
 請 輸入/V 密碼/N 。 | Please enter your PIN. | id=Silakan masukkan PIN. | vi=Vui lòng nhập mã PIN.
 我 要 在 ATM 領/V 錢/N 。 | I want to withdraw money at the ATM. | id=Saya mau tarik uang di ATM. | vi=Tôi muốn rút tiền ở ATM.
-請 選擇/V 金額/N 。 | Please select an amount. | id=Silakan pilih jumlahnya. | vi=Vui lòng chọn số tiền.
-請 取回/V 卡片/N 。 | Please take your card. | id=Silakan ambil kartu Anda. | vi=Vui lòng lấy lại thẻ.
-你 要 印/V 明細表/N 嗎 ？ | Do you want to print a receipt? | id=Mau cetak struk? | vi=Bạn có muốn in biên lai không?
+請 選擇/V 金額/N 。 | Please select an amount. (ATM screen) | id=Silakan pilih jumlahnya. (layar ATM) | vi=Vui lòng chọn số tiền. (màn hình ATM)
+請 取回/V 卡片/N 。 | Please take your card. (ATM screen) | id=Silakan ambil kartu Anda. (layar ATM) | vi=Vui lòng lấy lại thẻ. (màn hình ATM)
+你 要 印/V 明細表/N 嗎 ？ | Do you want to print a receipt? (ATM screen) | id=Mau cetak struk? (layar ATM) | vi=Bạn có muốn in biên lai không? (màn hình ATM)
 密碼/N 錯/A 三 次 ， 卡片/N 會 被 鎖/V 。 | If you enter the wrong PIN three times, the card will be locked. | id=Salah PIN tiga kali, kartunya akan terblokir. | vi=Nhập sai mã PIN ba lần, thẻ sẽ bị khóa.
 跨行/A 領/V 錢/N 要 手續費/N 。 | Withdrawing at another bank's ATM costs a fee. | id=Tarik uang di bank lain kena biaya. | vi=Rút tiền khác ngân hàng sẽ mất phí.
 
@@ -166,8 +166,8 @@
 我 想 開戶/V 。 | I'd like to open an account. | id=Saya mau buka rekening. | vi=Tôi muốn mở tài khoản.
 開戶/V 要 帶/V 什麼 ？ | What do I need to bring to open an account? | id=Buka rekening harus bawa apa? | vi=Mở tài khoản cần mang gì?
 外國人/N 開戶 要 帶/V 居留證/N 。 | Foreigners need to bring their ARC to open an account. | id=Orang asing buka rekening harus bawa ARC. | vi=Người nước ngoài mở tài khoản phải mang thẻ cư trú.
-請 填/V 這 張 表格/N 。 | Please fill in this form. | id=Tolong isi formulir ini. | vi=Vui lòng điền tờ đơn này.
-請 在 這裡 簽名/V 。 | Please sign here. | id=Silakan tanda tangan di sini. | vi=Vui lòng ký tên ở đây.
+請 填/V 這 張 表格/N 。 | Please fill in this form. (at the bank) | id=Tolong isi formulir ini. (di bank) | vi=Vui lòng điền tờ đơn này. (ở ngân hàng)
+請 在 這裡 簽名/V 。 | Please sign here. (at the bank) | id=Silakan tanda tangan di sini. (di bank) | vi=Vui lòng ký tên ở đây. (ở ngân hàng)
 你 要 存/V 多少 錢/N ？ | How much do you want to deposit? | id=Mau setor berapa? | vi=Bạn muốn gửi bao nhiêu tiền?
 這 是 你 的 存摺/N 和 提款卡/N 。 | Here are your passbook and ATM card. | id=Ini buku tabungan dan kartu ATM Anda. | vi=Đây là sổ tiết kiệm và thẻ rút tiền của bạn.
 要不要 申請/V 網路銀行/N ？ | Would you like to apply for online banking? | id=Mau daftar internet banking? | vi=Bạn có muốn đăng ký ngân hàng trực tuyến không?
@@ -300,7 +300,7 @@
 收款人/N 的 名字/N 太 長/A ， 表格/N 寫 不 下 。 | The recipient's name is too long to fit on the form. | id=Nama penerimanya terlalu panjang, tidak muat di formulir. | vi=Tên người nhận dài quá, viết không vừa tờ đơn.
 
 ## fun | 金融 | 換錢大作戰 | The great money swap
-我 換/V 了 一萬 塊 ， 覺得 自己 是 有錢人/N 。 | I exchanged ten thousand dollars and felt like a rich person. | id=Saya tukar sepuluh ribu, rasanya seperti orang kaya. | vi=Tôi đổi mười nghìn, thấy mình như người giàu.
+我 換/V 了 一萬 塊 ， 覺得 自己 是 有錢人/N 。 | I exchanged NT$10,000 and felt like a rich person. | id=Saya tukar NT$10.000, rasanya seperti orang kaya. | vi=Tôi đổi 10.000 Đài tệ, thấy mình như người giàu.
 換 錢 的 時候 ， 我 的 數學/N 突然 變 好 了 。 | When I exchange money, my math suddenly gets better. | id=Waktu tukar uang, matematika saya tiba-tiba jadi bagus. | vi=Lúc đổi tiền, môn toán của tôi bỗng giỏi hẳn lên.
 我 要 小鈔/N ， 因為 夜市/N 老闆 怕/V 大鈔/N 。 | I want small bills because night-market vendors are scared of big ones. | id=Saya mau uang kecil, karena pedagang pasar malam takut uang besar. | vi=Tôi muốn tiền lẻ vì chủ sạp chợ đêm sợ tiền chẵn.
 美金/N 換成/V 臺幣/N ， 錢 變 多 了 ， 好 神奇/A ！ | Turn US dollars into NT dollars and the money multiplies. Like magic! | id=Dolar AS ditukar ke dolar Taiwan, uangnya jadi banyak, ajaib! | vi=Đổi đô la Mỹ sang Đài tệ, tiền nhiều lên, thần kỳ ghê!
@@ -323,7 +323,7 @@ ATM 吃/V 了 我 的 卡片/N ， 它 一定 很 餓/A 。 | The ATM ate my car
 密碼/N 錯/A 三 次 ， 卡片/N 就 被 關 起來 了 。 | Three wrong PINs, and the card gets locked up. | id=Salah PIN tiga kali, kartunya langsung dikurung. | vi=Sai mã PIN ba lần, thẻ liền bị nhốt lại.
 我 按/V 了 「 查詢/V 餘額/N 」 ， 然後 很 後悔/V 。 | I pressed "check balance," and then I really regretted it. | id=Saya tekan "cek saldo", lalu sangat menyesal. | vi=Tôi bấm "xem số dư", rồi hối hận vô cùng.
 明細表/N 上 的 數字/N ， 讓 我 安靜/A 了 三 分鐘 。 | The number on the receipt kept me silent for three minutes. | id=Angka di struk itu membuat saya diam tiga menit. | vi=Con số trên biên lai làm tôi im lặng ba phút.
-跨行/A 手續費/N 十五 塊 ， 那 是 我 的 一 杯 飲料/N ！ | A fifteen-dollar interbank fee? That's one of my drinks! | id=Biaya antarbank lima belas dolar, itu segelas minuman saya! | vi=Phí liên ngân hàng mười lăm đồng, đó là một ly nước của tôi đấy!
+跨行/A 手續費/N 十五 塊 ， 那 是 我 的 一 杯 飲料/N ！ | An NT$15 interbank fee? That's one of my drinks! | id=Biaya antarbank NT$15, itu segelas minuman saya! | vi=Phí liên ngân hàng 15 Đài tệ, đó là một ly nước của tôi đấy!
 後面 的 人 在 等/V ， 我 的 手指/N 開始 緊張/A 。 | The people behind me are waiting, and my fingers start getting nervous. | id=Orang di belakang menunggu, jari saya mulai gugup. | vi=Người phía sau đang chờ, ngón tay tôi bắt đầu run.
 
 ## fun | 金融 | 開戶闖關 | The account-opening quest
@@ -336,7 +336,7 @@ ATM 吃/V 了 我 的 卡片/N ， 它 一定 很 餓/A 。 | The ATM ate my car
 開戶/V 送 一 個 小 禮物/N ， 我 開心/A 了 一 整 天 。 | They gave me a little gift for opening an account. I was happy all day. | id=Buka rekening dapat hadiah kecil, saya senang seharian. | vi=Mở tài khoản được tặng một món quà nhỏ, tôi vui cả ngày.
 
 ## fun | 金融 | 存錢挑戰 | The saving challenge
-我 存/V 了 一百 塊 ， 覺得 自己 很 偉大/A 。 | I saved a hundred dollars and felt amazing. | id=Saya menabung seratus dolar, rasanya hebat sekali. | vi=Tôi tiết kiệm được một trăm đồng, thấy mình thật vĩ đại.
+我 存/V 了 一百 塊 ， 覺得 自己 很 偉大/A 。 | I saved NT$100 and felt amazing. | id=Saya menabung NT$100, rasanya hebat sekali. | vi=Tôi tiết kiệm được 100 Đài tệ, thấy mình thật vĩ đại.
 存/V 錢 很 慢/A ， 花/V 錢 很 快/A 。 | Saving money is slow. Spending money is fast. | id=Menabung itu lambat, menghabiskan uang itu cepat. | vi=Tiết kiệm thì chậm, tiêu tiền thì nhanh.
 我 的 餘額/N 跟 我 的 頭髮/N 一樣 少/A 。 | My balance is as thin as my hair. | id=Saldo saya sama tipisnya dengan rambut saya. | vi=Số dư của tôi cũng ít như tóc của tôi.
 我 想 存 錢 ， 可是 珍珠奶茶/N 一直 叫/V 我 。 | I want to save money, but bubble tea keeps calling my name. | id=Saya mau menabung, tapi bubble tea terus memanggil saya. | vi=Tôi muốn tiết kiệm, nhưng trà sữa trân châu cứ gọi tên tôi.
@@ -351,7 +351,7 @@ ATM 吃/V 了 我 的 卡片/N ， 它 一定 很 餓/A 。 | The ATM ate my car
 你 叫/V 什麼 名字/N ？ | What's your name? | id=Siapa namamu? | vi=Bạn tên là gì?
 你 的 中文/N 說 得{de} 很 好/A 。 | You speak Chinese very well. | id=Bahasa Mandarinmu bagus sekali. | vi=Bạn nói tiếng Trung giỏi quá.
 你 是/V 學生/N 嗎 ？ | Are you a student? | id=Kamu mahasiswa? | vi=Bạn là sinh viên à?
-我 第一次 來/V 這裡 ， 你 可以 推薦/V 嗎 ？ | It's my first time here. Can you recommend something? | id=Ini pertama kali saya ke sini, kamu bisa rekomendasikan sesuatu? | vi=Lần đầu tôi đến đây, bạn có thể gợi ý không?
+我 第一次 來/V 這裡 ， 你 可以 推薦/V 嗎 ？ | It's my first time here. Can you recommend something? (asking what to order) | id=Ini pertama kali saya ke sini, kamu bisa rekomendasikan sesuatu? (menanyakan menu yang enak) | vi=Lần đầu tôi đến đây, bạn có thể gợi ý không? (hỏi nên gọi món gì)
 我們 可以 交換/V LINE 嗎 ？ | Can we exchange LINE contacts? | id=Boleh kita tukar LINE? | vi=Mình trao đổi LINE được không?
 
 ## std | 搭訕約會 | 稱讚對方 | Compliments
@@ -493,10 +493,10 @@ ATM 吃/V 了 我 的 卡片/N ， 它 一定 很 餓/A 。 | The ATM ate my car
 好久不見 ！ 你 變 帥/A 了 ， 還是 我 的 眼鏡/N 壞 了 ？ | Long time no see! Did you get more handsome, or are my glasses broken? | id=Lama tidak ketemu! Kamu makin ganteng, atau kacamataku yang rusak? | vi=Lâu quá không gặp! Bạn đẹp trai hơn, hay kính của mình bị hỏng?
 你 最近 好 嗎 ？ 我 很 好 ， 只是 我 的 錢/N 不 好 。 | How are you? I'm fine — it's my money that isn't. | id=Apa kabar? Aku baik, cuma uangku yang tidak baik. | vi=Dạo này khỏe không? Mình khỏe, chỉ có tiền của mình là không khỏe.
 你 怎麼 都 沒 變/V ？ 你 有 吃 防腐劑/N 嗎 ？ | How have you not changed at all? Do you eat preservatives? | id=Kok kamu tidak berubah sama sekali? Kamu makan pengawet, ya? | vi=Sao bạn chẳng thay đổi gì vậy? Bạn ăn chất bảo quản à?
-我們 上 次 見面 ， 珍珠奶茶/N 還 是 三十 塊 。 | Last time we met, bubble tea was still thirty dollars. | id=Terakhir kita ketemu, bubble tea masih tiga puluh dolar. | vi=Lần trước gặp nhau, trà sữa trân châu còn có ba mươi đồng.
+我們 上 次 見面 ， 珍珠奶茶/N 還 是 三十 塊 。 | Last time we met, bubble tea was still NT$30. | id=Terakhir kita ketemu, bubble tea masih NT$30. | vi=Lần trước gặp nhau, trà sữa trân châu còn có 30 Đài tệ.
 你 看起來 很 累/A ， 是不是 又 熬夜/V 看 劇/N ？ | You look tired — up all night binge-watching dramas again? | id=Kamu kelihatan capek, begadang nonton drama lagi, ya? | vi=Trông bạn mệt quá, lại thức khuya xem phim bộ à?
 嗨 ！ 你 的 新 髮型/N 很 勇敢/A 。 | Hi! Your new haircut is very brave. | id=Hai! Gaya rambut barumu berani sekali. | vi=Chào! Kiểu tóc mới của bạn dũng cảm ghê.
-我 很 想/V 你 ， 也 很 想 你 欠 我 的 一百 塊 。 | I missed you — and the hundred dollars you owe me. | id=Aku kangen kamu, juga kangen seratus dolar yang kamu utang. | vi=Mình nhớ bạn, cũng nhớ một trăm đồng bạn còn nợ mình.
+我 很 想/V 你 ， 也 很 想 你 欠 我 的 一百 塊 。 | I missed you — and the NT$100 you owe me. | id=Aku kangen kamu, juga kangen NT$100 yang kamu utang. | vi=Mình nhớ bạn, cũng nhớ 100 Đài tệ bạn còn nợ mình.
 
 ## fun | 朋友問候 | 群組聊天 | Group chat chaos
 群組/N 裡 有 一百 個 訊息/N ， 都 是 貼圖/N 。 | There are a hundred messages in the group chat, all stickers. | id=Di grup ada seratus pesan, semuanya stiker. | vi=Trong nhóm có một trăm tin nhắn, toàn là sticker.
@@ -678,7 +678,7 @@ ATM 吃/V 了 我 的 卡片/N ， 它 一定 很 餓/A 。 | The ATM ate my car
 早上 叫 不 起來 ， 晚上 叫 不 睡 。 | Can't get him up in the morning, can't get him to sleep at night. | id=Pagi susah dibangunkan, malam susah disuruh tidur. | vi=Sáng gọi không dậy, tối bảo không ngủ.
 
 ## std | 金融 | 借錢與還錢 | Borrowing & repaying
-你 可以 借/V 我 一千 塊 嗎 ？ | Can you lend me a thousand dollars? | id=Kamu bisa pinjami saya seribu dolar? | vi=Bạn cho tôi mượn một nghìn đồng được không?
+你 可以 借/V 我 一千 塊 嗎 ？ | Can you lend me NT$1,000? | id=Kamu bisa pinjami saya NT$1.000? | vi=Bạn cho tôi mượn 1.000 Đài tệ được không?
 我 下 個 月 還{huán}/V 你 。 | I'll pay you back next month. | id=Saya kembalikan bulan depan. | vi=Tháng sau tôi trả bạn.
 我 跟 銀行/N 借/V 錢 。 | I borrowed money from the bank. | id=Saya meminjam uang dari bank. | vi=Tôi vay tiền ngân hàng.
 你 什麼 時候 可以 還{huán}/V 錢/N ？ | When can you pay the money back? | id=Kapan kamu bisa mengembalikan uangnya? | vi=Khi nào bạn có thể trả tiền?
@@ -690,7 +690,7 @@ ATM 吃/V 了 我 的 卡片/N ， 它 一定 很 餓/A 。 | The ATM ate my car
 ## std | 金融 | 利息 | Interest
 利息/N 是 多少 ？ | How much is the interest? | id=Bunganya berapa? | vi=Lãi suất là bao nhiêu?
 一 年 的 利率{lìlǜ}/N 是 百分之二 。 | The annual interest rate is two percent. | id=Suku bunganya dua persen per tahun. | vi=Lãi suất một năm là hai phần trăm.
-存款/N 有 利息/N 嗎 ？ | Does the deposit earn interest? | id=Tabungan ada bunganya? | vi=Tiền gửi có lãi không?
+存款/N 有 利息/N 嗎 ？ | Does the deposit earn interest? (bank savings) | id=Tabungan ada bunganya? (tabungan bank) | vi=Tiền gửi có lãi không? (tiền gửi tiết kiệm)
 貸款/N 的 利息 很 高/A 。 | The interest on the loan is very high. | id=Bunga pinjamannya tinggi sekali. | vi=Lãi vay rất cao.
 晚/A 繳/V 會 多 付 利息/N 。 | If you pay late, you pay more interest. | id=Kalau telat bayar, bunganya lebih banyak. | vi=Đóng trễ sẽ phải trả thêm tiền lãi.
 這 個 帳戶/N 沒有 利息 。 | This account pays no interest. | id=Rekening ini tidak ada bunganya. | vi=Tài khoản này không có lãi.
@@ -703,7 +703,7 @@ ATM 吃/V 了 我 的 卡片/N ， 它 一定 很 餓/A 。 | The ATM ate my car
 分期 有 手續費/N 嗎 ？ | Is there a fee for paying in installments? | id=Cicilan ada biaya tambahan? | vi=Trả góp có mất phí không?
 我 用 信用卡/N 分期 。 | I'll pay in installments with my credit card. | id=Saya cicil pakai kartu kredit. | vi=Tôi trả góp bằng thẻ tín dụng.
 這 支 手機/N 可以 零 利率{lìlǜ}/N 分期 。 | This phone can be paid in interest-free installments. | id=HP ini bisa dicicil tanpa bunga. | vi=Điện thoại này có thể trả góp lãi suất 0%.
-每 個 月 要 繳/V 三千 塊 。 | I have to pay three thousand every month. | id=Setiap bulan harus bayar tiga ribu. | vi=Mỗi tháng phải đóng ba nghìn.
+每 個 月 要 繳/V 三千 塊 。 | I have to pay NT$3,000 every month. | id=Setiap bulan harus bayar NT$3.000. | vi=Mỗi tháng phải đóng 3.000 Đài tệ.
 還 有 幾 期 沒 繳/V ？ | How many installments are still unpaid? | id=Masih berapa kali cicilan yang belum dibayar? | vi=Còn mấy kỳ chưa đóng?
 最後 一 期 繳/V 完 了 ！ | The last installment is paid! | id=Cicilan terakhir sudah lunas! | vi=Đóng xong kỳ cuối cùng rồi!
 
@@ -721,10 +721,10 @@ ATM 吃/V 了 我 的 卡片/N ， 它 一定 很 餓/A 。 | The ATM ate my car
 你 知道/V 比特幣/N 嗎 ？ | Have you heard of Bitcoin? | id=Kamu tahu Bitcoin? | vi=Bạn có biết Bitcoin không?
 加密貨幣/N 的 價格/N 變化 很 大/A 。 | Cryptocurrency prices change a lot. | id=Harga mata uang kripto naik turun sangat besar. | vi=Giá tiền mã hóa biến động rất lớn.
 我 用 手機/N 買 加密貨幣 。 | I buy cryptocurrency on my phone. | id=Saya beli kripto pakai HP. | vi=Tôi mua tiền mã hóa bằng điện thoại.
-錢包/N 的 密碼/N 一定 要 記好 。 | You must keep your wallet password safe. | id=Kata sandi dompet harus diingat baik-baik. | vi=Mật khẩu ví nhất định phải nhớ kỹ.
+錢包/N 的 密碼/N 一定 要 記好 。 | You must keep your wallet password safe. (crypto wallet) | id=Kata sandi dompet harus diingat baik-baik. (dompet kripto) | vi=Mật khẩu ví nhất định phải nhớ kỹ. (ví tiền mã hóa)
 小心 詐騙/N ， 不要 相信/V 陌生人 。 | Watch out for scams — don't trust strangers. | id=Hati-hati penipuan, jangan percaya orang yang tidak dikenal. | vi=Cẩn thận lừa đảo, đừng tin người lạ.
 保證 賺錢 的 都 是 騙人/V 的 。 | Anything that guarantees profit is a scam. | id=Yang menjamin pasti untung itu semua penipuan. | vi=Cái gì đảm bảo chắc chắn có lời đều là lừa đảo.
-這 個 交易所/N 安全/A 嗎 ？ | Is this exchange safe? | id=Bursa ini aman? | vi=Sàn giao dịch này có an toàn không?
+這 個 交易所/N 安全/A 嗎 ？ | Is this exchange safe? (crypto exchange) | id=Bursa ini aman? (bursa kripto) | vi=Sàn giao dịch này có an toàn không? (sàn tiền mã hóa)
 我 只 放 一點點 錢 在 加密貨幣/N 。 | I only put a little money into crypto. | id=Saya cuma taruh sedikit uang di kripto. | vi=Tôi chỉ bỏ một ít tiền vào tiền mã hóa.
 
 ## fun | 金融 | 借錢大師 | Master borrower
@@ -749,7 +749,7 @@ ATM 吃/V 了 我 的 卡片/N ， 它 一定 很 餓/A 。 | The ATM ate my car
 我 的 手機/N 分 二十四 期 ， 比 我 的 戀愛 還 長 。 | My phone is on 24 installments — longer than any of my relationships. | id=HP saya dicicil dua puluh empat kali, lebih lama dari hubungan cinta saya. | vi=Điện thoại của tôi trả góp hai mươi bốn kỳ, còn dài hơn cuộc tình của tôi.
 分期付款/V 讓 我 覺得 自己 很 有錢 ， 一 秒鐘 。 | Installments make me feel rich — for one second. | id=Cicilan membuat saya merasa kaya, selama satu detik. | vi=Trả góp làm tôi thấy mình giàu, trong một giây.
 最後 一 期 繳/V 完 ， 手機 也 壞 了 。 | Right after the last installment, the phone broke. | id=Cicilan terakhir lunas, HP-nya juga rusak. | vi=Đóng xong kỳ cuối, điện thoại cũng hỏng luôn.
-「 一 天 只要 十 塊 錢 ！ 」 我 就 這樣 買 了 按摩椅/N 。 | "Only ten dollars a day!" That's how I ended up with a massage chair. | id="Cuma sepuluh dolar sehari!" Begitulah saya beli kursi pijat. | vi="Mỗi ngày chỉ mười đồng!" Thế là tôi mua cái ghế mát-xa.
+「 一 天 只要 十 塊 錢 ！ 」 我 就 這樣 買 了 按摩椅/N 。 | "Only NT$10 a day!" That's how I ended up with a massage chair. | id="Cuma NT$10 sehari!" Begitulah saya beli kursi pijat. | vi="Mỗi ngày chỉ 10 Đài tệ!" Thế là tôi mua cái ghế mát-xa.
 我 的 薪水/N 一 進來 ， 就 被 分期 分 光 了 。 | The moment my salary arrives, installments split it all up. | id=Begitu gaji masuk, langsung habis dibagi-bagi cicilan. | vi=Lương vừa vào là bị trả góp chia sạch.
 如果 愛情/N 可以 分期 ， 我 也 付 不 起 。 | Even if love came in installments, I couldn't afford it. | id=Kalau cinta bisa dicicil pun, saya tetap tidak sanggup bayar. | vi=Nếu tình yêu được trả góp, tôi cũng trả không nổi.
 我 把 減肥/V 也 分期 ， 分 一百 期 。 | I'm doing my diet in installments too — a hundred of them. | id=Diet saya juga saya cicil, seratus kali cicilan. | vi=Tôi giảm cân cũng trả góp, chia một trăm kỳ.
@@ -787,14 +787,14 @@ ATM 吃/V 了 我 的 卡片/N ， 它 一定 很 餓/A 。 | The ATM ate my car
 請 給/V 我 你 的 健保卡/N 。 | Please give me your NHI card. | id=Tolong berikan kartu NHI Anda. | vi=Vui lòng đưa thẻ bảo hiểm y tế của bạn.
 第一次 來 要 填/V 資料/N 。 | First-time patients need to fill in a form. | id=Datang pertama kali harus isi data diri. | vi=Lần đầu đến phải điền thông tin.
 掛號費/N 多少 錢 ？ | How much is the registration fee? | id=Biaya pendaftarannya berapa? | vi=Phí đăng ký khám bao nhiêu tiền?
-你 的 號碼/N 是 十五 號 。 | Your number is 15. | id=Nomor Anda lima belas. | vi=Số của bạn là mười lăm.
+你 的 號碼/N 是 十五 號 。 | Your number is 15. (at the clinic) | id=Nomor Anda lima belas. (di klinik) | vi=Số của bạn là mười lăm. (ở phòng khám)
 我 可以 用 手機/N 預約/V 嗎 ？ | Can I book an appointment on my phone? | id=Saya bisa buat janji pakai HP? | vi=Tôi có thể đặt lịch hẹn bằng điện thoại không?
 沒 帶 健保卡/N ， 要 先 自費/V 。 | Without your NHI card, you pay out of pocket first. | id=Kalau tidak bawa kartu NHI, harus bayar sendiri dulu. | vi=Không mang thẻ bảo hiểm y tế thì phải tự trả tiền trước.
 看 牙齒/N 要 掛 哪 一 科 ？ | Which department do I register with for my teeth? | id=Periksa gigi harus daftar ke poli mana? | vi=Khám răng thì đăng ký khoa nào?
 
 ## std | 醫療 | 看診 | Seeing the doctor
-哪裡 不 舒服/A ？ | What's bothering you? | id=Bagian mana yang tidak enak? | vi=Bạn thấy khó chịu ở đâu?
-這樣 多久 了 ？ | How long has it been like this? | id=Sudah berapa lama seperti ini? | vi=Bị như vậy bao lâu rồi?
+哪裡 不 舒服/A ？ | What's bothering you? (a doctor asking a patient) | id=Bagian mana yang tidak enak? (dokter bertanya kepada pasien) | vi=Bạn thấy khó chịu ở đâu? (bác sĩ hỏi bệnh nhân)
+這樣 多久 了 ？ | How long has it been like this? (a doctor asking a patient) | id=Sudah berapa lama seperti ini? (dokter bertanya kepada pasien) | vi=Bị như vậy bao lâu rồi? (bác sĩ hỏi bệnh nhân)
 你 有 對 什麼 藥/N 過敏/V 嗎 ？ | Are you allergic to any medicine? | id=Anda alergi obat apa? | vi=Bạn có dị ứng với thuốc nào không?
 請 張開/V 嘴巴/N ， 說 「 啊 」 。 | Please open your mouth and say "ah." | id=Silakan buka mulut, katakan "aa". | vi=Mời bạn há miệng ra, nói "a".
 你 需要/V 抽血 檢查/V 。 | You need a blood test. | id=Anda perlu tes darah. | vi=Bạn cần xét nghiệm máu.
@@ -806,8 +806,8 @@ ATM 吃/V 了 我 的 卡片/N ， 它 一定 很 餓/A 。 | The ATM ate my car
 我 來 拿/V 藥/N 。 | I'm here to pick up my medicine. | id=Saya mau ambil obat. | vi=Tôi đến lấy thuốc.
 這 是 我 的 處方箋/N 。 | Here's my prescription. | id=Ini resep saya. | vi=Đây là đơn thuốc của tôi.
 這 個 藥/N 一 天 吃 幾 次 ？ | How many times a day do I take this medicine? | id=Obat ini diminum berapa kali sehari? | vi=Thuốc này một ngày uống mấy lần?
-飯前 吃 還是 飯後 吃 ？ | Before or after meals? | id=Diminum sebelum atau sesudah makan? | vi=Uống trước hay sau bữa ăn?
-吃 了 會 想 睡覺/V 嗎 ？ | Will it make me sleepy? | id=Kalau diminum, bikin mengantuk? | vi=Uống vào có buồn ngủ không?
+飯前 吃 還是 飯後 吃 ？ | Before or after meals? (taking medicine) | id=Diminum sebelum atau sesudah makan? (cara minum obat) | vi=Uống trước hay sau bữa ăn? (cách uống thuốc)
+吃 了 會 想 睡覺/V 嗎 ？ | Will it make me sleepy? (about the medicine) | id=Kalau diminum, bikin mengantuk? (tentang obat ini) | vi=Uống vào có buồn ngủ không? (về thuốc này)
 這 個 藥 可以 跟 別的 藥 一起 吃/V 嗎 ？ | Can I take this together with other medicine? | id=Obat ini boleh diminum bersama obat lain? | vi=Thuốc này có uống chung với thuốc khác được không?
 藥/N 要 放/V 冰箱/N 嗎 ？ | Does this medicine need to go in the fridge? | id=Obatnya harus disimpan di kulkas? | vi=Thuốc có cần để tủ lạnh không?
 有 問題/N 可以 問 藥師/N 。 | If you have questions, ask the pharmacist. | id=Kalau ada pertanyaan, bisa tanya apoteker. | vi=Có thắc mắc gì có thể hỏi dược sĩ.
@@ -820,7 +820,7 @@ ATM 吃/V 了 我 的 卡片/N ， 它 一定 很 餓/A 。 | The ATM ate my car
 我 被 車/N 撞/V 到 了 。 | I was hit by a car. | id=Saya ditabrak mobil. | vi=Tôi bị xe tông.
 在 臺灣/PN ， 叫 救護車 打 一一九{yīyījiǔ} 。 | In Taiwan, call 119 for an ambulance. | id=Di Taiwan, untuk panggil ambulans telepon 119. | vi=Ở Đài Loan, gọi xe cứu thương thì bấm 119.
 他 流 了 很多 血/N 。 | He's bleeding a lot. | id=Dia berdarah banyak sekali. | vi=Anh ấy chảy rất nhiều máu.
-請 快/A 一點 ！ | Please hurry! | id=Tolong cepat! | vi=Làm ơn nhanh lên!
+請 快/A 一點 ！ | Please hurry! (in an emergency) | id=Tolong cepat! (dalam keadaan darurat) | vi=Làm ơn nhanh lên! (trong trường hợp khẩn cấp)
 
 ## fun | 醫療 | 症狀大集合 | Symptom party
 我 上網 查/V 症狀/N ， 網路 說 我 只 剩 三 天 。 | I looked up my symptoms online; the internet says I have three days left. | id=Saya cari gejalanya di internet, kata internet hidup saya tinggal tiga hari. | vi=Tôi lên mạng tra triệu chứng, mạng nói tôi chỉ còn ba ngày.
@@ -883,7 +883,7 @@ ATM 吃/V 了 我 的 卡片/N ， 它 一定 很 餓/A 。 | The ATM ate my car
 東西/N 越來越 貴/A 了 。 | Everything keeps getting more expensive. | id=Barang-barang makin lama makin mahal. | vi=Đồ đạc ngày càng đắt.
 網路/N 好 慢/A ， 影片 一直 卡住 。 | The internet is so slow; the video keeps freezing. | id=Internetnya lambat sekali, videonya macet terus. | vi=Mạng chậm quá, video cứ bị đứng.
 排隊/V 排 了 很 久 ， 結果 賣完 了 。 | I waited in line forever, and then it sold out. | id=Antre lama sekali, ternyata sudah habis. | vi=Xếp hàng lâu thật lâu, cuối cùng hết hàng.
-外送/N 送 錯/A 了 。 | The delivery was wrong. | id=Pesanan antarnya salah. | vi=Giao đồ ăn bị giao nhầm.
+外送/N 送 錯/A 了 。 | The delivery was wrong. (food delivery) | id=Pesanan antarnya salah. (pesan-antar makanan) | vi=Giao đồ ăn bị giao nhầm.
 手機/N 又 沒 電/N 了 。 | My phone's dead again. | id=HP saya habis baterai lagi. | vi=Điện thoại lại hết pin rồi.
 他 每 次 都 遲到/V 。 | He's late every single time. | id=Dia selalu terlambat. | vi=Lần nào anh ta cũng đến trễ.
 這 裡 的 服務/N 很 差/A 。 | The service here is terrible. | id=Pelayanan di sini jelek sekali. | vi=Phục vụ ở đây tệ quá.
@@ -1095,7 +1095,7 @@ Wi-Fi 太 慢 ， 我 可以 先 去 煮 一 碗 麵/N 。 | The Wi-Fi is so slo
 ## std | 食物 | 肉類和海鮮 | Meat & seafood
 我 想 買 一 斤 豬肉/N 。 | I'd like to buy one jin (600 g) of pork. | id=Saya mau beli satu kati (600 gram) daging babi. | vi=Tôi muốn mua một cân (600 gam) thịt heo.
 這 塊 牛肉/N 多少 錢 ？ | How much is this piece of beef? | id=Daging sapi yang ini berapa harganya? | vi=Miếng thịt bò này bao nhiêu tiền?
-請 幫 我 切/V 成 小 塊 。 | Please cut it into small pieces for me. | id=Tolong potongkan jadi potongan kecil. | vi=Làm ơn cắt giúp tôi thành miếng nhỏ.
+請 幫 我 切/V 成 小 塊 。 | Please cut it into small pieces for me. (at the meat stall) | id=Tolong potongkan jadi potongan kecil. (di lapak daging) | vi=Làm ơn cắt giúp tôi thành miếng nhỏ. (ở quầy thịt)
 雞肉/N 要 煮/V 熟{shú} 才 能 吃 。 | Chicken must be cooked through before you eat it. | id=Daging ayam harus dimasak sampai matang baru boleh dimakan. | vi=Thịt gà phải nấu chín mới ăn được.
 這 條 魚/N 新鮮/A 嗎 ？ | Is this fish fresh? | id=Ikan ini segar? | vi=Con cá này có tươi không?
 我 不 吃 牛肉/N 。 | I don't eat beef. | id=Saya tidak makan daging sapi. | vi=Tôi không ăn thịt bò.
@@ -1109,7 +1109,7 @@ Wi-Fi 太 慢 ， 我 可以 先 去 煮 一 碗 麵/N 。 | The Wi-Fi is so slo
 空心菜{kōngxīncài}/N 炒/V 大蒜/N 很 好吃 。 | Water spinach stir-fried with garlic is delicious. | id=Kangkung tumis bawang putih enak sekali. | vi=Rau muống xào tỏi ngon lắm.
 這 個 菜/N 怎麼 煮/V ？ | How do you cook this vegetable? | id=Sayur ini dimasak bagaimana? | vi=Rau này nấu thế nào?
 紅蘿蔔/N 對 眼睛/N 很 好 。 | Carrots are good for your eyes. | id=Wortel bagus untuk mata. | vi=Cà rốt rất tốt cho mắt.
-不要 放/V 蔥/N ， 謝謝 。 | No green onions, thanks. | id=Jangan pakai daun bawang, terima kasih. | vi=Đừng cho hành lá, cảm ơn.
+不要 放/V 蔥/N ， 謝謝 。 | No green onions, thanks. (when ordering food) | id=Jangan pakai daun bawang, terima kasih. (saat memesan makanan) | vi=Đừng cho hành lá, cảm ơn. (khi gọi món)
 今天 的 青菜/N 很 便宜/A 。 | Vegetables are cheap today. | id=Sayur hari ini murah. | vi=Rau hôm nay rẻ.
 
 ## std | 食物 | 水果 | Fruit
@@ -1158,11 +1158,11 @@ Wi-Fi 太 慢 ， 我 可以 先 去 煮 一 碗 麵/N 。 | The Wi-Fi is so slo
 
 ## std | 食物 | 點飲料 | Ordering drinks
 我 要 一 杯 珍珠奶茶/N ， 大 杯 。 | A large bubble milk tea, please. | id=Saya mau satu gelas bubble milk tea, ukuran besar. | vi=Cho tôi một ly trà sữa trân châu, ly lớn.
-甜度/N 要 半糖/N 。 | Half sugar, please. | id=Tingkat manisnya setengah gula. | vi=Độ ngọt lấy nửa đường.
+甜度/N 要 半糖/N 。 | Half sugar, please. (ordering a drink) | id=Tingkat manisnya setengah gula. (saat memesan minuman) | vi=Độ ngọt lấy nửa đường. (khi gọi đồ uống)
 我 要 無糖/A 的 綠茶/N 。 | I'd like unsweetened green tea. | id=Saya mau teh hijau tanpa gula. | vi=Tôi muốn trà xanh không đường.
-冰塊/N 要 少冰/N 。 | Light ice, please. | id=Esnya sedikit saja. | vi=Đá thì ít đá.
-去冰/V ， 微糖/N ， 謝謝 。 | No ice, a little sugar, thanks. | id=Tanpa es, gula sedikit, terima kasih. | vi=Không đá, ít đường, cảm ơn.
-可以 做 熱/A 的 嗎 ？ | Can you make it hot? | id=Bisa dibuat yang panas? | vi=Có thể làm nóng không?
+冰塊/N 要 少冰/N 。 | Light ice, please. (ordering a drink) | id=Esnya sedikit saja. (saat memesan minuman) | vi=Đá thì ít đá. (khi gọi đồ uống)
+去冰/V ， 微糖/N ， 謝謝 。 | No ice, a little sugar, thanks. (ordering a drink) | id=Tanpa es, gula sedikit, terima kasih. (saat memesan minuman) | vi=Không đá, ít đường, cảm ơn. (khi gọi đồ uống)
+可以 做 熱/A 的 嗎 ？ | Can you make it hot? (ordering a drink) | id=Bisa dibuat yang panas? (saat memesan minuman) | vi=Có thể làm nóng không? (khi gọi đồ uống)
 全糖/N 太 甜 了 ， 我 要 三分糖/N 。 | Full sugar is too sweet. I'll have 30% sugar. | id=Gula penuh terlalu manis, saya mau gula tiga puluh persen. | vi=Đường bình thường ngọt quá, tôi lấy ba mươi phần trăm đường.
 要 不 要 加 珍珠/N ？ | Do you want to add tapioca pearls? | id=Mau tambah boba? | vi=Có muốn thêm trân châu không?
 咖啡/N 要 加糖/V 嗎 ？ | Do you want sugar in your coffee? | id=Kopinya mau pakai gula? | vi=Cà phê có muốn thêm đường không?
