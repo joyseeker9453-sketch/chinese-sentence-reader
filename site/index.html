@@ -2001,7 +2001,7 @@ async function tFind(q){
   if(j < 0){ msg.textContent = T('tFindMiss')(ch); return; }
   if(tTM()){ tTpFix(); if(!st.tTp || !tTopicChars().includes(TD.B[TD.flat[j][0]][2][TD.flat[j][1]][TD.flat[j][2]])) st.tMode = 'list'; }
   st.tPos = [...TD.flat[j]]; tSlot = null; tTopic = ''; save(); snap(); await renderTeacher();
-  $('tFind').value = ''; $('tFind').placeholder = ch;
+  $('tFind').value = '';
   document.querySelector('.ttop')?.scrollIntoView({behavior: 'smooth', block: 'start'});
 }
 $('tFindF').onsubmit = e => { e.preventDefault(); tFind($('tFind').value); };
