@@ -81,7 +81,8 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Source Sans 
 .tsent .unk{color:#9a948c}
 .altsel{font-size:18px;padding:4px 8px;margin-left:10px;border:1.5px solid var(--acc);border-radius:8px;background:var(--card);color:var(--ink);vertical-align:middle;cursor:pointer}
 .snum{font:800 15px system-ui,sans-serif;color:var(--mute);margin-right:10px;align-self:center}
-.tmode{display:flex;gap:0;margin:0 0 14px;flex-wrap:wrap}
+.thead{display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px;margin:0 0 14px}
+.tmode{display:flex;gap:0;flex-wrap:wrap}
 .tmode button{border-radius:0;padding:10px 18px;font-weight:700}
 .tmode button:first-child{border-radius:999px 0 0 999px}
 .tmode button:last-child{border-radius:0 999px 999px 0}
@@ -94,9 +95,9 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Source Sans 
 .tsubs .tsent::before{content:none}
 .tsubs .tsent rt{font-size:12px}
 .tbar [hidden]{display:none!important}
-.tfind{display:flex;flex-wrap:wrap;align-items:flex-end;gap:10px;margin:0 0 14px}
-.tfind .fl{display:flex;flex-direction:column;gap:4px}
-.tfind input{font-size:26px;width:7em;padding:6px 10px;border:2px solid var(--ink);border-radius:10px;background:var(--card)}
+.tfind{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:0}
+.tfind .fl{display:flex;flex-direction:row;align-items:center;gap:10px}
+.tfind input{font-size:22px;width:6em;padding:4px 10px;border:2px solid var(--ink);border-radius:10px;background:var(--card)}
 .tfmsg{font-size:14px;color:var(--acc);align-self:center}
 .tfbb{color:var(--mute)}
 .tfbc{display:block;margin-top:10px}
@@ -467,8 +468,10 @@ header .wrap{padding-top:56px}
 
 <section id="teachView" class="view hide" aria-label="Teacher">
   <div class="wrap tch">
+    <div class="thead">
     <div class="tmode"><button class="ghost" data-tmode="list" data-t="tModeList">By character list (365 lessons)</button><button class="ghost" data-tmode="topic" data-t="tModeTopic">By topic</button></div>
     <form class="tfind" id="tFindF" autocomplete="off"><label class="fl"><span class="lab" data-t="tFindLbl">Find a character</span><input id="tFind" class="zh" maxlength="10" enterkeyhint="go"></label><button class="btn" data-t="tFindGo">Go</button><span class="tfmsg" id="tFindMsg" role="status"></span></form>
+    </div>
     <div class="tbar">
       <label class="fl tbyl"><span class="lab" data-t="tBlockLbl">Band</span><select id="tBlock"></select></label>
       <label class="fl tlsn tbyl"><span class="lab" data-t="tLessonLbl">Lesson</span><select id="tLesson"></select></label>
