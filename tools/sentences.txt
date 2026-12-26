@@ -1144,7 +1144,7 @@ Wi-Fi 太 慢 ， 我 可以 先 去 煮 一 碗 麵/N 。 | The Wi-Fi is so slo
 
 ## std | 食物 | 點餐 | Ordering food
 我 要 點餐/V 。 | I'd like to order. | id=Saya mau pesan. | vi=Tôi muốn gọi món.
-有 沒有 推薦/V 的 菜/N ？ | Do you have any recommendations? | id=Ada menu yang direkomendasikan? | vi=Có món nào gợi ý không?
+有 沒有 推薦/V 的 菜/N ？ | Do you have any dishes you'd recommend? (when ordering food) | id=Ada menu yang direkomendasikan? (saat memesan makanan) | vi=Có món nào gợi ý không? (khi gọi món)
 請問 有 素食/N 嗎 ？ | Do you have vegetarian food? | id=Permisi, ada makanan vegetarian? | vi=Xin hỏi có đồ chay không?
 這 個 套餐/N 有 什麼 ？ | What comes with this set meal? | id=Paket ini isinya apa? | vi=Phần cơm combo này có những gì?
 我 要 一 個 便當/N ， 外帶/V 。 | One lunch box, to go. | id=Saya mau satu nasi kotak, dibungkus. | vi=Cho tôi một hộp cơm, mang về.
